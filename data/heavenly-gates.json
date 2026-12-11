@@ -11228,7 +11228,7 @@
             },
             "value": {},
             "title": "Forbidden Taijutsu Path",
-            "hint": ""
+            "hint": "Choose your Forbidden Taijutsu Path at 1st level. This choice is normally permanent."
           },
           "conditioning": {
             "_id": "c501ab6a86c7842b",
@@ -11269,7 +11269,7 @@
             },
             "value": {},
             "title": "Advanced Conditioning",
-            "hint": ""
+            "hint": "Choose one Advanced Conditioning at 1st level and one more at 3rd level."
           },
           "arts": {
             "_id": "c2c974e25bba55bb",
@@ -11424,7 +11424,7 @@
             },
             "value": {},
             "title": "Heavenly / Beastly Arts",
-            "hint": ""
+            "hint": "Choose two Heavenly or Beastly Arts at every Class Mod level (1st to 5th)."
           },
           "grant2": {
             "_id": "1e448c144983d712",
@@ -11442,7 +11442,7 @@
             "value": {},
             "level": 2,
             "title": "Superhuman Affinity",
-            "hint": ""
+            "hint": "Choose one Superhuman Affinity at 2nd level."
           },
           "affinity": {
             "_id": "afb668b729fd904c",
@@ -11503,7 +11503,7 @@
             },
             "value": {},
             "title": "Superhuman Affinity",
-            "hint": ""
+            "hint": "Choose one Superhuman Affinity at 2nd level."
           },
           "grant3": {
             "_id": "dd73e0b0381803fc",

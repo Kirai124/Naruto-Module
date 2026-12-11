@@ -7646,7 +7646,7 @@
             },
             "value": {},
             "title": "Jashin Pacts",
-            "hint": ""
+            "hint": "Choose one Jashin Pact at 1st level, one more at 3rd level and one more at 5th level."
           },
           "core2": {
             "_id": "146b8b60403ddabc",
@@ -7700,7 +7700,7 @@
             },
             "value": {},
             "title": "Death Oath",
-            "hint": ""
+            "hint": "Choose one Death Oath at 2nd level. This choice is normally permanent."
           },
           "bloodArts": {
             "_id": "ead311c847462882",
@@ -7750,7 +7750,7 @@
             },
             "value": {},
             "title": "Blood Arts",
-            "hint": ""
+            "hint": "Choose two Blood Arts at 2nd level and one additional Blood Art at 4th level."
           },
           "oathArts": {
             "_id": "d1973b44d92b9428",
@@ -7827,7 +7827,7 @@
             },
             "value": {},
             "title": "Oath Arts",
-            "hint": ""
+            "hint": "Choose one Oath Art at 2nd level and one additional Oath Art at 4th level."
           },
           "core3": {
             "_id": "bc6bd9ca780b9fed",

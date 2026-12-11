@@ -19622,7 +19622,7 @@
               "grants": [],
               "mode": "default"
             },
-            "hint": "Superior Saving Throw Proficiency",
+            "hint": "Choose one saving throw to become proficient in.",
             "level": 1,
             "title": "Superior Saving Throw Proficiency",
             "type": "Trait",
@@ -19645,7 +19645,7 @@
               "grants": [],
               "mode": "default"
             },
-            "hint": "Superior Skill Proficiencies",
+            "hint": "Choose the skills you become proficient in.",
             "level": 1,
             "title": "Superior Skill Proficiencies",
             "type": "Trait",
@@ -19668,7 +19668,7 @@
               "grants": [],
               "mode": "mastery"
             },
-            "hint": "Superior Skill Masteries",
+            "hint": "Choose skills you are already proficient in to gain Mastery.",
             "level": 1,
             "title": "Superior Skill Masteries",
             "type": "Trait",
@@ -19746,7 +19746,7 @@
               "grants": [],
               "mode": "default"
             },
-            "hint": "Superior Saving Throw Proficiency II",
+            "hint": "Choose one additional saving throw to become proficient in.",
             "level": 3,
             "title": "Superior Saving Throw Proficiency II",
             "type": "Trait",
@@ -19769,7 +19769,7 @@
               "grants": [],
               "mode": "default"
             },
-            "hint": "Superior Skill Proficiencies II",
+            "hint": "Choose additional skills you become proficient in.",
             "level": 3,
             "title": "Superior Skill Proficiencies II",
             "type": "Trait",
@@ -19792,7 +19792,7 @@
               "grants": [],
               "mode": "mastery"
             },
-            "hint": "Superior Skill Masteries II",
+            "hint": "Choose additional proficient skills to gain Mastery.",
             "level": 3,
             "title": "Superior Skill Masteries II",
             "type": "Trait",

@@ -3544,7 +3544,7 @@
             },
             "value": {},
             "title": "Perfected Wood Arts",
-            "hint": ""
+            "hint": "Choose one Perfected Wood Art at every Class Mod level (1st to 5th)."
           },
           "core2": {
             "_id": "7811791a458ba0bf",
@@ -3631,7 +3631,7 @@
             },
             "value": {},
             "title": "Passive Legacy Arts",
-            "hint": ""
+            "hint": "Choose two Passive Legacy Arts at 2nd level and one additional Art at 3rd, 4th and 5th level."
           },
           "core5": {
             "_id": "771e47aace90bff3",

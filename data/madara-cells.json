@@ -1,6 +1,6 @@
 {
   "id": "madara-cells",
-  "version": "0.19.5",
+  "version": "0.19.6",
   "label": "Madara Cells",
   "folders": [
     {
@@ -6151,7 +6151,7 @@
             },
             "value": {},
             "title": "Mastered Uchiha Techniques",
-            "hint": ""
+            "hint": "Choose two Mastered Uchiha Techniques at 1st level and one additional Technique at every later Class Mod level."
           },
           "passives": {
             "_id": "940f50e255cefa74",
@@ -6222,7 +6222,7 @@
             },
             "value": {},
             "title": "Legacy Passives",
-            "hint": ""
+            "hint": "Choose one Legacy Passive at every Class Mod level (1st to 5th)."
           },
           "core2": {
             "_id": "4795f11b9927bf60",
