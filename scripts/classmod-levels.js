@@ -1,4 +1,5 @@
 export const CHARACTER_LEVELS = {
+  "mangekyo-redux": {"1": 8, "2": 10, "3": 13, "4": 15, "5": 18},
   "edo-tensei": {
     "1": 11,
     "2": 13,

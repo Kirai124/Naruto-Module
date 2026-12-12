@@ -1,0 +1,5740 @@
+{
+  "id": "mangekyo-redux",
+  "version": "0.20.0",
+  "label": "Mangekyo Redux",
+  "folders": [
+    {
+      "_id": "bb188c4950e4f699",
+      "name": "Mangekyo Redux",
+      "type": "Item",
+      "folder": null,
+      "sorting": "a",
+      "sort": 0,
+      "color": "#b3122e",
+      "description": "",
+      "flags": {
+        "n5eb-classmod-library": {
+          "managed": true,
+          "classMod": "mangekyo-redux",
+          "folderKey": "root"
+        }
+      }
+    },
+    {
+      "_id": "cec984d2f5568aaa",
+      "name": "Core Features",
+      "type": "Item",
+      "folder": "bb188c4950e4f699",
+      "sorting": "a",
+      "sort": 0,
+      "color": "#b3122e",
+      "description": "",
+      "flags": {
+        "n5eb-classmod-library": {
+          "managed": true,
+          "classMod": "mangekyo-redux",
+          "folderKey": "core"
+        }
+      }
+    },
+    {
+      "_id": "ff407f0a822ff36c",
+      "name": "Amaterasu",
+      "type": "Item",
+      "folder": "bb188c4950e4f699",
+      "sorting": "a",
+      "sort": 0,
+      "color": "#b3122e",
+      "description": "",
+      "flags": {
+        "n5eb-classmod-library": {
+          "managed": true,
+          "classMod": "mangekyo-redux",
+          "folderKey": "amaterasu"
+        }
+      }
+    },
+    {
+      "_id": "3f3ed21abc261624",
+      "name": "Blaze Release",
+      "type": "Item",
+      "folder": "ff407f0a822ff36c",
+      "sorting": "a",
+      "sort": 0,
+      "color": "#b3122e",
+      "description": "",
+      "flags": {
+        "n5eb-classmod-library": {
+          "managed": true,
+          "classMod": "mangekyo-redux",
+          "folderKey": "blaze"
+        }
+      }
+    },
+    {
+      "_id": "dd0be6a02f734a71",
+      "name": "Kamui",
+      "type": "Item",
+      "folder": "bb188c4950e4f699",
+      "sorting": "a",
+      "sort": 0,
+      "color": "#b3122e",
+      "description": "",
+      "flags": {
+        "n5eb-classmod-library": {
+          "managed": true,
+          "classMod": "mangekyo-redux",
+          "folderKey": "kamui"
+        }
+      }
+    },
+    {
+      "_id": "ae0476b6f84a20de",
+      "name": "Tsukuyomi",
+      "type": "Item",
+      "folder": "bb188c4950e4f699",
+      "sorting": "a",
+      "sort": 0,
+      "color": "#b3122e",
+      "description": "",
+      "flags": {
+        "n5eb-classmod-library": {
+          "managed": true,
+          "classMod": "mangekyo-redux",
+          "folderKey": "tsukuyomi"
+        }
+      }
+    },
+    {
+      "_id": "64332f9e9537053c",
+      "name": "Telekinesis",
+      "type": "Item",
+      "folder": "bb188c4950e4f699",
+      "sorting": "a",
+      "sort": 0,
+      "color": "#b3122e",
+      "description": "",
+      "flags": {
+        "n5eb-classmod-library": {
+          "managed": true,
+          "classMod": "mangekyo-redux",
+          "folderKey": "telekinesis"
+        }
+      }
+    },
+    {
+      "_id": "f14f4187665b754a",
+      "name": "Susanoo",
+      "type": "Item",
+      "folder": "bb188c4950e4f699",
+      "sorting": "a",
+      "sort": 0,
+      "color": "#b3122e",
+      "description": "",
+      "flags": {
+        "n5eb-classmod-library": {
+          "managed": true,
+          "classMod": "mangekyo-redux",
+          "folderKey": "susanoo"
+        }
+      }
+    },
+    {
+      "_id": "14566924aabac283",
+      "name": "Mastered Sharingan",
+      "type": "Item",
+      "folder": "bb188c4950e4f699",
+      "sorting": "a",
+      "sort": 0,
+      "color": "#b3122e",
+      "description": "",
+      "flags": {
+        "n5eb-classmod-library": {
+          "managed": true,
+          "classMod": "mangekyo-redux",
+          "folderKey": "mastered"
+        }
+      }
+    }
+  ],
+  "items": [
+    {
+      "_id": "2ab856008b3b85aa",
+      "name": "Mangekyo Redux",
+      "type": "classmod",
+      "img": "modules/n5eb-classmod-library/assets/mangekyo-redux.svg",
+      "folder": "bb188c4950e4f699",
+      "system": {
+        "description": {
+          "value": "<p>Mangekyo Redux class mod (Homebrewery, Kuma1562). Levels: 1 (character level 8), 2 (10), 3 (13), 4 (15), 5 (18).</p><p>Malefic Awakening total: 70 / 100 / 130 / 150 / 170. Burn threshold: 10 / 15 / 20 / 25 / 30.</p><p><strong>Malefic Art Save DC</strong> = 12 + class mod level + Proficiency. <strong>Malefic Art Attack</strong> = 2 × Proficiency + class mod level.</p><p>Open the <strong>Mangekyo tracker</strong> from the sheet header to activate the Mangekyo, track Burn, Darkness, Susanoo and the Awakening budget.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Mangekyo Redux Class Mod",
+          "rules": "n5eb",
+          "book": "Homebrew"
+        },
+        "identifier": "mangekyo-redux",
+        "levels": 1,
+        "advancement": {
+          "grant1": {
+            "_id": "3c7009456843fcab",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                {
+                  "uuid": "Compendium.world.n5eb-custom-class-mods.Item.87ff4ba2c452d2d4",
+                  "optional": false
+                },
+                {
+                  "uuid": "Compendium.world.n5eb-custom-class-mods.Item.5ebbf96105eb01ae",
+                  "optional": false
+                },
+                {
+                  "uuid": "Compendium.world.n5eb-custom-class-mods.Item.210e62abb6f1a30c",
+                  "optional": false
+                },
+                {
+                  "uuid": "Compendium.world.n5eb-custom-class-mods.Item.22d29e8d1e896c0e",
+                  "optional": false
+                }
+              ],
+              "optional": false,
+              "spell": null
+            },
+            "value": {},
+            "level": 1,
+            "title": "",
+            "hint": ""
+          },
+          "grant2": {
+            "_id": "6c50fb051d693878",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                {
+                  "uuid": "Compendium.world.n5eb-custom-class-mods.Item.945111d327fe55c0",
+                  "optional": false
+                },
+                {
+                  "uuid": "Compendium.world.n5eb-custom-class-mods.Item.4441072ea71e8516",
+                  "optional": false
+                }
+              ],
+              "optional": false,
+              "spell": null
+            },
+            "value": {},
+            "level": 2,
+            "title": "",
+            "hint": ""
+          },
+          "grant3": {
+            "_id": "b6f1a032c187bc2b",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                {
+                  "uuid": "Compendium.world.n5eb-custom-class-mods.Item.ae9233cfaac34047",
+                  "optional": false
+                },
+                {
+                  "uuid": "Compendium.world.n5eb-custom-class-mods.Item.67aa71ccdac5dc9d",
+                  "optional": false
+                }
+              ],
+              "optional": false,
+              "spell": null
+            },
+            "value": {},
+            "level": 3,
+            "title": "",
+            "hint": ""
+          },
+          "awakening": {
+            "_id": "fdfd8719b1234fbd",
+            "type": "ScaleValue",
+            "configuration": {
+              "identifier": "malefic-awakening",
+              "type": "number",
+              "distance": {
+                "units": ""
+              },
+              "scale": {
+                "1": {
+                  "value": 70
+                },
+                "2": {
+                  "value": 100
+                },
+                "3": {
+                  "value": 130
+                },
+                "4": {
+                  "value": 150
+                },
+                "5": {
+                  "value": 170
+                }
+              }
+            },
+            "value": {},
+            "title": "Malefic Awakening Points",
+            "hint": ""
+          },
+          "threshold": {
+            "_id": "7220cecc17a19792",
+            "type": "ScaleValue",
+            "configuration": {
+              "identifier": "burn-threshold",
+              "type": "number",
+              "distance": {
+                "units": ""
+              },
+              "scale": {
+                "1": {
+                  "value": 10
+                },
+                "2": {
+                  "value": 15
+                },
+                "3": {
+                  "value": 20
+                },
+                "4": {
+                  "value": 25
+                },
+                "5": {
+                  "value": 30
+                }
+              }
+            },
+            "value": {},
+            "title": "Burn Threshold",
+            "hint": ""
+          }
+        },
+        "save": {
+          "formula": "12+@classmods.mangekyo-redux.levels+@prof",
+          "value": "12+@classmods.mangekyo-redux.levels+@prof",
+          "scaling": ""
+        },
+        "attackBonus": {
+          "formula": "2*@prof+@classmods.mangekyo-redux.levels",
+          "value": "2*@prof+@classmods.mangekyo-redux.levels",
+          "scaling": ""
+        },
+        "color": "#b3122e"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "n5eb-classmod-library": {
+          "managed": true,
+          "category": "classmod",
+          "contentVersion": "0.20.0",
+          "minimumCharacterLevels": {
+            "1": 8,
+            "2": 10,
+            "3": 13,
+            "4": 15,
+            "5": 18
+          }
+        }
+      }
+    },
+    {
+      "_id": "87ff4ba2c452d2d4",
+      "name": "Mangekyo Sharingan",
+      "type": "feat",
+      "img": "modules/n5eb-classmod-library/assets/mangekyo-redux.svg",
+      "folder": "cec984d2f5568aaa",
+      "system": {
+        "description": {
+          "value": "<p>Beginning at level one of this class mod, you may activate the Mangekyo Sharingan as a bonus action while gaining the benefits of your sharingan clan feature, your Mangekyo Sharingan remains active for ten minutes, you may gain the benefits of the Mangekyo sharingan for a total of one hour per long rest. You must be benefitting from the Mangekyo Sharingan in order to cast any arts or benefit from any talents acquired through this class mod.</p><p>Upon gaining the Mangekyo Sharingan you gain one additional Sharingan ability from each tomoe of the sharingan, additionally while the Mangekyo Sharingan is active you increase the number of times you may activate your sharingan abilities by +2.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Mangekyo Redux Class Mod",
+          "rules": "n5eb",
+          "book": "Homebrew"
+        },
+        "activation": {
+          "type": "bonus",
+          "cost": 1,
+          "condition": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "type": {
+          "value": "classmod",
+          "subtype": "",
+          "nestedsubtype": ""
+        },
+        "requirements": "Mangekyo Redux",
+        "prerequisites": {
+          "level": null
+        },
+        "identifier": "mangekyo-sharingan"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "n5eb-classmod-library": {
+          "managed": true,
+          "category": "feature",
+          "classMod": "mangekyo-redux",
+          "contentVersion": "0.20.0",
+          "mangekyoController": true
+        }
+      }
+    },
+    {
+      "_id": "5ebbf96105eb01ae",
+      "name": "Malefic Arts / Talents",
+      "type": "feat",
+      "img": "modules/n5eb-classmod-library/assets/mangekyo-redux.svg",
+      "folder": "cec984d2f5568aaa",
+      "system": {
+        "description": {
+          "value": "<p>Starting at level one of this class mod, You gain 30 <strong>Malefic Awakening</strong>, you gain additional <strong>Malefic Awakening</strong> as your level up in this class mod. You may spend <strong>Malefic Awakening</strong> on Malefic Arts and talents.</p><p>Beginning at 2nd level of this class mod, you gain your first Susanoo art, you may now spend <strong>Malefic Awakening</strong> on Susanoo arts and talents.</p><p><strong>Malefic Art Save DC</strong> = 12 + your Level in this class mod + your Proficiency bonus;</p><p><strong>Malefic Art Attack Bonus</strong> = Twice your Proficiency Bonus + your level in this class mod;</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Mangekyo Redux Class Mod",
+          "rules": "n5eb",
+          "book": "Homebrew"
+        },
+        "activation": {
+          "type": "none",
+          "cost": null,
+          "condition": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "type": {
+          "value": "classmod",
+          "subtype": "",
+          "nestedsubtype": ""
+        },
+        "requirements": "Mangekyo Redux",
+        "prerequisites": {
+          "level": null
+        },
+        "identifier": "malefic-arts-talents"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "n5eb-classmod-library": {
+          "managed": true,
+          "category": "feature",
+          "classMod": "mangekyo-redux",
+          "contentVersion": "0.20.0"
+        }
+      }
+    },
+    {
+      "_id": "210e62abb6f1a30c",
+      "name": "Malefic Burn",
+      "type": "feat",
+      "img": "modules/n5eb-classmod-library/assets/mangekyo-redux.svg",
+      "folder": "cec984d2f5568aaa",
+      "system": {
+        "description": {
+          "value": "<p>Each of the abilities gained from the Mangekyo Sharingan come with the cost of Malefic Burn, this burn is caused by the intense stress the mangekyo sharingan puts on itself, your sharingan can only handle so much of this stress before you begin to suffer permanent damage. Beginning at level 1 of this class mod, you possess a burn threshold, as seen in the chart above, each level this threshold increases, you gain burn whenever you would activate arts or abilities from this class mod, you may reduce your burn by your constitution when you would take a short rest, once per long rest, a long rest may reduce your burn by half once per full rest, a full rest removes all of your current burn. If at any point your burn exceeds your burn threshold, you can no longer reduce your burn until you complete a full rest, at which point, subtract your burn threshold from your current burn, you then gain an amount of <strong>darkness</strong> equal to half the remaining burn, then remove the remaining burn. <strong>Darkness</strong> is permanant and cannot be removed by any means, once you reach 100 <strong>darkness</strong> you permanantly go blind in both eyes, you lose the Mangekyo Sharingan class mod and the sharingan clan feature.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Mangekyo Redux Class Mod",
+          "rules": "n5eb",
+          "book": "Homebrew"
+        },
+        "activation": {
+          "type": "none",
+          "cost": null,
+          "condition": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "type": {
+          "value": "classmod",
+          "subtype": "",
+          "nestedsubtype": ""
+        },
+        "requirements": "Mangekyo Redux",
+        "prerequisites": {
+          "level": null
+        },
+        "identifier": "malefic-burn"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "n5eb-classmod-library": {
+          "managed": true,
+          "category": "feature",
+          "classMod": "mangekyo-redux",
+          "contentVersion": "0.20.0"
+        }
+      }
+    },
+    {
+      "_id": "22d29e8d1e896c0e",
+      "name": "Malefic Prodigy",
+      "type": "feat",
+      "img": "modules/n5eb-classmod-library/assets/mangekyo-redux.svg",
+      "folder": "cec984d2f5568aaa",
+      "system": {
+        "description": {
+          "value": "<p>Beginning at first level of this class mod, increase your burn threshold by one for every five <strong>Malefic Awakening</strong> you have that remains unspent.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Mangekyo Redux Class Mod",
+          "rules": "n5eb",
+          "book": "Homebrew"
+        },
+        "activation": {
+          "type": "none",
+          "cost": null,
+          "condition": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "type": {
+          "value": "classmod",
+          "subtype": "",
+          "nestedsubtype": ""
+        },
+        "requirements": "Mangekyo Redux",
+        "prerequisites": {
+          "level": null
+        },
+        "identifier": "malefic-prodigy"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "n5eb-classmod-library": {
+          "managed": true,
+          "category": "feature",
+          "classMod": "mangekyo-redux",
+          "contentVersion": "0.20.0"
+        }
+      }
+    },
+    {
+      "_id": "945111d327fe55c0",
+      "name": "Susanoo Arts",
+      "type": "feat",
+      "img": "modules/n5eb-classmod-library/assets/mangekyo-redux.svg",
+      "folder": "cec984d2f5568aaa",
+      "system": {
+        "description": {
+          "value": "<p>Beginning at the second level of this class mod, you gain the first form of the Susanoo, The <strong>Ribcage Manifestation</strong> You may spend <strong>Malefic Awakening</strong> to enhance the capabilties of your Susanoo.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Mangekyo Redux Class Mod",
+          "rules": "n5eb",
+          "book": "Homebrew"
+        },
+        "activation": {
+          "type": "none",
+          "cost": null,
+          "condition": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "type": {
+          "value": "classmod",
+          "subtype": "",
+          "nestedsubtype": ""
+        },
+        "requirements": "Mangekyo Redux",
+        "prerequisites": {
+          "level": null
+        },
+        "identifier": "susanoo-arts"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "n5eb-classmod-library": {
+          "managed": true,
+          "category": "feature",
+          "classMod": "mangekyo-redux",
+          "contentVersion": "0.20.0"
+        }
+      }
+    },
+    {
+      "_id": "ae9233cfaac34047",
+      "name": "Eternal Mangekyo Sharingan",
+      "type": "feat",
+      "img": "modules/n5eb-classmod-library/assets/mangekyo-redux.svg",
+      "folder": "cec984d2f5568aaa",
+      "system": {
+        "description": {
+          "value": "<p>Beginning at 3rd level of this class mod, you discover one of the secrets of the Mangekyo Sharingan, the Eternal Mangekyo Sharingan, this power can only be achieved by removing the Mangekyo Sharingan from a diseased shinobi who bares them and having them implanted into yourself, once you have done so, your power with the mangekyo sharingan grows exponentially, reduce your <strong>Darkness</strong> to zero, you can no longer gain <strong>darkness</strong>, your sharingan eyes are able to recover from the strain of its power much better then before, you remove burn each time you would rest, instead of once between types of rests. When you would accumulate burn, if you exceed an amount equal to double your burn threshold, your sharingan will protect itself from permanant damage by deactivating itself, you may not gain the benefits of the Mangekyo sharingan or the sharingan clan feature until you reduce your burn bellow twice your burn threshold.</p><p>Additionally, When you gain the Eternal Mangekyo Sharingan you gain 30 <strong>Malefic Awakening</strong>.</p><p><em>Automation: tick “Eternal Mangekyo” in the Mangekyo tracker once the eyes have been implanted.</em></p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Mangekyo Redux Class Mod",
+          "rules": "n5eb",
+          "book": "Homebrew"
+        },
+        "activation": {
+          "type": "none",
+          "cost": null,
+          "condition": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "type": {
+          "value": "classmod",
+          "subtype": "",
+          "nestedsubtype": ""
+        },
+        "requirements": "Mangekyo Redux",
+        "prerequisites": {
+          "level": null
+        },
+        "identifier": "eternal-mangekyo-sharingan"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "n5eb-classmod-library": {
+          "managed": true,
+          "category": "feature",
+          "classMod": "mangekyo-redux",
+          "contentVersion": "0.20.0"
+        }
+      }
+    },
+    {
+      "_id": "67aa71ccdac5dc9d",
+      "name": "Mastered Mangekyo",
+      "type": "feat",
+      "img": "modules/n5eb-classmod-library/assets/mangekyo-redux.svg",
+      "folder": "cec984d2f5568aaa",
+      "system": {
+        "description": {
+          "value": "<p>Beginning at the third level of this class mod, choose one Malefic Art you have, you gain an addtional 20 <strong>Malefic Awakening</strong> which may only be used purchasing talents for the chosen art, additionally reduce the chakra cost of your chosen art by 2, and the burn cost by 1.</p><p><em>Automation: choose the mastered art in the Mangekyo tracker. The 20 bonus points can only pay for that art's talents; its Chakra cost is reduced by 2 and its Burn by 1.</em></p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Mangekyo Redux Class Mod",
+          "rules": "n5eb",
+          "book": "Homebrew"
+        },
+        "activation": {
+          "type": "none",
+          "cost": null,
+          "condition": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "type": {
+          "value": "classmod",
+          "subtype": "",
+          "nestedsubtype": ""
+        },
+        "requirements": "Mangekyo Redux",
+        "prerequisites": {
+          "level": null
+        },
+        "identifier": "mastered-mangekyo"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "n5eb-classmod-library": {
+          "managed": true,
+          "category": "feature",
+          "classMod": "mangekyo-redux",
+          "contentVersion": "0.20.0"
+        }
+      }
+    },
+    {
+      "_id": "25b54de08a1cacaa",
+      "name": "Amaterasu",
+      "type": "spell",
+      "img": "modules/n5eb-classmod-library/assets/mangekyo-redux.svg",
+      "folder": "ff407f0a822ff36c",
+      "system": {
+        "description": {
+          "value": "<p><strong>Classification:</strong> Malefic Art</p><p><strong>Cost:</strong> 9 Chakra, 3 Burn.</p><p><strong>Keywords:</strong> Ninjutsu, Clash.</p><p><strong>Description:</strong> You produce the highest level of fire release said to represent the material world and Light. Your Flames are Black and will never stop burning. When you would cast either of the following jutsu, you may pay the cost of this art and grant the jutsu the <strong>Malefic</strong> keyword, a jutsu with the <strong>Malefic</strong> keyword counts as a <strong>Malefic Art</strong>, If a creature fails a saving throw or takes damage from a jutsu with the <strong>Malefic</strong> keyword, the target gains the burned condition for 1 minute, which always deals maximum damage and cannot be extinguished, ignores resistance and immunities and ignores the burned conditions stack limit.</p><ul><li>Uchiha Ember Bullets</li><li>Uchiha Flame Ball</li></ul><p>If you do not know these jutsu, you may learn them as part of this art, but they may only be cast when granting them the <strong>Malefic</strong> keyword.</p><p>By spending 18 Malefic Awakening Points you gain access to the Amatesasu, Upon gaining this you gain the following Art.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Mangekyo Redux Class Mod",
+          "rules": "n5eb",
+          "book": "Homebrew"
+        },
+        "activation": {
+          "type": "special",
+          "cost": null,
+          "condition": ""
+        },
+        "duration": {
+          "value": "",
+          "units": "inst"
+        },
+        "target": {
+          "value": "",
+          "width": null,
+          "units": "",
+          "type": "",
+          "prompt": true
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": "self"
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "ability": "art",
+        "actionType": "util",
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "formula": "",
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "art"
+        },
+        "level": 0,
+        "rank": "e",
+        "school": "trs",
+        "preparation": {
+          "mode": "prepared",
+          "prepared": false
+        },
+        "attack": {
+          "bonus": "",
+          "flat": false
+        },
+        "properties": [],
+        "identifier": "amaterasu",
+        "jutsu": {
+          "components": [
+            "cm"
+          ],
+          "keywords": [
+            "ninjutsu",
+            "clash",
+            "fire-release"
+          ],
+          "countsKnown": false,
+          "ability": "",
+          "type": "ninjutsu"
+        },
+        "chakra": {
+          "cost": "9",
+          "scaling": {
+            "mode": "none",
+            "value": 0
+          },
+          "special": "Malefic Art: 9 Chakra, 3 Burn."
+        },
+        "method": "spell",
+        "prepared": 0,
+        "sourceItem": "classmod:mangekyo-redux"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "n5eb": {
+          "classmodArt": {
+            "classmod": "mangekyo-redux"
+          }
+        },
+        "n5eb-classmod-library": {
+          "managed": true,
+          "category": "art",
+          "classMod": "mangekyo-redux",
+          "contentVersion": "0.20.0",
+          "maleficArt": true,
+          "burnCost": 3,
+          "artFamily": "amaterasu",
+          "awakeningCost": 18,
+          "prerequisites": []
+        }
+      }
+    },
+    {
+      "_id": "cbf4816c7c9715b4",
+      "name": "Blaze Release: Amaterasu!",
+      "type": "spell",
+      "img": "modules/n5eb-classmod-library/assets/mangekyo-redux.svg",
+      "folder": "3f3ed21abc261624",
+      "system": {
+        "description": {
+          "value": "<p><strong>Classification:</strong> Malefic Art</p><p><strong>Rank:</strong> D-Rank</p><p><strong>Casting Time:</strong> 1 Action</p><p><strong>Range:</strong> 60ft</p><p><strong>Duration:</strong> Instant</p><p><strong>Components:</strong> CM</p><p><strong>Cost:</strong> 4 Chakra</p><p><strong>Keywords:</strong> Hijutsu, Ninjutsu, Fire Release, Clash, Malefic.</p><p><strong>Description:</strong> You focus your chakra into your eye and stare at a target, black flames burst from the location you are staring. Target a creature within range, target must make a dexterity saving throw, on a failed save they take 3d10 + 3 Fire damage and gain 1 rank of burn, on a successful they take half as much damage and no further effects. Creatures without Chakra Sight make this saving throw at a -2 Penalty.</p><p><strong>At Higher Ranks</strong> For each rank this jutsu is cast above D-Rank, increase the cost of this jutsu by 3, the damage by 3d10 + 3 and the ranks of burn by +1.</p><p>Blaze Release is the black flames Amaterasu and Kagutsuchi to shape those black flames into powerful jutsu. To cast these jutsu, you must pay the cost of the Amaterasu Mangekyo art as part of the jutsu's casting, these jutsu are Arts and count as Uchiha clan Hijutsu.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Mangekyo Redux Class Mod",
+          "rules": "n5eb",
+          "book": "Homebrew"
+        },
+        "activation": {
+          "type": "action",
+          "cost": 1,
+          "condition": ""
+        },
+        "duration": {
+          "value": "",
+          "units": "inst"
+        },
+        "target": {
+          "value": "",
+          "width": null,
+          "units": "",
+          "type": "",
+          "prompt": true
+        },
+        "range": {
+          "value": 60,
+          "long": null,
+          "units": "ft"
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "ability": "art",
+        "actionType": "save",
+        "damage": {
+          "parts": [
+            [
+              "3d10 + 3",
+              "fire"
+            ]
+          ],
+          "versatile": ""
+        },
+        "formula": "",
+        "save": {
+          "ability": "dex",
+          "dc": null,
+          "scaling": "art"
+        },
+        "level": 0,
+        "rank": "e",
+        "school": "trs",
+        "preparation": {
+          "mode": "prepared",
+          "prepared": false
+        },
+        "attack": {
+          "bonus": "",
+          "flat": false
+        },
+        "properties": [],
+        "identifier": "blaze-release-amaterasu",
+        "jutsu": {
+          "components": [
+            "cm"
+          ],
+          "keywords": [
+            "hijutsu",
+            "ninjutsu",
+            "fire-release",
+            "clash"
+          ],
+          "countsKnown": false,
+          "ability": "",
+          "type": "ninjutsu"
+        },
+        "chakra": {
+          "cost": "4",
+          "scaling": {
+            "mode": "none",
+            "value": 0
+          },
+          "special": ""
+        },
+        "method": "spell",
+        "prepared": 0,
+        "sourceItem": "classmod:mangekyo-redux"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "n5eb": {
+          "classmodArt": {
+            "classmod": "mangekyo-redux"
+          }
+        },
+        "n5eb-classmod-library": {
+          "managed": true,
+          "category": "art",
+          "classMod": "mangekyo-redux",
+          "contentVersion": "0.20.0",
+          "maleficArt": true,
+          "burnCost": 0,
+          "artFamily": "amaterasu",
+          "blazeRelease": true,
+          "grantedBy": "kagutsuchi-i"
+        }
+      }
+    },
+    {
+      "_id": "1043c6fd00def7e9",
+      "name": "Blaze Release: Flame Blade",
+      "type": "spell",
+      "img": "modules/n5eb-classmod-library/assets/mangekyo-redux.svg",
+      "folder": "3f3ed21abc261624",
+      "system": {
+        "description": {
+          "value": "<p><strong>Classification:</strong> Malefic Art</p><p><strong>Rank:</strong> D-Rank</p><p><strong>Casting Time:</strong> 1 Action</p><p><strong>Range:</strong> Self (20ft Line)</p><p><strong>Duration:</strong> Instant</p><p><strong>Components:</strong> CM</p><p><strong>Cost:</strong> 4 Chakra</p><p><strong>Keywords:</strong> Hijutsu, Ninjutsu, Fire Release, Clash, Malefic.</p><p><strong>Description:</strong> You ingulf your hand in the black flames of the amaterasu before flinging that flame in a wave infont of you, creating a half moon crescent blade of black flames, make a Malefic attack roll, compare the result of your attack roll to all creatures in 20ft long, 10ft wide line eminating from you, on a hit you deal 2d10 Fire Damage, targets damaged by this jutsu gain 1 rank of burn.</p><p><strong>At Higher Ranks</strong> For each rank this jutsu is cast above D-Rank, increase the cost of this jutsu by 3, the damage by 2d10 and the ranks of burn by +1.</p><p>Blaze Release is the black flames Amaterasu and Kagutsuchi to shape those black flames into powerful jutsu. To cast these jutsu, you must pay the cost of the Amaterasu Mangekyo art as part of the jutsu's casting, these jutsu are Arts and count as Uchiha clan Hijutsu.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Mangekyo Redux Class Mod",
+          "rules": "n5eb",
+          "book": "Homebrew"
+        },
+        "activation": {
+          "type": "action",
+          "cost": 1,
+          "condition": ""
+        },
+        "duration": {
+          "value": "",
+          "units": "inst"
+        },
+        "target": {
+          "value": "",
+          "width": null,
+          "units": "",
+          "type": "",
+          "prompt": true
+        },
+        "range": {
+          "value": 20,
+          "long": null,
+          "units": "ft"
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "ability": "art",
+        "actionType": "rsak",
+        "damage": {
+          "parts": [
+            [
+              "2d10",
+              "fire"
+            ]
+          ],
+          "versatile": ""
+        },
+        "formula": "",
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "art"
+        },
+        "level": 0,
+        "rank": "e",
+        "school": "trs",
+        "preparation": {
+          "mode": "prepared",
+          "prepared": false
+        },
+        "attack": {
+          "bonus": "",
+          "flat": false
+        },
+        "properties": [],
+        "identifier": "blaze-release-flame-blade",
+        "jutsu": {
+          "components": [
+            "cm"
+          ],
+          "keywords": [
+            "hijutsu",
+            "ninjutsu",
+            "fire-release",
+            "clash"
+          ],
+          "countsKnown": false,
+          "ability": "",
+          "type": "ninjutsu"
+        },
+        "chakra": {
+          "cost": "4",
+          "scaling": {
+            "mode": "none",
+            "value": 0
+          },
+          "special": ""
+        },
+        "method": "spell",
+        "prepared": 0,
+        "sourceItem": "classmod:mangekyo-redux"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "n5eb": {
+          "classmodArt": {
+            "classmod": "mangekyo-redux"
+          }
+        },
+        "n5eb-classmod-library": {
+          "managed": true,
+          "category": "art",
+          "classMod": "mangekyo-redux",
+          "contentVersion": "0.20.0",
+          "maleficArt": true,
+          "burnCost": 0,
+          "artFamily": "amaterasu",
+          "blazeRelease": true,
+          "grantedBy": "kagutsuchi-i"
+        }
+      }
+    },
+    {
+      "_id": "01ba7ee875c301a6",
+      "name": "Blaze Release: Onyx Infusion",
+      "type": "spell",
+      "img": "modules/n5eb-classmod-library/assets/mangekyo-redux.svg",
+      "folder": "3f3ed21abc261624",
+      "system": {
+        "description": {
+          "value": "<p><strong>Classification:</strong> Malefic Art</p><p><strong>Rank:</strong> D-Rank</p><p><strong>Casting Time:</strong> 1 Bonus Action</p><p><strong>Range:</strong> Self</p><p><strong>Duration:</strong> Instant</p><p><strong>Components:</strong> CM</p><p><strong>Cost:</strong> 4 Chakra</p><p><strong>Keywords:</strong> Hijutsu, Ninjutsu, Fire Release, Malefic.</p><p><strong>Description:</strong> <em>This jutsu must be cast immediately before casting another jutsu with the Fire Release keyword</em></p><p>You channel the power of the Amaterasu into your basic Fire release techniques, The next fire release jutsu you cast before the end of the current turn deals an additional 2d8 Fire damage, once per casting.</p><p><strong>At Higher Ranks</strong> For each rank this jutsu is cast above D-Rank, increase the cost of this jutsu by 3, the damage by 2d8.</p><p>Blaze Release is the black flames Amaterasu and Kagutsuchi to shape those black flames into powerful jutsu. To cast these jutsu, you must pay the cost of the Amaterasu Mangekyo art as part of the jutsu's casting, these jutsu are Arts and count as Uchiha clan Hijutsu.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Mangekyo Redux Class Mod",
+          "rules": "n5eb",
+          "book": "Homebrew"
+        },
+        "activation": {
+          "type": "bonus",
+          "cost": 1,
+          "condition": ""
+        },
+        "duration": {
+          "value": "",
+          "units": "inst"
+        },
+        "target": {
+          "value": "",
+          "width": null,
+          "units": "",
+          "type": "",
+          "prompt": true
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": "self"
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "ability": "art",
+        "actionType": "util",
+        "damage": {
+          "parts": [
+            [
+              "2d8",
+              "fire"
+            ]
+          ],
+          "versatile": ""
+        },
+        "formula": "",
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "art"
+        },
+        "level": 0,
+        "rank": "e",
+        "school": "trs",
+        "preparation": {
+          "mode": "prepared",
+          "prepared": false
+        },
+        "attack": {
+          "bonus": "",
+          "flat": false
+        },
+        "properties": [],
+        "identifier": "blaze-release-onyx-infusion",
+        "jutsu": {
+          "components": [
+            "cm"
+          ],
+          "keywords": [
+            "hijutsu",
+            "ninjutsu",
+            "fire-release",
+            "clash"
+          ],
+          "countsKnown": false,
+          "ability": "",
+          "type": "ninjutsu"
+        },
+        "chakra": {
+          "cost": "4",
+          "scaling": {
+            "mode": "none",
+            "value": 0
+          },
+          "special": ""
+        },
+        "method": "spell",
+        "prepared": 0,
+        "sourceItem": "classmod:mangekyo-redux"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "n5eb": {
+          "classmodArt": {
+            "classmod": "mangekyo-redux"
+          }
+        },
+        "n5eb-classmod-library": {
+          "managed": true,
+          "category": "art",
+          "classMod": "mangekyo-redux",
+          "contentVersion": "0.20.0",
+          "maleficArt": true,
+          "burnCost": 0,
+          "artFamily": "amaterasu",
+          "blazeRelease": true,
+          "grantedBy": "kagutsuchi-i"
+        }
+      }
+    },
+    {
+      "_id": "2582314120a9811b",
+      "name": "Blaze Release: Honoikazuchi",
+      "type": "spell",
+      "img": "modules/n5eb-classmod-library/assets/mangekyo-redux.svg",
+      "folder": "3f3ed21abc261624",
+      "system": {
+        "description": {
+          "value": "<p><strong>Classification:</strong> Malefic Art</p><p><strong>Rank:</strong> D-Rank</p><p><strong>Casting Time:</strong> 1 Reaction, When you take damage.</p><p><strong>Range:</strong> Self</p><p><strong>Duration:</strong> Instant</p><p><strong>Components:</strong> CM</p><p><strong>Cost:</strong> 4 Chakra</p><p><strong>Keywords:</strong> Hijutsu, Ninjutsu, Fire Release, Clash, Malefic.</p><p><strong>Description:</strong> You channel the Amaterasu around your body, manifesting net of black flame spikes shooting out around you, impaling and burning creatures around you. Until the start of your next turn,  Reduce any incoming damage by 2d8 + Your ninjutsu modifier, a creature that hits you with a melee attack for the duration of this jutsu takes an equal amount of fire damage, ignoring DR.</p><p><strong>At Higher Ranks</strong> For each rank this jutsu is cast above D-Rank, increase the cost of this jutsu by 3, the damage reduced by 2d8.</p><p>Blaze Release is the black flames Amaterasu and Kagutsuchi to shape those black flames into powerful jutsu. To cast these jutsu, you must pay the cost of the Amaterasu Mangekyo art as part of the jutsu's casting, these jutsu are Arts and count as Uchiha clan Hijutsu.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Mangekyo Redux Class Mod",
+          "rules": "n5eb",
+          "book": "Homebrew"
+        },
+        "activation": {
+          "type": "reaction",
+          "cost": 1,
+          "condition": ""
+        },
+        "duration": {
+          "value": "",
+          "units": "inst"
+        },
+        "target": {
+          "value": "",
+          "width": null,
+          "units": "",
+          "type": "",
+          "prompt": true
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": "self"
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "ability": "art",
+        "actionType": "util",
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "formula": "",
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "art"
+        },
+        "level": 0,
+        "rank": "e",
+        "school": "trs",
+        "preparation": {
+          "mode": "prepared",
+          "prepared": false
+        },
+        "attack": {
+          "bonus": "",
+          "flat": false
+        },
+        "properties": [],
+        "identifier": "blaze-release-honoikazuchi",
+        "jutsu": {
+          "components": [
+            "cm"
+          ],
+          "keywords": [
+            "hijutsu",
+            "ninjutsu",
+            "fire-release",
+            "clash"
+          ],
+          "countsKnown": false,
+          "ability": "",
+          "type": "ninjutsu"
+        },
+        "chakra": {
+          "cost": "4",
+          "scaling": {
+            "mode": "none",
+            "value": 0
+          },
+          "special": ""
+        },
+        "method": "spell",
+        "prepared": 0,
+        "sourceItem": "classmod:mangekyo-redux"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "n5eb": {
+          "classmodArt": {
+            "classmod": "mangekyo-redux"
+          }
+        },
+        "n5eb-classmod-library": {
+          "managed": true,
+          "category": "art",
+          "classMod": "mangekyo-redux",
+          "contentVersion": "0.20.0",
+          "maleficArt": true,
+          "burnCost": 0,
+          "artFamily": "amaterasu",
+          "blazeRelease": true,
+          "grantedBy": "kagutsuchi-i"
+        }
+      }
+    },
+    {
+      "_id": "8d082f344b2b7cd7",
+      "name": "Blaze Release: Black Wall",
+      "type": "spell",
+      "img": "modules/n5eb-classmod-library/assets/mangekyo-redux.svg",
+      "folder": "3f3ed21abc261624",
+      "system": {
+        "description": {
+          "value": "<p><strong>Classification:</strong> Malefic Art</p><p><strong>Rank:</strong> D-Rank</p><p><strong>Casting Time:</strong> 1 Action</p><p><strong>Range:</strong> 30ft</p><p><strong>Duration:</strong> Instant</p><p><strong>Components:</strong> CM</p><p><strong>Cost:</strong> 4 Chakra</p><p><strong>Keywords:</strong> Hijutsu, Ninjutsu, Fire Release, Clash, Malefic.</p><p><strong>Description:</strong> You draw a wall of black fire using the Amaterasu, choose a point within range, that space ignites into black flames, from that space you draw one continuous line through spaces you can see, the line may turn and move in any direction you choose, it must remain in contact with a solid object, the drawn line may be a total of 60ft long, starting from your chosen space, for the duration of this jutsu each space within your line ignites with black flame, any creatures inside that space, start their turn in that space, or move into that space for the first time in a turn, must attempt a constitution saving throw or take 4d12 fire damage and gains 2 ranks of burn, half as much damage and no further effects on a successful saving throw.</p><p><strong>At Higher Ranks</strong> For each rank this jutsu is cast above D-Rank, increase the cost of this jutsu by 3, the damage reduced by 2d12.</p><p>Blaze Release is the black flames Amaterasu and Kagutsuchi to shape those black flames into powerful jutsu. To cast these jutsu, you must pay the cost of the Amaterasu Mangekyo art as part of the jutsu's casting, these jutsu are Arts and count as Uchiha clan Hijutsu.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Mangekyo Redux Class Mod",
+          "rules": "n5eb",
+          "book": "Homebrew"
+        },
+        "activation": {
+          "type": "action",
+          "cost": 1,
+          "condition": ""
+        },
+        "duration": {
+          "value": "",
+          "units": "inst"
+        },
+        "target": {
+          "value": "",
+          "width": null,
+          "units": "",
+          "type": "",
+          "prompt": true
+        },
+        "range": {
+          "value": 30,
+          "long": null,
+          "units": "ft"
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "ability": "art",
+        "actionType": "save",
+        "damage": {
+          "parts": [
+            [
+              "4d12",
+              "fire"
+            ]
+          ],
+          "versatile": ""
+        },
+        "formula": "",
+        "save": {
+          "ability": "con",
+          "dc": null,
+          "scaling": "art"
+        },
+        "level": 0,
+        "rank": "e",
+        "school": "trs",
+        "preparation": {
+          "mode": "prepared",
+          "prepared": false
+        },
+        "attack": {
+          "bonus": "",
+          "flat": false
+        },
+        "properties": [],
+        "identifier": "blaze-release-black-wall",
+        "jutsu": {
+          "components": [
+            "cm"
+          ],
+          "keywords": [
+            "hijutsu",
+            "ninjutsu",
+            "fire-release",
+            "clash"
+          ],
+          "countsKnown": false,
+          "ability": "",
+          "type": "ninjutsu"
+        },
+        "chakra": {
+          "cost": "4",
+          "scaling": {
+            "mode": "none",
+            "value": 0
+          },
+          "special": ""
+        },
+        "method": "spell",
+        "prepared": 0,
+        "sourceItem": "classmod:mangekyo-redux"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "n5eb": {
+          "classmodArt": {
+            "classmod": "mangekyo-redux"
+          }
+        },
+        "n5eb-classmod-library": {
+          "managed": true,
+          "category": "art",
+          "classMod": "mangekyo-redux",
+          "contentVersion": "0.20.0",
+          "maleficArt": true,
+          "burnCost": 0,
+          "artFamily": "amaterasu",
+          "blazeRelease": true,
+          "grantedBy": "kagutsuchi-i"
+        }
+      }
+    },
+    {
+      "_id": "9a55df47c4ffa5bb",
+      "name": "Kagutsuchi I",
+      "type": "feat",
+      "img": "modules/n5eb-classmod-library/assets/mangekyo-redux.svg",
+      "folder": "ff407f0a822ff36c",
+      "system": {
+        "description": {
+          "value": "<p><strong>Cost:</strong> 6 Malefic Awakening</p><p><strong>Prerequisites:</strong> Amaterasu</p><p>You gain access to the \"Blaze Release\" arts, you learn all of these arts upto the highest rank jutsu you may learn, you may only cast these arts by paying the cost of the Amaterasu art as part of them.</p><p>(Blaze Release is found at the end of this class mod)</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Mangekyo Redux Class Mod",
+          "rules": "n5eb",
+          "book": "Homebrew"
+        },
+        "activation": {
+          "type": "none",
+          "cost": null,
+          "condition": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "type": {
+          "value": "classmod",
+          "subtype": "",
+          "nestedsubtype": ""
+        },
+        "requirements": "Mangekyo Redux",
+        "prerequisites": {
+          "level": null
+        },
+        "identifier": "kagutsuchi-i",
+        "advancement": {
+          "blaze": {
+            "_id": "765e498bb891aaad",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                {
+                  "uuid": "Compendium.world.n5eb-custom-class-mods.Item.cbf4816c7c9715b4",
+                  "optional": false
+                },
+                {
+                  "uuid": "Compendium.world.n5eb-custom-class-mods.Item.1043c6fd00def7e9",
+                  "optional": false
+                },
+                {
+                  "uuid": "Compendium.world.n5eb-custom-class-mods.Item.01ba7ee875c301a6",
+                  "optional": false
+                },
+                {
+                  "uuid": "Compendium.world.n5eb-custom-class-mods.Item.2582314120a9811b",
+                  "optional": false
+                },
+                {
+                  "uuid": "Compendium.world.n5eb-custom-class-mods.Item.8d082f344b2b7cd7",
+                  "optional": false
+                }
+              ],
+              "optional": false,
+              "spell": null
+            },
+            "value": {},
+            "level": 0,
+            "title": "Blaze Release",
+            "hint": ""
+          }
+        }
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "n5eb-classmod-library": {
+          "managed": true,
+          "category": "feature",
+          "classMod": "mangekyo-redux",
+          "contentVersion": "0.20.0",
+          "awakeningCost": 6,
+          "prerequisites": [
+            "amaterasu"
+          ],
+          "artFamily": "amaterasu"
+        }
+      }
+    },
+    {
+      "_id": "7e0e5708d3073b9b",
+      "name": "Kagutsuchi II",
+      "type": "feat",
+      "img": "modules/n5eb-classmod-library/assets/mangekyo-redux.svg",
+      "folder": "ff407f0a822ff36c",
+      "system": {
+        "description": {
+          "value": "<p><strong>Cost:</strong> 6 Malefic Awakening</p><p><strong>Prerequisites:</strong> Amaterasu, Kagutsuchi I</p><p>You may cast \"Blaze Release\" arts as jutsu, when you do so you are not required to pay the cost of amaterasu and they lose the <strong>Malefic</strong> keyword, when cast in this way they do not count as arts.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Mangekyo Redux Class Mod",
+          "rules": "n5eb",
+          "book": "Homebrew"
+        },
+        "activation": {
+          "type": "none",
+          "cost": null,
+          "condition": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "type": {
+          "value": "classmod",
+          "subtype": "",
+          "nestedsubtype": ""
+        },
+        "requirements": "Mangekyo Redux",
+        "prerequisites": {
+          "level": null
+        },
+        "identifier": "kagutsuchi-ii"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "n5eb-classmod-library": {
+          "managed": true,
+          "category": "feature",
+          "classMod": "mangekyo-redux",
+          "contentVersion": "0.20.0",
+          "awakeningCost": 6,
+          "prerequisites": [
+            "amaterasu",
+            "kagutsuchi-i"
+          ],
+          "artFamily": "amaterasu"
+        }
+      }
+    },
+    {
+      "_id": "eeae259fd5717241",
+      "name": "Kagutsuchi III",
+      "type": "feat",
+      "img": "modules/n5eb-classmod-library/assets/mangekyo-redux.svg",
+      "folder": "ff407f0a822ff36c",
+      "system": {
+        "description": {
+          "value": "<p><strong>Cost:</strong> 6 Malefic Awakening</p><p><strong>Prerequisites:</strong> Amaterasu, Kagutsuchi II</p><p>When you gain this talent, you may choose one ninjutsu you know that deals direct damage as a result of attack roll or saving throw, That jutsu becomes your <strong>Onyx</strong> jutsu, as part of casting your <strong>Onyx</strong> jutsu you may choose to pay the cost of amaterasu, when you do so it gains the fire release and <strong>Malefic</strong> keywords.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Mangekyo Redux Class Mod",
+          "rules": "n5eb",
+          "book": "Homebrew"
+        },
+        "activation": {
+          "type": "none",
+          "cost": null,
+          "condition": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "type": {
+          "value": "classmod",
+          "subtype": "",
+          "nestedsubtype": ""
+        },
+        "requirements": "Mangekyo Redux",
+        "prerequisites": {
+          "level": null
+        },
+        "identifier": "kagutsuchi-iii"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "n5eb-classmod-library": {
+          "managed": true,
+          "category": "feature",
+          "classMod": "mangekyo-redux",
+          "contentVersion": "0.20.0",
+          "awakeningCost": 6,
+          "prerequisites": [
+            "amaterasu",
+            "kagutsuchi-ii"
+          ],
+          "artFamily": "amaterasu"
+        }
+      }
+    },
+    {
+      "_id": "bd5ae8ecab5af236",
+      "name": "Dominating Flame I",
+      "type": "feat",
+      "img": "modules/n5eb-classmod-library/assets/mangekyo-redux.svg",
+      "folder": "ff407f0a822ff36c",
+      "system": {
+        "description": {
+          "value": "<p><strong>Cost:</strong> 6 Malefic Awakening</p><p><strong>Prerequisites:</strong> Amaterasu</p><p>When you would clash using a jutsu with the <strong>Malefic</strong> keyword, you always roll at advantage.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Mangekyo Redux Class Mod",
+          "rules": "n5eb",
+          "book": "Homebrew"
+        },
+        "activation": {
+          "type": "none",
+          "cost": null,
+          "condition": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "type": {
+          "value": "classmod",
+          "subtype": "",
+          "nestedsubtype": ""
+        },
+        "requirements": "Mangekyo Redux",
+        "prerequisites": {
+          "level": null
+        },
+        "identifier": "dominating-flame-i"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "n5eb-classmod-library": {
+          "managed": true,
+          "category": "feature",
+          "classMod": "mangekyo-redux",
+          "contentVersion": "0.20.0",
+          "awakeningCost": 6,
+          "prerequisites": [
+            "amaterasu"
+          ],
+          "artFamily": "amaterasu"
+        }
+      }
+    },
+    {
+      "_id": "e2142b0a93a51fc8",
+      "name": "Dominating Flame II",
+      "type": "feat",
+      "img": "modules/n5eb-classmod-library/assets/mangekyo-redux.svg",
+      "folder": "ff407f0a822ff36c",
+      "system": {
+        "description": {
+          "value": "<p><strong>Cost:</strong> 6 Malefic Awakening</p><p><strong>Prerequisites:</strong> Amaterasu, Dominationg Flame I</p><p>jutsu with the <strong>Malefic</strong> keyword, that would clash with another Jutsu, automatically wins.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Mangekyo Redux Class Mod",
+          "rules": "n5eb",
+          "book": "Homebrew"
+        },
+        "activation": {
+          "type": "none",
+          "cost": null,
+          "condition": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "type": {
+          "value": "classmod",
+          "subtype": "",
+          "nestedsubtype": ""
+        },
+        "requirements": "Mangekyo Redux",
+        "prerequisites": {
+          "level": null
+        },
+        "identifier": "dominating-flame-ii"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "n5eb-classmod-library": {
+          "managed": true,
+          "category": "feature",
+          "classMod": "mangekyo-redux",
+          "contentVersion": "0.20.0",
+          "awakeningCost": 6,
+          "prerequisites": [
+            "amaterasu",
+            "dominating-flame-i"
+          ],
+          "artFamily": "amaterasu"
+        }
+      }
+    },
+    {
+      "_id": "a4cebcce7868baaa",
+      "name": "Eternal Flame",
+      "type": "feat",
+      "img": "modules/n5eb-classmod-library/assets/mangekyo-redux.svg",
+      "folder": "ff407f0a822ff36c",
+      "system": {
+        "description": {
+          "value": "<p><strong>Cost:</strong> 6 Malefic Awakening</p><p><strong>Prerequisites:</strong> Amaterasu</p><p>When jutsu with the <strong>Malefic</strong> Keyword that would create flames or ignite an object, those flames duration become \"Until Dispeled\", these flames count as a B-Rank Ninjutsu for the sake of being dispeled.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Mangekyo Redux Class Mod",
+          "rules": "n5eb",
+          "book": "Homebrew"
+        },
+        "activation": {
+          "type": "none",
+          "cost": null,
+          "condition": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "type": {
+          "value": "classmod",
+          "subtype": "",
+          "nestedsubtype": ""
+        },
+        "requirements": "Mangekyo Redux",
+        "prerequisites": {
+          "level": null
+        },
+        "identifier": "eternal-flame"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "n5eb-classmod-library": {
+          "managed": true,
+          "category": "feature",
+          "classMod": "mangekyo-redux",
+          "contentVersion": "0.20.0",
+          "awakeningCost": 6,
+          "prerequisites": [
+            "amaterasu"
+          ],
+          "artFamily": "amaterasu"
+        }
+      }
+    },
+    {
+      "_id": "f243cbb52b3d1491",
+      "name": "Weaponized Flames",
+      "type": "feat",
+      "img": "modules/n5eb-classmod-library/assets/mangekyo-redux.svg",
+      "folder": "ff407f0a822ff36c",
+      "system": {
+        "description": {
+          "value": "<p><strong>Cost:</strong> 6 Malefic Awakening</p><p><strong>Prerequisites:</strong> Amaterasu, Kagutsuchi II</p><p>Your control over the Amaterasu has grown to such a degree that you may apply the power of the Amaterasu to objects without harming said objects. Add \"Fire Release: Flame Coat\" to the list of jutsu you may cast using Amaterasu. Creatures take the effects of the <strong>Malefic</strong> keyword as a result of \"Fire Release: Flame Coat\" Once per turn.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Mangekyo Redux Class Mod",
+          "rules": "n5eb",
+          "book": "Homebrew"
+        },
+        "activation": {
+          "type": "none",
+          "cost": null,
+          "condition": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "type": {
+          "value": "classmod",
+          "subtype": "",
+          "nestedsubtype": ""
+        },
+        "requirements": "Mangekyo Redux",
+        "prerequisites": {
+          "level": null
+        },
+        "identifier": "weaponized-flames"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "n5eb-classmod-library": {
+          "managed": true,
+          "category": "feature",
+          "classMod": "mangekyo-redux",
+          "contentVersion": "0.20.0",
+          "awakeningCost": 6,
+          "prerequisites": [
+            "amaterasu",
+            "kagutsuchi-ii"
+          ],
+          "artFamily": "amaterasu"
+        }
+      }
+    },
+    {
+      "_id": "b9b9506eeb48aa08",
+      "name": "Kamui",
+      "type": "spell",
+      "img": "modules/n5eb-classmod-library/assets/mangekyo-redux.svg",
+      "folder": "dd0be6a02f734a71",
+      "system": {
+        "description": {
+          "value": "<p><strong>Classification:</strong> Malefic Art</p><p><strong>Cost:</strong> 15 Chakra, 2 Burn.</p><p><strong>Keywords:</strong> Ninjutsu</p><p><strong>Description:</strong> You use your chakra to command and dominate the forces of time and space gaining the ability to make and control dimensional space. You always have a pocket dimension that this Malefic Art may refer to. This pocket dimension is yours and yours alone. This dimension is 500 feet in diameter in the shape of a sphere. If this dimension is ever destroyed, another one forms when you would gain the benefit of a long rest.</p><p>You may as an action, enter of exit your Kamui, appearing in the location your were in when you moved dimensions.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Mangekyo Redux Class Mod",
+          "rules": "n5eb",
+          "book": "Homebrew"
+        },
+        "activation": {
+          "type": "action",
+          "cost": 1,
+          "condition": ""
+        },
+        "duration": {
+          "value": "",
+          "units": "inst"
+        },
+        "target": {
+          "value": "",
+          "width": null,
+          "units": "",
+          "type": "",
+          "prompt": true
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": "self"
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "ability": "art",
+        "actionType": "util",
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "formula": "",
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "art"
+        },
+        "level": 0,
+        "rank": "e",
+        "school": "trs",
+        "preparation": {
+          "mode": "prepared",
+          "prepared": false
+        },
+        "attack": {
+          "bonus": "",
+          "flat": false
+        },
+        "properties": [],
+        "identifier": "kamui",
+        "jutsu": {
+          "components": [
+            "cm"
+          ],
+          "keywords": [
+            "ninjutsu"
+          ],
+          "countsKnown": false,
+          "ability": "",
+          "type": "ninjutsu"
+        },
+        "chakra": {
+          "cost": "15",
+          "scaling": {
+            "mode": "none",
+            "value": 0
+          },
+          "special": "Malefic Art: 15 Chakra, 2 Burn."
+        },
+        "method": "spell",
+        "prepared": 0,
+        "sourceItem": "classmod:mangekyo-redux"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "n5eb": {
+          "classmodArt": {
+            "classmod": "mangekyo-redux"
+          }
+        },
+        "n5eb-classmod-library": {
+          "managed": true,
+          "category": "art",
+          "classMod": "mangekyo-redux",
+          "contentVersion": "0.20.0",
+          "maleficArt": true,
+          "burnCost": 2,
+          "artFamily": "kamui",
+          "awakeningCost": 18,
+          "prerequisites": []
+        }
+      }
+    },
+    {
+      "_id": "10c796709d496b9a",
+      "name": "Short Range Kamui I",
+      "type": "feat",
+      "img": "modules/n5eb-classmod-library/assets/mangekyo-redux.svg",
+      "folder": "dd0be6a02f734a71",
+      "system": {
+        "description": {
+          "value": "<p><strong>Cost:</strong> 6 Malefic Awakening</p><p><strong>Prerequisites:</strong> Kamui</p><p>If you are touching a willing creature when you would use your action to enter of exit your Kamui, you may transport them between dimensions with you.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Mangekyo Redux Class Mod",
+          "rules": "n5eb",
+          "book": "Homebrew"
+        },
+        "activation": {
+          "type": "none",
+          "cost": null,
+          "condition": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "type": {
+          "value": "classmod",
+          "subtype": "",
+          "nestedsubtype": ""
+        },
+        "requirements": "Mangekyo Redux",
+        "prerequisites": {
+          "level": null
+        },
+        "identifier": "short-range-kamui-i"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "n5eb-classmod-library": {
+          "managed": true,
+          "category": "feature",
+          "classMod": "mangekyo-redux",
+          "contentVersion": "0.20.0",
+          "awakeningCost": 6,
+          "prerequisites": [
+            "kamui"
+          ],
+          "artFamily": "kamui"
+        }
+      }
+    },
+    {
+      "_id": "985b65a5b021dc83",
+      "name": "Short Range Kamui II",
+      "type": "spell",
+      "img": "modules/n5eb-classmod-library/assets/mangekyo-redux.svg",
+      "folder": "dd0be6a02f734a71",
+      "system": {
+        "description": {
+          "value": "<p><strong>Cost:</strong> 6 Malefic Awakening</p><p><strong>Prerequisites:</strong> Kamui, Short Range Kamui I</p><p>When you would successfully grapple or hit a creature with an unarmed strike, you may pay the cost of this art and force the target to make a dexterity saving throw vs your Malefic DC, on a failed save they are transported into or out of your Kamui Dimension.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Mangekyo Redux Class Mod",
+          "rules": "n5eb",
+          "book": "Homebrew"
+        },
+        "activation": {
+          "type": "special",
+          "cost": null,
+          "condition": ""
+        },
+        "duration": {
+          "value": "",
+          "units": "inst"
+        },
+        "target": {
+          "value": "",
+          "width": null,
+          "units": "",
+          "type": "",
+          "prompt": true
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": "self"
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "ability": "art",
+        "actionType": "save",
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "formula": "",
+        "save": {
+          "ability": "dex",
+          "dc": null,
+          "scaling": "art"
+        },
+        "level": 0,
+        "rank": "e",
+        "school": "trs",
+        "preparation": {
+          "mode": "prepared",
+          "prepared": false
+        },
+        "attack": {
+          "bonus": "",
+          "flat": false
+        },
+        "properties": [],
+        "identifier": "short-range-kamui-ii",
+        "jutsu": {
+          "components": [
+            "cm"
+          ],
+          "keywords": [
+            "ninjutsu"
+          ],
+          "countsKnown": false,
+          "ability": "",
+          "type": "ninjutsu"
+        },
+        "chakra": {
+          "cost": "15",
+          "scaling": {
+            "mode": "none",
+            "value": 0
+          },
+          "special": "Malefic Art: 15 Chakra, 2 Burn."
+        },
+        "method": "spell",
+        "prepared": 0,
+        "sourceItem": "classmod:mangekyo-redux"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "n5eb": {
+          "classmodArt": {
+            "classmod": "mangekyo-redux"
+          }
+        },
+        "n5eb-classmod-library": {
+          "managed": true,
+          "category": "art",
+          "classMod": "mangekyo-redux",
+          "contentVersion": "0.20.0",
+          "maleficArt": true,
+          "burnCost": 2,
+          "artFamily": "kamui",
+          "talent": true,
+          "awakeningCost": 6,
+          "prerequisites": [
+            "kamui",
+            "short-range-kamui-i"
+          ]
+        }
+      }
+    },
+    {
+      "_id": "7aabf335b9947ca9",
+      "name": "Defensive Kamui",
+      "type": "spell",
+      "img": "modules/n5eb-classmod-library/assets/mangekyo-redux.svg",
+      "folder": "dd0be6a02f734a71",
+      "system": {
+        "description": {
+          "value": "<p><strong>Cost:</strong> 6 Malefic Awakening</p><p><strong>Prerequisites:</strong> Kamui, Short Ranged Kamui I</p><p>As a reaction when you would be targetted by an effect, take damage, or make a saving throw of any kind, with the exception of genjutsu, you partially transfer your self into your Kamui to dodge the attack, Make a Malefic attack, if the result is equal to or higher then the attack roll or save DC of the triggering effect, you pass into your Kamui and are completely unharmed, you may do this for each instance of damage or effect you face this turn, until the start of your next turn you may pay this arts cost again to continue this reaction into the next turn.</p><p><em>Defensive Kamui:</em> while using it, you are vulnerable to damage from creatures that hold their action to attack you from inside your Kamui.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Mangekyo Redux Class Mod",
+          "rules": "n5eb",
+          "book": "Homebrew"
+        },
+        "activation": {
+          "type": "reaction",
+          "cost": 1,
+          "condition": ""
+        },
+        "duration": {
+          "value": "",
+          "units": "inst"
+        },
+        "target": {
+          "value": "",
+          "width": null,
+          "units": "",
+          "type": "",
+          "prompt": true
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": "self"
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "ability": "art",
+        "actionType": "util",
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "formula": "",
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "art"
+        },
+        "level": 0,
+        "rank": "e",
+        "school": "trs",
+        "preparation": {
+          "mode": "prepared",
+          "prepared": false
+        },
+        "attack": {
+          "bonus": "",
+          "flat": false
+        },
+        "properties": [],
+        "identifier": "defensive-kamui",
+        "jutsu": {
+          "components": [
+            "cm"
+          ],
+          "keywords": [
+            "ninjutsu"
+          ],
+          "countsKnown": false,
+          "ability": "",
+          "type": "ninjutsu"
+        },
+        "chakra": {
+          "cost": "15",
+          "scaling": {
+            "mode": "none",
+            "value": 0
+          },
+          "special": "Malefic Art: 15 Chakra, 2 Burn."
+        },
+        "method": "spell",
+        "prepared": 0,
+        "sourceItem": "classmod:mangekyo-redux"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "n5eb": {
+          "classmodArt": {
+            "classmod": "mangekyo-redux"
+          }
+        },
+        "n5eb-classmod-library": {
+          "managed": true,
+          "category": "art",
+          "classMod": "mangekyo-redux",
+          "contentVersion": "0.20.0",
+          "maleficArt": true,
+          "burnCost": 2,
+          "artFamily": "kamui",
+          "talent": true,
+          "awakeningCost": 6,
+          "prerequisites": [
+            "kamui",
+            "short-range-kamui-i"
+          ]
+        }
+      }
+    },
+    {
+      "_id": "904e4846ada48139",
+      "name": "Long Ranged Kamui I",
+      "type": "spell",
+      "img": "modules/n5eb-classmod-library/assets/mangekyo-redux.svg",
+      "folder": "dd0be6a02f734a71",
+      "system": {
+        "description": {
+          "value": "<p><strong>Cost:</strong> 6 Malefic Awakening</p><p><strong>Prerequisites:</strong> Kamui</p><p>As an action, you may pay this arts cost and target a creature within 90 feet of you, the targetted creature must attempt a dexterity saving throw, on a failed save they are warped into your Kamui dimension and take 10d8 force damage as a result, half as much damage and no effects on a successful save.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Mangekyo Redux Class Mod",
+          "rules": "n5eb",
+          "book": "Homebrew"
+        },
+        "activation": {
+          "type": "action",
+          "cost": 1,
+          "condition": ""
+        },
+        "duration": {
+          "value": "",
+          "units": "inst"
+        },
+        "target": {
+          "value": "",
+          "width": null,
+          "units": "",
+          "type": "",
+          "prompt": true
+        },
+        "range": {
+          "value": 90,
+          "long": null,
+          "units": "ft"
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "ability": "art",
+        "actionType": "save",
+        "damage": {
+          "parts": [
+            [
+              "10d8",
+              "force"
+            ]
+          ],
+          "versatile": ""
+        },
+        "formula": "",
+        "save": {
+          "ability": "dex",
+          "dc": null,
+          "scaling": "art"
+        },
+        "level": 0,
+        "rank": "e",
+        "school": "trs",
+        "preparation": {
+          "mode": "prepared",
+          "prepared": false
+        },
+        "attack": {
+          "bonus": "",
+          "flat": false
+        },
+        "properties": [],
+        "identifier": "long-ranged-kamui-i",
+        "jutsu": {
+          "components": [
+            "cm"
+          ],
+          "keywords": [
+            "ninjutsu"
+          ],
+          "countsKnown": false,
+          "ability": "",
+          "type": "ninjutsu"
+        },
+        "chakra": {
+          "cost": "15",
+          "scaling": {
+            "mode": "none",
+            "value": 0
+          },
+          "special": "Malefic Art: 15 Chakra, 2 Burn."
+        },
+        "method": "spell",
+        "prepared": 0,
+        "sourceItem": "classmod:mangekyo-redux"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "n5eb": {
+          "classmodArt": {
+            "classmod": "mangekyo-redux"
+          }
+        },
+        "n5eb-classmod-library": {
+          "managed": true,
+          "category": "art",
+          "classMod": "mangekyo-redux",
+          "contentVersion": "0.20.0",
+          "maleficArt": true,
+          "burnCost": 2,
+          "artFamily": "kamui",
+          "talent": true,
+          "awakeningCost": 6,
+          "prerequisites": [
+            "kamui"
+          ]
+        }
+      }
+    },
+    {
+      "_id": "9170ca066e03035b",
+      "name": "Long Ranged Kamui II",
+      "type": "feat",
+      "img": "modules/n5eb-classmod-library/assets/mangekyo-redux.svg",
+      "folder": "dd0be6a02f734a71",
+      "system": {
+        "description": {
+          "value": "<p><strong>Cost:</strong> 6 Malefic Awakening</p><p><strong>Prerequisites:</strong> Kamui, Long Ranged Kamui I</p><p>When you would use your Long Ranged Kamui ability, instead of targetting a creature you may target all creatures and objects within a 15 foot square, centered on a spot you can see within 90 feet.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Mangekyo Redux Class Mod",
+          "rules": "n5eb",
+          "book": "Homebrew"
+        },
+        "activation": {
+          "type": "none",
+          "cost": null,
+          "condition": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "type": {
+          "value": "classmod",
+          "subtype": "",
+          "nestedsubtype": ""
+        },
+        "requirements": "Mangekyo Redux",
+        "prerequisites": {
+          "level": null
+        },
+        "identifier": "long-ranged-kamui-ii"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "n5eb-classmod-library": {
+          "managed": true,
+          "category": "feature",
+          "classMod": "mangekyo-redux",
+          "contentVersion": "0.20.0",
+          "awakeningCost": 6,
+          "prerequisites": [
+            "kamui",
+            "long-ranged-kamui-i"
+          ],
+          "artFamily": "kamui"
+        }
+      }
+    },
+    {
+      "_id": "a2ea5290046565f5",
+      "name": "Reflexive Kamui I",
+      "type": "spell",
+      "img": "modules/n5eb-classmod-library/assets/mangekyo-redux.svg",
+      "folder": "dd0be6a02f734a71",
+      "system": {
+        "description": {
+          "value": "<p><strong>Cost:</strong> 6 Malefic Awakening</p><p><strong>Prerequisites:</strong> Kamui, Long Ranged Kamui I</p><p>As a reaction to a creature within 90 feet of you being targetted by a ranged attack, you may pay the cost of this art, the projectile pulled into your Kamui.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Mangekyo Redux Class Mod",
+          "rules": "n5eb",
+          "book": "Homebrew"
+        },
+        "activation": {
+          "type": "reaction",
+          "cost": 1,
+          "condition": ""
+        },
+        "duration": {
+          "value": "",
+          "units": "inst"
+        },
+        "target": {
+          "value": "",
+          "width": null,
+          "units": "",
+          "type": "",
+          "prompt": true
+        },
+        "range": {
+          "value": 90,
+          "long": null,
+          "units": "ft"
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "ability": "art",
+        "actionType": "util",
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "formula": "",
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "art"
+        },
+        "level": 0,
+        "rank": "e",
+        "school": "trs",
+        "preparation": {
+          "mode": "prepared",
+          "prepared": false
+        },
+        "attack": {
+          "bonus": "",
+          "flat": false
+        },
+        "properties": [],
+        "identifier": "reflexive-kamui-i",
+        "jutsu": {
+          "components": [
+            "cm"
+          ],
+          "keywords": [
+            "ninjutsu"
+          ],
+          "countsKnown": false,
+          "ability": "",
+          "type": "ninjutsu"
+        },
+        "chakra": {
+          "cost": "15",
+          "scaling": {
+            "mode": "none",
+            "value": 0
+          },
+          "special": "Malefic Art: 15 Chakra, 2 Burn."
+        },
+        "method": "spell",
+        "prepared": 0,
+        "sourceItem": "classmod:mangekyo-redux"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "n5eb": {
+          "classmodArt": {
+            "classmod": "mangekyo-redux"
+          }
+        },
+        "n5eb-classmod-library": {
+          "managed": true,
+          "category": "art",
+          "classMod": "mangekyo-redux",
+          "contentVersion": "0.20.0",
+          "maleficArt": true,
+          "burnCost": 2,
+          "artFamily": "kamui",
+          "talent": true,
+          "awakeningCost": 6,
+          "prerequisites": [
+            "kamui",
+            "long-ranged-kamui-i"
+          ]
+        }
+      }
+    },
+    {
+      "_id": "585748c40a1122fd",
+      "name": "Reflexive Kamui II",
+      "type": "spell",
+      "img": "modules/n5eb-classmod-library/assets/mangekyo-redux.svg",
+      "folder": "dd0be6a02f734a71",
+      "system": {
+        "description": {
+          "value": "<p><strong>Cost:</strong> 6 Malefic Awakening</p><p><strong>Prerequisites:</strong> Kamui, Long Ranged Kamui I</p><p>When you would use your Relexive Kamui, you may pay this arts cost an additional time to quickly pull the projectile back out of your Kamui, but alters its course to your advantage, choose a new target for the attack and make a Malefic attack roll, on a hit the creature takes the original damage and effects of the attack.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Mangekyo Redux Class Mod",
+          "rules": "n5eb",
+          "book": "Homebrew"
+        },
+        "activation": {
+          "type": "reaction",
+          "cost": 1,
+          "condition": ""
+        },
+        "duration": {
+          "value": "",
+          "units": "inst"
+        },
+        "target": {
+          "value": "",
+          "width": null,
+          "units": "",
+          "type": "",
+          "prompt": true
+        },
+        "range": {
+          "value": 90,
+          "long": null,
+          "units": "ft"
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "ability": "art",
+        "actionType": "util",
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "formula": "",
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "art"
+        },
+        "level": 0,
+        "rank": "e",
+        "school": "trs",
+        "preparation": {
+          "mode": "prepared",
+          "prepared": false
+        },
+        "attack": {
+          "bonus": "",
+          "flat": false
+        },
+        "properties": [],
+        "identifier": "reflexive-kamui-ii",
+        "jutsu": {
+          "components": [
+            "cm"
+          ],
+          "keywords": [
+            "ninjutsu"
+          ],
+          "countsKnown": false,
+          "ability": "",
+          "type": "ninjutsu"
+        },
+        "chakra": {
+          "cost": "15",
+          "scaling": {
+            "mode": "none",
+            "value": 0
+          },
+          "special": "Malefic Art: 15 Chakra, 2 Burn."
+        },
+        "method": "spell",
+        "prepared": 0,
+        "sourceItem": "classmod:mangekyo-redux"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "n5eb": {
+          "classmodArt": {
+            "classmod": "mangekyo-redux"
+          }
+        },
+        "n5eb-classmod-library": {
+          "managed": true,
+          "category": "art",
+          "classMod": "mangekyo-redux",
+          "contentVersion": "0.20.0",
+          "maleficArt": true,
+          "burnCost": 2,
+          "artFamily": "kamui",
+          "talent": true,
+          "awakeningCost": 6,
+          "prerequisites": [
+            "kamui",
+            "long-ranged-kamui-i"
+          ]
+        }
+      }
+    },
+    {
+      "_id": "f97be0ffa94d1d73",
+      "name": "Tsukuyomi",
+      "type": "spell",
+      "img": "modules/n5eb-classmod-library/assets/mangekyo-redux.svg",
+      "folder": "ae0476b6f84a20de",
+      "system": {
+        "description": {
+          "value": "<p><strong>Classification:</strong> Malefic Art</p><p><strong>Cost:</strong> 14 Chakra, 3 Burn.</p><p><strong>Keywords:</strong> Genjutsu, Visual.</p><p><strong>Description:</strong> You use your Sharingan to drill deep into the subconsciousness of a creature whom you can see and is looking at you. By making eye contact with a creature  you are able to inject a powerful illusion deep into the minds of your target.</p><ul><li>1 Action</li><li>Select one creature that you can see and whom you can make eye contact with, within 60 feet of you. Target creature makes a Wisdom Saving throw at Disadvantage vs your Malefic Save DC. If a creature has Chakra sight, they make the Saving throw without disadvantage, On a failed save, the target creature is mentally sealed inside an illusory world of your creation. The user and the target are both mentally transported to this world and remain there for 4d12 mental years. These years last until the end of your turn, but the target experiences each of these days in full.</li></ul><ul><li><strong>Torture:</strong> For each year they are trapped inside your illusory world, they take 1d8 psychic damage. At the end of the duration, the target creature is weakened and until they complete a long rest. Using this art in this way cost twice as much burn.</li></ul>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Mangekyo Redux Class Mod",
+          "rules": "n5eb",
+          "book": "Homebrew"
+        },
+        "activation": {
+          "type": "action",
+          "cost": 1,
+          "condition": ""
+        },
+        "duration": {
+          "value": "",
+          "units": "inst"
+        },
+        "target": {
+          "value": "",
+          "width": null,
+          "units": "",
+          "type": "",
+          "prompt": true
+        },
+        "range": {
+          "value": 60,
+          "long": null,
+          "units": "ft"
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "ability": "art",
+        "actionType": "save",
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "formula": "",
+        "save": {
+          "ability": "wis",
+          "dc": null,
+          "scaling": "art"
+        },
+        "level": 0,
+        "rank": "e",
+        "school": "trs",
+        "preparation": {
+          "mode": "prepared",
+          "prepared": false
+        },
+        "attack": {
+          "bonus": "",
+          "flat": false
+        },
+        "properties": [],
+        "identifier": "tsukuyomi",
+        "jutsu": {
+          "components": [
+            "cm"
+          ],
+          "keywords": [
+            "genjutsu",
+            "visual"
+          ],
+          "countsKnown": false,
+          "ability": "",
+          "type": "genjutsu"
+        },
+        "chakra": {
+          "cost": "14",
+          "scaling": {
+            "mode": "none",
+            "value": 0
+          },
+          "special": "Malefic Art: 14 Chakra, 3 Burn."
+        },
+        "method": "spell",
+        "prepared": 0,
+        "sourceItem": "classmod:mangekyo-redux"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "n5eb": {
+          "classmodArt": {
+            "classmod": "mangekyo-redux"
+          }
+        },
+        "n5eb-classmod-library": {
+          "managed": true,
+          "category": "art",
+          "classMod": "mangekyo-redux",
+          "contentVersion": "0.20.0",
+          "maleficArt": true,
+          "burnCost": 3,
+          "artFamily": "tsukuyomi",
+          "awakeningCost": 18,
+          "prerequisites": [],
+          "tortureDoublesBurn": true
+        }
+      }
+    },
+    {
+      "_id": "7beb618547ef0270",
+      "name": "Informative Genjutsu",
+      "type": "feat",
+      "img": "modules/n5eb-classmod-library/assets/mangekyo-redux.svg",
+      "folder": "ae0476b6f84a20de",
+      "system": {
+        "description": {
+          "value": "<p><strong>Cost:</strong> 7 Malefic Awakening</p><p><strong>Prerequisites:</strong> Tsukuyomi.</p><p>While a creature is under the effect of Tsukuyomi, instead of torturing the effected creature, you may choose to use the following effect instead.</p><ul><li><strong>Information:</strong> You can choose to end this effect on the target creature early without them needing to experience the full duration of this Art. You are able to communicate with the target for as long as you wish mentally, but at the end of your turn, the communication ends. While inside of this mind space, you cannot accomplish downtime activities, such as Learning or Creating a jutsu, learning a feat, or recuperating.</li></ul>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Mangekyo Redux Class Mod",
+          "rules": "n5eb",
+          "book": "Homebrew"
+        },
+        "activation": {
+          "type": "none",
+          "cost": null,
+          "condition": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "type": {
+          "value": "classmod",
+          "subtype": "",
+          "nestedsubtype": ""
+        },
+        "requirements": "Mangekyo Redux",
+        "prerequisites": {
+          "level": null
+        },
+        "identifier": "informative-genjutsu"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "n5eb-classmod-library": {
+          "managed": true,
+          "category": "feature",
+          "classMod": "mangekyo-redux",
+          "contentVersion": "0.20.0",
+          "awakeningCost": 7,
+          "prerequisites": [
+            "tsukuyomi"
+          ],
+          "artFamily": "tsukuyomi"
+        }
+      }
+    },
+    {
+      "_id": "b636e267d88ae99b",
+      "name": "Layered Tsukuyomi",
+      "type": "feat",
+      "img": "modules/n5eb-classmod-library/assets/mangekyo-redux.svg",
+      "folder": "ae0476b6f84a20de",
+      "system": {
+        "description": {
+          "value": "<p><strong>Cost:</strong> 7 Malefic Awakening</p><p><strong>Prerequisites:</strong> Tsukuyomi.</p><p>When you would use either the Torture or Information abilities from the Tsukuyomi, for the duration of this art you may choose to temporarily end the the illusion on a target, they experience any number of the rolled number of years before you do so of your choice, When you temporarily end the illusion on a creature you must concentrate for up to one minute on this effect, for the duration of your concentration, you may immediately cause them to enter the illusion again as a free action on your turn, this art ends when you run out of years.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Mangekyo Redux Class Mod",
+          "rules": "n5eb",
+          "book": "Homebrew"
+        },
+        "activation": {
+          "type": "none",
+          "cost": null,
+          "condition": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "type": {
+          "value": "classmod",
+          "subtype": "",
+          "nestedsubtype": ""
+        },
+        "requirements": "Mangekyo Redux",
+        "prerequisites": {
+          "level": null
+        },
+        "identifier": "layered-tsukuyomi"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "n5eb-classmod-library": {
+          "managed": true,
+          "category": "feature",
+          "classMod": "mangekyo-redux",
+          "contentVersion": "0.20.0",
+          "awakeningCost": 7,
+          "prerequisites": [
+            "tsukuyomi"
+          ],
+          "artFamily": "tsukuyomi"
+        }
+      }
+    },
+    {
+      "_id": "a6626ec52d43a20d",
+      "name": "Unaware Tsukuyomi",
+      "type": "feat",
+      "img": "modules/n5eb-classmod-library/assets/mangekyo-redux.svg",
+      "folder": "ae0476b6f84a20de",
+      "system": {
+        "description": {
+          "value": "<p><strong>Cost:</strong> 7 Malefic Awakening</p><p><strong>Prerequisites:</strong> Tsukuyomi.</p><p>Tsukutomi gains the unaware keyword, creatures under the effects of Tsukuyomi do not know they are under the effects an illusion.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Mangekyo Redux Class Mod",
+          "rules": "n5eb",
+          "book": "Homebrew"
+        },
+        "activation": {
+          "type": "none",
+          "cost": null,
+          "condition": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "type": {
+          "value": "classmod",
+          "subtype": "",
+          "nestedsubtype": ""
+        },
+        "requirements": "Mangekyo Redux",
+        "prerequisites": {
+          "level": null
+        },
+        "identifier": "unaware-tsukuyomi"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "n5eb-classmod-library": {
+          "managed": true,
+          "category": "feature",
+          "classMod": "mangekyo-redux",
+          "contentVersion": "0.20.0",
+          "awakeningCost": 7,
+          "prerequisites": [
+            "tsukuyomi"
+          ],
+          "artFamily": "tsukuyomi"
+        }
+      }
+    },
+    {
+      "_id": "eb721e6e657bd605",
+      "name": "Ochiru Tsuki",
+      "type": "spell",
+      "img": "modules/n5eb-classmod-library/assets/mangekyo-redux.svg",
+      "folder": "ae0476b6f84a20de",
+      "system": {
+        "description": {
+          "value": "<p><strong>Cost:</strong> 7 Malefic Awakening</p><p><strong>Prerequisites:</strong> Tsukuyomi.</p><p>An alternate method of the Tsukuyomi, instead of putting your target into a genjutsu, you manifest an intense genjutsu into the real world to crash down onto a target.</p><ul><li><strong>Action</strong></li><li>Select one creature that you can see and whom you can make eye contact with, within 60 feet of you. Target creature makes a Wisdom Saving throw vs your Malefic Save DC. On a failed save, the target creature is assailed by what they believe to be a falling moon that comes and crashes down upon them. Target creature takes 8d10 psychic damage on a failure, or half as much on a success.</li></ul>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Mangekyo Redux Class Mod",
+          "rules": "n5eb",
+          "book": "Homebrew"
+        },
+        "activation": {
+          "type": "action",
+          "cost": 1,
+          "condition": ""
+        },
+        "duration": {
+          "value": "",
+          "units": "inst"
+        },
+        "target": {
+          "value": "",
+          "width": null,
+          "units": "",
+          "type": "",
+          "prompt": true
+        },
+        "range": {
+          "value": 60,
+          "long": null,
+          "units": "ft"
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "ability": "art",
+        "actionType": "save",
+        "damage": {
+          "parts": [
+            [
+              "8d10",
+              "psychic"
+            ]
+          ],
+          "versatile": ""
+        },
+        "formula": "",
+        "save": {
+          "ability": "wis",
+          "dc": null,
+          "scaling": "art"
+        },
+        "level": 0,
+        "rank": "e",
+        "school": "trs",
+        "preparation": {
+          "mode": "prepared",
+          "prepared": false
+        },
+        "attack": {
+          "bonus": "",
+          "flat": false
+        },
+        "properties": [],
+        "identifier": "ochiru-tsuki",
+        "jutsu": {
+          "components": [
+            "cm"
+          ],
+          "keywords": [
+            "genjutsu",
+            "visual"
+          ],
+          "countsKnown": false,
+          "ability": "",
+          "type": "genjutsu"
+        },
+        "chakra": {
+          "cost": "14",
+          "scaling": {
+            "mode": "none",
+            "value": 0
+          },
+          "special": "Malefic Art: 14 Chakra, 3 Burn."
+        },
+        "method": "spell",
+        "prepared": 0,
+        "sourceItem": "classmod:mangekyo-redux"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "n5eb": {
+          "classmodArt": {
+            "classmod": "mangekyo-redux"
+          }
+        },
+        "n5eb-classmod-library": {
+          "managed": true,
+          "category": "art",
+          "classMod": "mangekyo-redux",
+          "contentVersion": "0.20.0",
+          "maleficArt": true,
+          "burnCost": 3,
+          "artFamily": "tsukuyomi",
+          "talent": true,
+          "awakeningCost": 7,
+          "prerequisites": [
+            "tsukuyomi"
+          ]
+        }
+      }
+    },
+    {
+      "_id": "dab2ae87120d7635",
+      "name": "Tsukuhito",
+      "type": "spell",
+      "img": "modules/n5eb-classmod-library/assets/mangekyo-redux.svg",
+      "folder": "ae0476b6f84a20de",
+      "system": {
+        "description": {
+          "value": "<p><strong>Cost:</strong> 7 Malefic Awakening</p><p><strong>Prerequisites:</strong> Tsukuyomi.</p><p>Your Tsukuyomi grants you complete dominion over genjutsu, using this ability you may dismantle any genjutsu.</p><ul><li><strong>Bonus Action</strong></li><li>Select one creature that you can make eye contact with within 60ft of you, make an illusions check, adding your class mod level to the result, against a DC 12 + The Rank of the Genjutsu, on a success you may immediately end any or all genjutsu currently effecting the target.</li></ul>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Mangekyo Redux Class Mod",
+          "rules": "n5eb",
+          "book": "Homebrew"
+        },
+        "activation": {
+          "type": "bonus",
+          "cost": 1,
+          "condition": ""
+        },
+        "duration": {
+          "value": "",
+          "units": "inst"
+        },
+        "target": {
+          "value": "",
+          "width": null,
+          "units": "",
+          "type": "",
+          "prompt": true
+        },
+        "range": {
+          "value": 60,
+          "long": null,
+          "units": "ft"
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "ability": "art",
+        "actionType": "util",
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "formula": "",
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "art"
+        },
+        "level": 0,
+        "rank": "e",
+        "school": "trs",
+        "preparation": {
+          "mode": "prepared",
+          "prepared": false
+        },
+        "attack": {
+          "bonus": "",
+          "flat": false
+        },
+        "properties": [],
+        "identifier": "tsukuhito",
+        "jutsu": {
+          "components": [
+            "cm"
+          ],
+          "keywords": [
+            "genjutsu",
+            "visual"
+          ],
+          "countsKnown": false,
+          "ability": "",
+          "type": "genjutsu"
+        },
+        "chakra": {
+          "cost": "14",
+          "scaling": {
+            "mode": "none",
+            "value": 0
+          },
+          "special": "Malefic Art: 14 Chakra, 3 Burn."
+        },
+        "method": "spell",
+        "prepared": 0,
+        "sourceItem": "classmod:mangekyo-redux"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "n5eb": {
+          "classmodArt": {
+            "classmod": "mangekyo-redux"
+          }
+        },
+        "n5eb-classmod-library": {
+          "managed": true,
+          "category": "art",
+          "classMod": "mangekyo-redux",
+          "contentVersion": "0.20.0",
+          "maleficArt": true,
+          "burnCost": 3,
+          "artFamily": "tsukuyomi",
+          "talent": true,
+          "awakeningCost": 7,
+          "prerequisites": [
+            "tsukuyomi"
+          ]
+        }
+      }
+    },
+    {
+      "_id": "4d7ce4ac40777115",
+      "name": "Kotoamatsukami",
+      "type": "spell",
+      "img": "modules/n5eb-classmod-library/assets/mangekyo-redux.svg",
+      "folder": "ae0476b6f84a20de",
+      "system": {
+        "description": {
+          "value": "<p><strong>Classification:</strong> Malefic Art</p><p><strong>Cost:</strong> 30 Chakra, 10 Burn.</p><p><strong>Keywords:</strong> Genjutsu, Visual, Unaware.</p><p><strong>Description:</strong> You place a permanant genjutsu on a target creature, one that alters their memory about a fact of your choice.</p><ul><li>1 Action</li><li>Choose a target of your choice within 30ft of you that you can make eye contact with, that creature must make attempt a wisdom saving throw against your Malefic save DC + your level in this class mod, on a failed save, you permanantly change one fact the creature knows, or inject a new fact to the creatures mind, that creature believes this fact to be completely and absolutely true, no matter the evidence that supports other wise. Once per week, if a creature confronts the target of this art with evidence that they are under a genjutsu they may attempt another saving throw (DM discretion on what is evidence), breaking free of this genjutsu on a successful saving throw. This art is completely undetectable by any means and cannot be ended by any means other than passing its saving throw. The fact you choose when casting this jutsu may be as subtle or complex as you like, so long as its description fits in 50 words or less.</li></ul><p><strong>Cost:</strong> 7 Malefic Awakening</p><p><strong>Prerequisites:</strong> Tsukuyomi.</p><p>The Kotoamatsukami, an alternative to the Tsukuyomi known to be the ultimate genjutsu, feared by many for its absolute power.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Mangekyo Redux Class Mod",
+          "rules": "n5eb",
+          "book": "Homebrew"
+        },
+        "activation": {
+          "type": "action",
+          "cost": 1,
+          "condition": ""
+        },
+        "duration": {
+          "value": "",
+          "units": "inst"
+        },
+        "target": {
+          "value": "",
+          "width": null,
+          "units": "",
+          "type": "",
+          "prompt": true
+        },
+        "range": {
+          "value": 30,
+          "long": null,
+          "units": "ft"
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "ability": "art",
+        "actionType": "save",
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "formula": "",
+        "save": {
+          "ability": "wis",
+          "dc": null,
+          "scaling": "art"
+        },
+        "level": 0,
+        "rank": "e",
+        "school": "trs",
+        "preparation": {
+          "mode": "prepared",
+          "prepared": false
+        },
+        "attack": {
+          "bonus": "",
+          "flat": false
+        },
+        "properties": [],
+        "identifier": "kotoamatsukami",
+        "jutsu": {
+          "components": [
+            "cm"
+          ],
+          "keywords": [
+            "genjutsu",
+            "visual",
+            "unaware"
+          ],
+          "countsKnown": false,
+          "ability": "",
+          "type": "genjutsu"
+        },
+        "chakra": {
+          "cost": "30",
+          "scaling": {
+            "mode": "none",
+            "value": 0
+          },
+          "special": "Malefic Art: 30 Chakra, 10 Burn."
+        },
+        "method": "spell",
+        "prepared": 0,
+        "sourceItem": "classmod:mangekyo-redux"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "n5eb": {
+          "classmodArt": {
+            "classmod": "mangekyo-redux"
+          }
+        },
+        "n5eb-classmod-library": {
+          "managed": true,
+          "category": "art",
+          "classMod": "mangekyo-redux",
+          "contentVersion": "0.20.0",
+          "maleficArt": true,
+          "burnCost": 10,
+          "artFamily": "tsukuyomi",
+          "talent": true,
+          "awakeningCost": 7,
+          "prerequisites": [
+            "tsukuyomi"
+          ]
+        }
+      }
+    },
+    {
+      "_id": "260482953df7144d",
+      "name": "Telekinesis",
+      "type": "spell",
+      "img": "modules/n5eb-classmod-library/assets/mangekyo-redux.svg",
+      "folder": "64332f9e9537053c",
+      "system": {
+        "description": {
+          "value": "<p><strong>Classification:</strong> Malefic Art</p><p><strong>Cost:</strong> 9 Chakra, 3 Burn.</p><p><strong>Keywords:</strong> Ninjutsu, Bukijutsu.</p><p><strong>Description:</strong> Your sharingan develops a bond with weapons near you, granting you the ability to control them telepathically.</p><ul><li><strong>Bonus Action</strong></li><li><strong>Malefic Bonding:</strong> You may bond with any number of weapons with in 5ft of you that are not currently being wielded by a creature, once a weapon is bonded it will remain bonded until you use this ability of the Telekinesis art again.</li></ul><ul><li>1 <strong>Action:</strong></li><li><strong>Malefic Assault:</strong> You activate your Telekinetic control over your bonded weapons, they begin to float in the air around you until you call on them, for the next minute, whenever you take the attack action, you may use your Bonded weapons to attack in a cluster of steel, this cluster deals 1d6 damage of the damage type that takes up the majority of your bonded weapons, the cluster deals an additional 1d6 damage for each bonded weapon, to a maximum of 10d6. Attacks made with your cluster of weapons are weapon attacks, but count as Malefic Attacks for the purpose of this class mod. Your cluster of weapons may not be used as a weapon component for jutsu. Your cluster of weapons counts as a reach 5, Heavy weapon.</li></ul>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Mangekyo Redux Class Mod",
+          "rules": "n5eb",
+          "book": "Homebrew"
+        },
+        "activation": {
+          "type": "action",
+          "cost": 1,
+          "condition": ""
+        },
+        "duration": {
+          "value": "",
+          "units": "inst"
+        },
+        "target": {
+          "value": "",
+          "width": null,
+          "units": "",
+          "type": "",
+          "prompt": true
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": "self"
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "ability": "art",
+        "actionType": "util",
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "formula": "",
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "art"
+        },
+        "level": 0,
+        "rank": "e",
+        "school": "trs",
+        "preparation": {
+          "mode": "prepared",
+          "prepared": false
+        },
+        "attack": {
+          "bonus": "",
+          "flat": false
+        },
+        "properties": [],
+        "identifier": "telekinesis",
+        "jutsu": {
+          "components": [
+            "cm"
+          ],
+          "keywords": [
+            "ninjutsu",
+            "bukijutsu"
+          ],
+          "countsKnown": false,
+          "ability": "",
+          "type": "ninjutsu"
+        },
+        "chakra": {
+          "cost": "9",
+          "scaling": {
+            "mode": "none",
+            "value": 0
+          },
+          "special": "Malefic Art: 9 Chakra, 3 Burn."
+        },
+        "method": "spell",
+        "prepared": 0,
+        "sourceItem": "classmod:mangekyo-redux"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "n5eb": {
+          "classmodArt": {
+            "classmod": "mangekyo-redux"
+          }
+        },
+        "n5eb-classmod-library": {
+          "managed": true,
+          "category": "art",
+          "classMod": "mangekyo-redux",
+          "contentVersion": "0.20.0",
+          "maleficArt": true,
+          "burnCost": 3,
+          "artFamily": "telekinesis",
+          "awakeningCost": 20,
+          "prerequisites": []
+        }
+      }
+    },
+    {
+      "_id": "2337bcc5ee4aaf02",
+      "name": "Velocity",
+      "type": "spell",
+      "img": "modules/n5eb-classmod-library/assets/mangekyo-redux.svg",
+      "folder": "64332f9e9537053c",
+      "system": {
+        "description": {
+          "value": "<p><strong>Cost:</strong> 8 Malefic Awakening</p><p><strong>Prerequisites:</strong> Telekinesis</p><p>You learn to ramp up the speed of your bonded weapons, to a devastating effect for those who happen to be in their path of destruction.</p><ul><li><strong>Bonus Action</strong></li><li>Until the start of your next turn, increase the damage die of your cluster of weapons by one step for each 3 burn you spend for during this abilities activation.</li></ul><p><em>Automation: each use adds 3 Burn (one damage-die step). Use it again for more steps.</em></p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Mangekyo Redux Class Mod",
+          "rules": "n5eb",
+          "book": "Homebrew"
+        },
+        "activation": {
+          "type": "bonus",
+          "cost": 1,
+          "condition": ""
+        },
+        "duration": {
+          "value": "",
+          "units": "inst"
+        },
+        "target": {
+          "value": "",
+          "width": null,
+          "units": "",
+          "type": "",
+          "prompt": true
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": "self"
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "ability": "art",
+        "actionType": "util",
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "formula": "",
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "art"
+        },
+        "level": 0,
+        "rank": "e",
+        "school": "trs",
+        "preparation": {
+          "mode": "prepared",
+          "prepared": false
+        },
+        "attack": {
+          "bonus": "",
+          "flat": false
+        },
+        "properties": [],
+        "identifier": "velocity",
+        "jutsu": {
+          "components": [
+            "cm"
+          ],
+          "keywords": [
+            "ninjutsu"
+          ],
+          "countsKnown": false,
+          "ability": "",
+          "type": "ninjutsu"
+        },
+        "chakra": {
+          "cost": "0",
+          "scaling": {
+            "mode": "none",
+            "value": 0
+          },
+          "special": "Malefic Art: 0 Chakra, 3 Burn."
+        },
+        "method": "spell",
+        "prepared": 0,
+        "sourceItem": "classmod:mangekyo-redux"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "n5eb": {
+          "classmodArt": {
+            "classmod": "mangekyo-redux"
+          }
+        },
+        "n5eb-classmod-library": {
+          "managed": true,
+          "category": "art",
+          "classMod": "mangekyo-redux",
+          "contentVersion": "0.20.0",
+          "maleficArt": true,
+          "burnCost": 3,
+          "artFamily": "telekinesis",
+          "talent": true,
+          "awakeningCost": 8,
+          "prerequisites": [
+            "telekinesis"
+          ]
+        }
+      }
+    },
+    {
+      "_id": "6689f071b2197c6b",
+      "name": "Weapon Storm",
+      "type": "spell",
+      "img": "modules/n5eb-classmod-library/assets/mangekyo-redux.svg",
+      "folder": "64332f9e9537053c",
+      "system": {
+        "description": {
+          "value": "<p><strong>Cost:</strong> 8 Malefic Awakening</p><p><strong>Prerequisites:</strong> Telekinesis</p><p>You gain an additional method of attacking with your cluster of weapons, and that is by swinging them wildly in a tornado of steel.</p><ul><li>1 Action</li><li>While Malefic Assault is active, you seperate your cluster of weapons into a wide net and begin to send them spiraling through the air, shredding anything unfortunate enought to be caught inside the effected area, all creatures of your choice within a 60ft radius must make a dexterity saving throw, taking your cluster of weapons damage and gaining 5 ranks of bleed (or bruised if dealing bludgeoning damage) on a failed save, or half as much and no further conditions on a success.</li></ul>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Mangekyo Redux Class Mod",
+          "rules": "n5eb",
+          "book": "Homebrew"
+        },
+        "activation": {
+          "type": "action",
+          "cost": 1,
+          "condition": ""
+        },
+        "duration": {
+          "value": "",
+          "units": "inst"
+        },
+        "target": {
+          "value": "",
+          "width": null,
+          "units": "",
+          "type": "",
+          "prompt": true
+        },
+        "range": {
+          "value": 60,
+          "long": null,
+          "units": "ft"
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "ability": "art",
+        "actionType": "save",
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "formula": "",
+        "save": {
+          "ability": "dex",
+          "dc": null,
+          "scaling": "art"
+        },
+        "level": 0,
+        "rank": "e",
+        "school": "trs",
+        "preparation": {
+          "mode": "prepared",
+          "prepared": false
+        },
+        "attack": {
+          "bonus": "",
+          "flat": false
+        },
+        "properties": [],
+        "identifier": "weapon-storm",
+        "jutsu": {
+          "components": [
+            "cm"
+          ],
+          "keywords": [
+            "ninjutsu"
+          ],
+          "countsKnown": false,
+          "ability": "",
+          "type": "ninjutsu"
+        },
+        "chakra": {
+          "cost": "9",
+          "scaling": {
+            "mode": "none",
+            "value": 0
+          },
+          "special": "Malefic Art: 9 Chakra, 3 Burn."
+        },
+        "method": "spell",
+        "prepared": 0,
+        "sourceItem": "classmod:mangekyo-redux"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "n5eb": {
+          "classmodArt": {
+            "classmod": "mangekyo-redux"
+          }
+        },
+        "n5eb-classmod-library": {
+          "managed": true,
+          "category": "art",
+          "classMod": "mangekyo-redux",
+          "contentVersion": "0.20.0",
+          "maleficArt": true,
+          "burnCost": 3,
+          "artFamily": "telekinesis",
+          "talent": true,
+          "awakeningCost": 8,
+          "prerequisites": [
+            "telekinesis"
+          ]
+        }
+      }
+    },
+    {
+      "_id": "b1270010cef6e391",
+      "name": "Steel Torrent",
+      "type": "spell",
+      "img": "modules/n5eb-classmod-library/assets/mangekyo-redux.svg",
+      "folder": "64332f9e9537053c",
+      "system": {
+        "description": {
+          "value": "<p><strong>Cost:</strong> 8 Malefic Awakening</p><p><strong>Prerequisites:</strong> Telekinesis</p><p>You learn to block incoming damage by using your cluster of weapons as a shield against threats.</p><ul><li>1 <strong>Reaction</strong></li><li>While Malefic Assault is active, You clash your cluster of weapons into the incoming threat, reduce the damage you would take by your cluster of weapons damage. This ability is treated as having the clash keyword, using either your Ninshou or Martial Arts for its clashing skill, add your class mod level to the clash check.</li></ul>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Mangekyo Redux Class Mod",
+          "rules": "n5eb",
+          "book": "Homebrew"
+        },
+        "activation": {
+          "type": "reaction",
+          "cost": 1,
+          "condition": ""
+        },
+        "duration": {
+          "value": "",
+          "units": "inst"
+        },
+        "target": {
+          "value": "",
+          "width": null,
+          "units": "",
+          "type": "",
+          "prompt": true
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": "self"
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "ability": "art",
+        "actionType": "util",
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "formula": "",
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "art"
+        },
+        "level": 0,
+        "rank": "e",
+        "school": "trs",
+        "preparation": {
+          "mode": "prepared",
+          "prepared": false
+        },
+        "attack": {
+          "bonus": "",
+          "flat": false
+        },
+        "properties": [],
+        "identifier": "steel-torrent",
+        "jutsu": {
+          "components": [
+            "cm"
+          ],
+          "keywords": [
+            "ninjutsu"
+          ],
+          "countsKnown": false,
+          "ability": "",
+          "type": "ninjutsu"
+        },
+        "chakra": {
+          "cost": "9",
+          "scaling": {
+            "mode": "none",
+            "value": 0
+          },
+          "special": "Malefic Art: 9 Chakra, 3 Burn."
+        },
+        "method": "spell",
+        "prepared": 0,
+        "sourceItem": "classmod:mangekyo-redux"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "n5eb": {
+          "classmodArt": {
+            "classmod": "mangekyo-redux"
+          }
+        },
+        "n5eb-classmod-library": {
+          "managed": true,
+          "category": "art",
+          "classMod": "mangekyo-redux",
+          "contentVersion": "0.20.0",
+          "maleficArt": true,
+          "burnCost": 3,
+          "artFamily": "telekinesis",
+          "talent": true,
+          "awakeningCost": 8,
+          "prerequisites": [
+            "telekinesis"
+          ]
+        }
+      }
+    },
+    {
+      "_id": "b6bef80435551148",
+      "name": "Reshaped Steel",
+      "type": "feat",
+      "img": "modules/n5eb-classmod-library/assets/mangekyo-redux.svg",
+      "folder": "64332f9e9537053c",
+      "system": {
+        "description": {
+          "value": "<p><strong>Cost:</strong> 8 Malefic Awakening</p><p><strong>Prerequisites:</strong> Telekinesis</p><p>You learn to alter the trejectory of your cluster of weapons, you may choose for this art to deal any damage type dealt by a weapon in your cluster whenever you would deal damage with this art.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Mangekyo Redux Class Mod",
+          "rules": "n5eb",
+          "book": "Homebrew"
+        },
+        "activation": {
+          "type": "none",
+          "cost": null,
+          "condition": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "type": {
+          "value": "classmod",
+          "subtype": "",
+          "nestedsubtype": ""
+        },
+        "requirements": "Mangekyo Redux",
+        "prerequisites": {
+          "level": null
+        },
+        "identifier": "reshaped-steel"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "n5eb-classmod-library": {
+          "managed": true,
+          "category": "feature",
+          "classMod": "mangekyo-redux",
+          "contentVersion": "0.20.0",
+          "awakeningCost": 8,
+          "prerequisites": [
+            "telekinesis"
+          ],
+          "artFamily": "telekinesis"
+        }
+      }
+    },
+    {
+      "_id": "1cefd172d2cb68e8",
+      "name": "Martial Telekinesis",
+      "type": "feat",
+      "img": "modules/n5eb-classmod-library/assets/mangekyo-redux.svg",
+      "folder": "64332f9e9537053c",
+      "system": {
+        "description": {
+          "value": "<p><strong>Cost:</strong> 8 Malefic Awakening</p><p><strong>Prerequisites:</strong> Telekinesis, Reshaped Steel</p><p>You learn to bend your weapons through the air in complex and precise motions. While <strong>Malefic Assault</strong> is active, you may cast any bukijutsu you know using a weapon in your cluster, when you do so that jutsu counts as a <strong>Malefic Art</strong>, the weapon deals its orignial damage die and is treated as having reach five for the casting of this jutsu.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Mangekyo Redux Class Mod",
+          "rules": "n5eb",
+          "book": "Homebrew"
+        },
+        "activation": {
+          "type": "none",
+          "cost": null,
+          "condition": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "type": {
+          "value": "classmod",
+          "subtype": "",
+          "nestedsubtype": ""
+        },
+        "requirements": "Mangekyo Redux",
+        "prerequisites": {
+          "level": null
+        },
+        "identifier": "martial-telekinesis"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "n5eb-classmod-library": {
+          "managed": true,
+          "category": "feature",
+          "classMod": "mangekyo-redux",
+          "contentVersion": "0.20.0",
+          "awakeningCost": 8,
+          "prerequisites": [
+            "telekinesis",
+            "reshaped-steel"
+          ],
+          "artFamily": "telekinesis"
+        }
+      }
+    },
+    {
+      "_id": "4441072ea71e8516",
+      "name": "Ribcage Manifestation",
+      "type": "spell",
+      "img": "modules/n5eb-classmod-library/assets/mangekyo-redux.svg",
+      "folder": "f14f4187665b754a",
+      "system": {
+        "description": {
+          "value": "<p><strong>Classification:</strong> Susanoo Art</p><p><strong>Duration:</strong> One Minute</p><p><strong>Cost:</strong> 8 Chakra, 2 Burn.</p><p><strong>Keywords:</strong> Ninjutsu.</p><p><strong>Description:</strong> You manifest the ribcage of your susanoo, a spectral construct manifested by dojutsu prowless.</p><ul><li><strong>Bonus Action</strong></li><li>Your Susanoo ribcage grows around you, creating a barrier of defensive chakra to protect you, you gain 40 Susanoo hit points, for the duration of this art, you gain 5 DR vs all damage and your Susanoo hit points have a damage threshold of 5. Your Manifestation ends if your Susanoo hit points reach zero.</li></ul><ul><li><strong>Bonus Action</strong></li><li>While Your Susanoo is manifest, you may pay half your susanoo's activation cost and restore half your susanoo hit points. This may be used for any form of Susanoo.</li></ul><p>Susanoo hit points function similarly to temporary hit points, you may have both Susanoo hit points and temporary hit points at the same time, however, damage dealt to your Susanoo Hit points, do not count as having damaged you.</p><p>After applying damage reductions and resistance, if the damage you would take is less then your damage threshold, you take no damage. This does not count for damage you would take from conditions you may be under the effect of.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Mangekyo Redux Class Mod",
+          "rules": "n5eb",
+          "book": "Homebrew"
+        },
+        "activation": {
+          "type": "bonus",
+          "cost": 1,
+          "condition": ""
+        },
+        "duration": {
+          "value": "",
+          "units": "inst"
+        },
+        "target": {
+          "value": "",
+          "width": null,
+          "units": "",
+          "type": "",
+          "prompt": true
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": "self"
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "ability": "art",
+        "actionType": "util",
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "formula": "",
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "art"
+        },
+        "level": 0,
+        "rank": "e",
+        "school": "trs",
+        "preparation": {
+          "mode": "prepared",
+          "prepared": false
+        },
+        "attack": {
+          "bonus": "",
+          "flat": false
+        },
+        "properties": [],
+        "identifier": "ribcage-manifestation",
+        "jutsu": {
+          "components": [
+            "cm"
+          ],
+          "keywords": [
+            "ninjutsu"
+          ],
+          "countsKnown": false,
+          "ability": "",
+          "type": "ninjutsu"
+        },
+        "chakra": {
+          "cost": "8",
+          "scaling": {
+            "mode": "none",
+            "value": 0
+          },
+          "special": "Malefic Art: 8 Chakra, 2 Burn."
+        },
+        "method": "spell",
+        "prepared": 0,
+        "sourceItem": "classmod:mangekyo-redux"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "n5eb": {
+          "classmodArt": {
+            "classmod": "mangekyo-redux"
+          }
+        },
+        "n5eb-classmod-library": {
+          "managed": true,
+          "category": "art",
+          "classMod": "mangekyo-redux",
+          "contentVersion": "0.20.0",
+          "maleficArt": true,
+          "burnCost": 2,
+          "artFamily": "susanoo",
+          "susanooForm": {
+            "key": "ribcage-manifestation",
+            "tier": 1,
+            "hp": 40,
+            "dr": 5,
+            "threshold": 5,
+            "sizeSteps": 0
+          },
+          "prerequisites": [],
+          "minimumClassModLevel": 2,
+          "susanooArt": true
+        }
+      }
+    },
+    {
+      "_id": "c689b91b3f599ac0",
+      "name": "Skeletal Manifestation",
+      "type": "spell",
+      "img": "modules/n5eb-classmod-library/assets/mangekyo-redux.svg",
+      "folder": "f14f4187665b754a",
+      "system": {
+        "description": {
+          "value": "<p><strong>Classification:</strong> Susanoo Art</p><p><strong>Duration:</strong> One Minute</p><p><strong>Cost:</strong> 12 Chakra, 3 Burn.</p><p><strong>Keywords:</strong> Ninjutsu.</p><ul><li><strong>Bonus Action</strong></li><li>You manifest the full upper skeleton of your susanoo, with you being secured inside its ribcage. For the duration of this art, you gain 60 Susanoo hit points, a damage reduction of 10 and a damage threshold of 10. Additionally, you count as one size larger for the duration of this art. You cannot use this art if you are in a space to small to hold you.</li></ul><p><strong>Cost:</strong> 10 Malefic Awakening</p><p><strong>Prerequisites:</strong> Ribcage Manifestation</p><p>The next stage of the Susanoo, your Susanoo grows into a full skeleton, you may still choose to manifest your ribcage Susanoo, but you may only ever have one version of your susanoo active at a time.</p><p>Susanoo hit points function similarly to temporary hit points, you may have both Susanoo hit points and temporary hit points at the same time, however, damage dealt to your Susanoo Hit points, do not count as having damaged you.</p><p>After applying damage reductions and resistance, if the damage you would take is less then your damage threshold, you take no damage. This does not count for damage you would take from conditions you may be under the effect of.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Mangekyo Redux Class Mod",
+          "rules": "n5eb",
+          "book": "Homebrew"
+        },
+        "activation": {
+          "type": "bonus",
+          "cost": 1,
+          "condition": ""
+        },
+        "duration": {
+          "value": "",
+          "units": "inst"
+        },
+        "target": {
+          "value": "",
+          "width": null,
+          "units": "",
+          "type": "",
+          "prompt": true
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": "self"
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "ability": "art",
+        "actionType": "util",
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "formula": "",
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "art"
+        },
+        "level": 0,
+        "rank": "e",
+        "school": "trs",
+        "preparation": {
+          "mode": "prepared",
+          "prepared": false
+        },
+        "attack": {
+          "bonus": "",
+          "flat": false
+        },
+        "properties": [],
+        "identifier": "skeletal-manifestation",
+        "jutsu": {
+          "components": [
+            "cm"
+          ],
+          "keywords": [
+            "ninjutsu"
+          ],
+          "countsKnown": false,
+          "ability": "",
+          "type": "ninjutsu"
+        },
+        "chakra": {
+          "cost": "12",
+          "scaling": {
+            "mode": "none",
+            "value": 0
+          },
+          "special": "Malefic Art: 12 Chakra, 3 Burn."
+        },
+        "method": "spell",
+        "prepared": 0,
+        "sourceItem": "classmod:mangekyo-redux"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "n5eb": {
+          "classmodArt": {
+            "classmod": "mangekyo-redux"
+          }
+        },
+        "n5eb-classmod-library": {
+          "managed": true,
+          "category": "art",
+          "classMod": "mangekyo-redux",
+          "contentVersion": "0.20.0",
+          "maleficArt": true,
+          "burnCost": 3,
+          "artFamily": "susanoo",
+          "susanooForm": {
+            "key": "skeletal-manifestation",
+            "tier": 2,
+            "hp": 60,
+            "dr": 10,
+            "threshold": 10,
+            "sizeSteps": 1
+          },
+          "awakeningCost": 10,
+          "prerequisites": [
+            "ribcage-manifestation"
+          ],
+          "minimumClassModLevel": 2,
+          "susanooArt": true
+        }
+      }
+    },
+    {
+      "_id": "01ea74a7e2e32a54",
+      "name": "Partial Manifestation",
+      "type": "spell",
+      "img": "modules/n5eb-classmod-library/assets/mangekyo-redux.svg",
+      "folder": "f14f4187665b754a",
+      "system": {
+        "description": {
+          "value": "<p><strong>Classification:</strong> Susanoo Art</p><p><strong>Duration:</strong> One Minute</p><p><strong>Cost:</strong> 16 Chakra, 4 Burn.</p><p><strong>Keywords:</strong> Ninjutsu.</p><ul><li><strong>Bonus Action</strong></li><li>You manifest muscle and flesh around the skeleton of your susanoo, For the duration of this art, you gain 80 Susanoo hit points, a damage reduction of 15 and a damage threshold of 15. Additionally, you count as two sizes larger for the duration of this art. You cannot use this art if you are in a space to small to hold you.</li></ul><p><strong>Cost:</strong> 10 Malefic Awakening</p><p><strong>Prerequisites:</strong> Skeleton Manifestation</p><p>The next stage of the Susanoo, your Susanoo's skeleton grows muscle and flesh, giving it a significant increase in strength and power, you may still choose to manifest any other form of your Susanoo.</p><p>Susanoo hit points function similarly to temporary hit points, you may have both Susanoo hit points and temporary hit points at the same time, however, damage dealt to your Susanoo Hit points, do not count as having damaged you.</p><p>After applying damage reductions and resistance, if the damage you would take is less then your damage threshold, you take no damage. This does not count for damage you would take from conditions you may be under the effect of.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Mangekyo Redux Class Mod",
+          "rules": "n5eb",
+          "book": "Homebrew"
+        },
+        "activation": {
+          "type": "bonus",
+          "cost": 1,
+          "condition": ""
+        },
+        "duration": {
+          "value": "",
+          "units": "inst"
+        },
+        "target": {
+          "value": "",
+          "width": null,
+          "units": "",
+          "type": "",
+          "prompt": true
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": "self"
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "ability": "art",
+        "actionType": "util",
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "formula": "",
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "art"
+        },
+        "level": 0,
+        "rank": "e",
+        "school": "trs",
+        "preparation": {
+          "mode": "prepared",
+          "prepared": false
+        },
+        "attack": {
+          "bonus": "",
+          "flat": false
+        },
+        "properties": [],
+        "identifier": "partial-manifestation",
+        "jutsu": {
+          "components": [
+            "cm"
+          ],
+          "keywords": [
+            "ninjutsu"
+          ],
+          "countsKnown": false,
+          "ability": "",
+          "type": "ninjutsu"
+        },
+        "chakra": {
+          "cost": "16",
+          "scaling": {
+            "mode": "none",
+            "value": 0
+          },
+          "special": "Malefic Art: 16 Chakra, 4 Burn."
+        },
+        "method": "spell",
+        "prepared": 0,
+        "sourceItem": "classmod:mangekyo-redux"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "n5eb": {
+          "classmodArt": {
+            "classmod": "mangekyo-redux"
+          }
+        },
+        "n5eb-classmod-library": {
+          "managed": true,
+          "category": "art",
+          "classMod": "mangekyo-redux",
+          "contentVersion": "0.20.0",
+          "maleficArt": true,
+          "burnCost": 4,
+          "artFamily": "susanoo",
+          "susanooForm": {
+            "key": "partial-manifestation",
+            "tier": 3,
+            "hp": 80,
+            "dr": 15,
+            "threshold": 15,
+            "sizeSteps": 2
+          },
+          "awakeningCost": 10,
+          "prerequisites": [
+            "skeletal-manifestation"
+          ],
+          "minimumClassModLevel": 2,
+          "susanooArt": true
+        }
+      }
+    },
+    {
+      "_id": "0bfaaf9958f26e9c",
+      "name": "Armored Manifestation",
+      "type": "spell",
+      "img": "modules/n5eb-classmod-library/assets/mangekyo-redux.svg",
+      "folder": "f14f4187665b754a",
+      "system": {
+        "description": {
+          "value": "<p><strong>Classification:</strong> Susanoo Art</p><p><strong>Duration:</strong> One Minute</p><p><strong>Cost:</strong> 20 Chakra, 5 Burn.</p><p><strong>Keywords:</strong> Ninjutsu.</p><ul><li><strong>Bonus Action</strong></li><li>You manifest muscle and flesh around the body of your susanoo, For the duration of this art, you gain 100 Susanoo hit points, a damage reduction of 20 and a damage threshold of 20. Additionally, you count as two sizes larger for the duration of this art. You cannot use this art if you are in a space to small to hold you.</li></ul><p><strong>Cost:</strong> 10 Malefic Awakening</p><p><strong>Prerequisites:</strong> Partial Manifestation</p><p>The next stage of the Susanoo, You manifest a suit or samurai armor around your Susanoo. you may still choose to manifest any other form of your Susanoo.</p><p>Susanoo hit points function similarly to temporary hit points, you may have both Susanoo hit points and temporary hit points at the same time, however, damage dealt to your Susanoo Hit points, do not count as having damaged you.</p><p>After applying damage reductions and resistance, if the damage you would take is less then your damage threshold, you take no damage. This does not count for damage you would take from conditions you may be under the effect of.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Mangekyo Redux Class Mod",
+          "rules": "n5eb",
+          "book": "Homebrew"
+        },
+        "activation": {
+          "type": "bonus",
+          "cost": 1,
+          "condition": ""
+        },
+        "duration": {
+          "value": "",
+          "units": "inst"
+        },
+        "target": {
+          "value": "",
+          "width": null,
+          "units": "",
+          "type": "",
+          "prompt": true
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": "self"
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "ability": "art",
+        "actionType": "util",
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "formula": "",
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "art"
+        },
+        "level": 0,
+        "rank": "e",
+        "school": "trs",
+        "preparation": {
+          "mode": "prepared",
+          "prepared": false
+        },
+        "attack": {
+          "bonus": "",
+          "flat": false
+        },
+        "properties": [],
+        "identifier": "armored-manifestation",
+        "jutsu": {
+          "components": [
+            "cm"
+          ],
+          "keywords": [
+            "ninjutsu"
+          ],
+          "countsKnown": false,
+          "ability": "",
+          "type": "ninjutsu"
+        },
+        "chakra": {
+          "cost": "20",
+          "scaling": {
+            "mode": "none",
+            "value": 0
+          },
+          "special": "Malefic Art: 20 Chakra, 5 Burn."
+        },
+        "method": "spell",
+        "prepared": 0,
+        "sourceItem": "classmod:mangekyo-redux"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "n5eb": {
+          "classmodArt": {
+            "classmod": "mangekyo-redux"
+          }
+        },
+        "n5eb-classmod-library": {
+          "managed": true,
+          "category": "art",
+          "classMod": "mangekyo-redux",
+          "contentVersion": "0.20.0",
+          "maleficArt": true,
+          "burnCost": 5,
+          "artFamily": "susanoo",
+          "susanooForm": {
+            "key": "armored-manifestation",
+            "tier": 4,
+            "hp": 100,
+            "dr": 20,
+            "threshold": 20,
+            "sizeSteps": 2
+          },
+          "awakeningCost": 10,
+          "prerequisites": [
+            "partial-manifestation"
+          ],
+          "minimumClassModLevel": 2,
+          "susanooArt": true
+        }
+      }
+    },
+    {
+      "_id": "4cbd8ecfc8d2c4b9",
+      "name": "Full Body Manifestation",
+      "type": "spell",
+      "img": "modules/n5eb-classmod-library/assets/mangekyo-redux.svg",
+      "folder": "f14f4187665b754a",
+      "system": {
+        "description": {
+          "value": "<p><strong>Classification:</strong> Susanoo Art</p><p><strong>Duration:</strong> One Minute</p><p><strong>Cost:</strong> 24 Chakra, 6 Burn.</p><p><strong>Keywords:</strong> Ninjutsu.</p><ul><li><strong>Bonus Action</strong></li><li>You manifest muscle and flesh around the body of your susanoo, For the duration of this art, you gain 120 Susanoo hit points, a damage reduction of 25 and a damage threshold of 25. Additionally, you count as three sizes larger for the duration of this art. You cannot use this art if you are in a space to small to hold you.</li></ul><p><strong>Cost:</strong> 10 Malefic Awakening</p><p><strong>Prerequisites:</strong> Armored Manifestation, EMS</p><p>The next stage of the Susanoo, You manifest the lower half of your armored Susanoo, turning your Susanoo into a standing titan of power, you are secured in the head of your Susanoo. you may still choose to manifest any other form of your Susanoo.</p><p>Susanoo hit points function similarly to temporary hit points, you may have both Susanoo hit points and temporary hit points at the same time, however, damage dealt to your Susanoo Hit points, do not count as having damaged you.</p><p>After applying damage reductions and resistance, if the damage you would take is less then your damage threshold, you take no damage. This does not count for damage you would take from conditions you may be under the effect of.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Mangekyo Redux Class Mod",
+          "rules": "n5eb",
+          "book": "Homebrew"
+        },
+        "activation": {
+          "type": "bonus",
+          "cost": 1,
+          "condition": ""
+        },
+        "duration": {
+          "value": "",
+          "units": "inst"
+        },
+        "target": {
+          "value": "",
+          "width": null,
+          "units": "",
+          "type": "",
+          "prompt": true
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": "self"
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "ability": "art",
+        "actionType": "util",
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "formula": "",
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "art"
+        },
+        "level": 0,
+        "rank": "e",
+        "school": "trs",
+        "preparation": {
+          "mode": "prepared",
+          "prepared": false
+        },
+        "attack": {
+          "bonus": "",
+          "flat": false
+        },
+        "properties": [],
+        "identifier": "full-body-manifestation",
+        "jutsu": {
+          "components": [
+            "cm"
+          ],
+          "keywords": [
+            "ninjutsu"
+          ],
+          "countsKnown": false,
+          "ability": "",
+          "type": "ninjutsu"
+        },
+        "chakra": {
+          "cost": "24",
+          "scaling": {
+            "mode": "none",
+            "value": 0
+          },
+          "special": "Malefic Art: 24 Chakra, 6 Burn."
+        },
+        "method": "spell",
+        "prepared": 0,
+        "sourceItem": "classmod:mangekyo-redux"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "n5eb": {
+          "classmodArt": {
+            "classmod": "mangekyo-redux"
+          }
+        },
+        "n5eb-classmod-library": {
+          "managed": true,
+          "category": "art",
+          "classMod": "mangekyo-redux",
+          "contentVersion": "0.20.0",
+          "maleficArt": true,
+          "burnCost": 6,
+          "artFamily": "susanoo",
+          "susanooForm": {
+            "key": "full-body-manifestation",
+            "tier": 5,
+            "hp": 120,
+            "dr": 25,
+            "threshold": 25,
+            "sizeSteps": 3
+          },
+          "awakeningCost": 10,
+          "prerequisites": [
+            "armored-manifestation",
+            "eternal-mangekyo"
+          ],
+          "minimumClassModLevel": 2,
+          "susanooArt": true
+        }
+      }
+    },
+    {
+      "_id": "95c892a2e1f1151d",
+      "name": "Susanoo Brawler",
+      "type": "feat",
+      "img": "modules/n5eb-classmod-library/assets/mangekyo-redux.svg",
+      "folder": "f14f4187665b754a",
+      "system": {
+        "description": {
+          "value": "<p><strong>Cost:</strong> 6 Malefic Awakening</p><p><strong>Prerequisites:</strong> Ribcage Manifestation</p><p>Your Susanoo's fist become mighty weapons, When you would make an unarmed strike while your Susanoo is active, you may use your Susanoo fist, Your unarmed strikes made using your Susanoo fist gain Reach X, Your Susanoo fist deals 1d10 damage, plus Xd10, with X being 1 for each size category above medium you are. Unarmed strikes made using your Susanoo fist may use your <strong>Malefic Attack</strong> bonus, using your proficiency bonus as your damage modifier</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Mangekyo Redux Class Mod",
+          "rules": "n5eb",
+          "book": "Homebrew"
+        },
+        "activation": {
+          "type": "none",
+          "cost": null,
+          "condition": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "type": {
+          "value": "classmod",
+          "subtype": "",
+          "nestedsubtype": ""
+        },
+        "requirements": "Mangekyo Redux",
+        "prerequisites": {
+          "level": null
+        },
+        "identifier": "susanoo-brawler"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "n5eb-classmod-library": {
+          "managed": true,
+          "category": "feature",
+          "classMod": "mangekyo-redux",
+          "contentVersion": "0.20.0",
+          "awakeningCost": 6,
+          "prerequisites": [
+            "ribcage-manifestation"
+          ],
+          "artFamily": "susanoo",
+          "minimumClassModLevel": 2
+        }
+      }
+    },
+    {
+      "_id": "139854e9811e5c7f",
+      "name": "Susanoo Brawler II",
+      "type": "feat",
+      "img": "modules/n5eb-classmod-library/assets/mangekyo-redux.svg",
+      "folder": "f14f4187665b754a",
+      "system": {
+        "description": {
+          "value": "<p><strong>Cost:</strong> 6 Malefic Awakening</p><p><strong>Prerequisites:</strong> Ribcage Manifestation, Susanoo Brawler</p><p>You may use your Susanoo Fist for your unarmed damage for Taijutsu you cast, you may deal your Susanoo fist damage once per casting, defaulting to your original unarmed damage for subsequent attacks.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Mangekyo Redux Class Mod",
+          "rules": "n5eb",
+          "book": "Homebrew"
+        },
+        "activation": {
+          "type": "none",
+          "cost": null,
+          "condition": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "type": {
+          "value": "classmod",
+          "subtype": "",
+          "nestedsubtype": ""
+        },
+        "requirements": "Mangekyo Redux",
+        "prerequisites": {
+          "level": null
+        },
+        "identifier": "susanoo-brawler-ii"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "n5eb-classmod-library": {
+          "managed": true,
+          "category": "feature",
+          "classMod": "mangekyo-redux",
+          "contentVersion": "0.20.0",
+          "awakeningCost": 6,
+          "prerequisites": [
+            "ribcage-manifestation",
+            "susanoo-brawler"
+          ],
+          "artFamily": "susanoo",
+          "minimumClassModLevel": 2
+        }
+      }
+    },
+    {
+      "_id": "4782be1a1c5f77fa",
+      "name": "Susanoo Weapon",
+      "type": "feat",
+      "img": "modules/n5eb-classmod-library/assets/mangekyo-redux.svg",
+      "folder": "f14f4187665b754a",
+      "system": {
+        "description": {
+          "value": "<p><strong>Cost:</strong> 6 Malefic Awakening</p><p><strong>Prerequisites:</strong> Partial Manifestation</p><p>Your Susanoo gains a chakra construct weapon, this weapon is an exact replica of whatever weapon you are wielding, this replica counts as the original weapon for all intents and purposes, if the original weapon has any limited use features, those limited use features are used if used by the replica weapon.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Mangekyo Redux Class Mod",
+          "rules": "n5eb",
+          "book": "Homebrew"
+        },
+        "activation": {
+          "type": "none",
+          "cost": null,
+          "condition": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "type": {
+          "value": "classmod",
+          "subtype": "",
+          "nestedsubtype": ""
+        },
+        "requirements": "Mangekyo Redux",
+        "prerequisites": {
+          "level": null
+        },
+        "identifier": "susanoo-weapon"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "n5eb-classmod-library": {
+          "managed": true,
+          "category": "feature",
+          "classMod": "mangekyo-redux",
+          "contentVersion": "0.20.0",
+          "awakeningCost": 6,
+          "prerequisites": [
+            "partial-manifestation"
+          ],
+          "artFamily": "susanoo",
+          "minimumClassModLevel": 2
+        }
+      }
+    },
+    {
+      "_id": "771ff1b61ca09f9e",
+      "name": "Susanoo Weapon II",
+      "type": "feat",
+      "img": "modules/n5eb-classmod-library/assets/mangekyo-redux.svg",
+      "folder": "f14f4187665b754a",
+      "system": {
+        "description": {
+          "value": "<p><strong>Cost:</strong> 6 Malefic Awakening</p><p><strong>Prerequisites:</strong> Armored Manifestation, Susanoo Weapon</p><p>You may manifest your Susanoo weapon regardless of if you are wielding a weapon or not, if you are not wielding a weapon it counts as a basic version of whatever weapon you choose, Your Susanoo weapon is unbreakable and gains Reach X, Your Susanoo weapon deals 1d10 damage, plus Xd10, with X being 1 for each size category above medium you are. weapon attacks made using your Susanoo weapon may use your <strong>Malefic Attack</strong> bonus, using your proficiency bonus as your damage modifier. If your Susanoo weapon as the weapon commponent for jutsu you cast, it may only deal its Susanoo weapon damage once per casting, defaulting to the weapon types base damage die for subsequent attacks.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Mangekyo Redux Class Mod",
+          "rules": "n5eb",
+          "book": "Homebrew"
+        },
+        "activation": {
+          "type": "none",
+          "cost": null,
+          "condition": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "type": {
+          "value": "classmod",
+          "subtype": "",
+          "nestedsubtype": ""
+        },
+        "requirements": "Mangekyo Redux",
+        "prerequisites": {
+          "level": null
+        },
+        "identifier": "susanoo-weapon-ii"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "n5eb-classmod-library": {
+          "managed": true,
+          "category": "feature",
+          "classMod": "mangekyo-redux",
+          "contentVersion": "0.20.0",
+          "awakeningCost": 6,
+          "prerequisites": [
+            "armored-manifestation",
+            "susanoo-weapon"
+          ],
+          "artFamily": "susanoo",
+          "minimumClassModLevel": 2
+        }
+      }
+    },
+    {
+      "_id": "044ac0ca22a63ab3",
+      "name": "Winged Susanoo",
+      "type": "feat",
+      "img": "modules/n5eb-classmod-library/assets/mangekyo-redux.svg",
+      "folder": "f14f4187665b754a",
+      "system": {
+        "description": {
+          "value": "<p><strong>Cost:</strong> 6 Malefic Awakening</p><p><strong>Prerequisites:</strong> Full Body Manifestation</p><p>Your Susanoo manifest wings, while your Full Body Manifestation is active, you gain a fly speed equal to twice times your movement speed.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Mangekyo Redux Class Mod",
+          "rules": "n5eb",
+          "book": "Homebrew"
+        },
+        "activation": {
+          "type": "none",
+          "cost": null,
+          "condition": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "type": {
+          "value": "classmod",
+          "subtype": "",
+          "nestedsubtype": ""
+        },
+        "requirements": "Mangekyo Redux",
+        "prerequisites": {
+          "level": null
+        },
+        "identifier": "winged-susanoo"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "n5eb-classmod-library": {
+          "managed": true,
+          "category": "feature",
+          "classMod": "mangekyo-redux",
+          "contentVersion": "0.20.0",
+          "awakeningCost": 6,
+          "prerequisites": [
+            "full-body-manifestation"
+          ],
+          "artFamily": "susanoo",
+          "minimumClassModLevel": 2
+        }
+      }
+    },
+    {
+      "_id": "ee668e9e15ab772f",
+      "name": "Unbreakable Susanoo",
+      "type": "feat",
+      "img": "modules/n5eb-classmod-library/assets/mangekyo-redux.svg",
+      "folder": "f14f4187665b754a",
+      "system": {
+        "description": {
+          "value": "<p><strong>Cost:</strong> 6 Malefic Awakening</p><p><strong>Prerequisites:</strong> Ribcage Manifestation</p><p>Your Susanoo gains an additional amount of Damage reduction and Damage Threshold, equal to 3 X Your level in this class mod.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Mangekyo Redux Class Mod",
+          "rules": "n5eb",
+          "book": "Homebrew"
+        },
+        "activation": {
+          "type": "none",
+          "cost": null,
+          "condition": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "type": {
+          "value": "classmod",
+          "subtype": "",
+          "nestedsubtype": ""
+        },
+        "requirements": "Mangekyo Redux",
+        "prerequisites": {
+          "level": null
+        },
+        "identifier": "unbreakable-susanoo"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "n5eb-classmod-library": {
+          "managed": true,
+          "category": "feature",
+          "classMod": "mangekyo-redux",
+          "contentVersion": "0.20.0",
+          "awakeningCost": 6,
+          "prerequisites": [
+            "ribcage-manifestation"
+          ],
+          "artFamily": "susanoo",
+          "minimumClassModLevel": 2
+        }
+      }
+    },
+    {
+      "_id": "793f4f7552289cbc",
+      "name": "Stacked Susanoo",
+      "type": "feat",
+      "img": "modules/n5eb-classmod-library/assets/mangekyo-redux.svg",
+      "folder": "f14f4187665b754a",
+      "system": {
+        "description": {
+          "value": "<p><strong>Cost:</strong> 6 Malefic Awakening</p><p><strong>Prerequisites:</strong> Skeletal Manifestation</p><p>While under the effect of any Susanoo Manifestation, you may use your bonus action to activate the next stage of your manifestation at half cost, when activating Susanoo in this way you add any remaining hit points from your previous manifestation to your next manifestation, you may only activate susanoo in this manner by activating one step at a time in their order of manifestation, once per turn. (Ribcage &gt; Skeletal &gt; Partial &gt; Armored &gt; Full Body)</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Mangekyo Redux Class Mod",
+          "rules": "n5eb",
+          "book": "Homebrew"
+        },
+        "activation": {
+          "type": "none",
+          "cost": null,
+          "condition": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "type": {
+          "value": "classmod",
+          "subtype": "",
+          "nestedsubtype": ""
+        },
+        "requirements": "Mangekyo Redux",
+        "prerequisites": {
+          "level": null
+        },
+        "identifier": "stacked-susanoo"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "n5eb-classmod-library": {
+          "managed": true,
+          "category": "feature",
+          "classMod": "mangekyo-redux",
+          "contentVersion": "0.20.0",
+          "awakeningCost": 6,
+          "prerequisites": [
+            "skeletal-manifestation"
+          ],
+          "artFamily": "susanoo",
+          "minimumClassModLevel": 2
+        }
+      }
+    },
+    {
+      "_id": "e3be89fc7089b3cc",
+      "name": "Stacked Susanoo II",
+      "type": "feat",
+      "img": "modules/n5eb-classmod-library/assets/mangekyo-redux.svg",
+      "folder": "f14f4187665b754a",
+      "system": {
+        "description": {
+          "value": "<p><strong>Cost:</strong> 6 Malefic Awakening</p><p><strong>Prerequisites:</strong> Full Body Manifestation</p><p>As an alternative method of using Stacked Susanoo, as a Full Turn Action, you may activate each of your Susanoo Manifestations, in order, at their full cost.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Mangekyo Redux Class Mod",
+          "rules": "n5eb",
+          "book": "Homebrew"
+        },
+        "activation": {
+          "type": "none",
+          "cost": null,
+          "condition": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "type": {
+          "value": "classmod",
+          "subtype": "",
+          "nestedsubtype": ""
+        },
+        "requirements": "Mangekyo Redux",
+        "prerequisites": {
+          "level": null
+        },
+        "identifier": "stacked-susanoo-ii"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "n5eb-classmod-library": {
+          "managed": true,
+          "category": "feature",
+          "classMod": "mangekyo-redux",
+          "contentVersion": "0.20.0",
+          "awakeningCost": 6,
+          "prerequisites": [
+            "full-body-manifestation"
+          ],
+          "artFamily": "susanoo",
+          "minimumClassModLevel": 2
+        }
+      }
+    },
+    {
+      "_id": "5004b7dccfdca7dd",
+      "name": "Susanoo Accompaniment",
+      "type": "feat",
+      "img": "modules/n5eb-classmod-library/assets/mangekyo-redux.svg",
+      "folder": "f14f4187665b754a",
+      "system": {
+        "description": {
+          "value": "<p><strong>Cost:</strong> 6 Malefic Awakening</p><p><strong>Prerequisites:</strong> Partial Manifestation</p><p>When you would manifest your Susanoo, any creature that may fit inside your space, treating yourself as a medium creature also occupying your space, may enter your susanoo, while inside your Susanoo they gain the benefits of your Susanoo Hit Points, any attacks targetting them first count as taretting you, if said attack would reduce your Susanoo hit points to zero, they become the target for the remainder of the damage, if any. Any attacks that would target more than creature or area of effect, only effect you, unless that effect would reduce your susanoo hit points to zero, then each creature is targetted as normal for the remainder of the damage, if any. Creatures sharing your Susanoo are moved inside the Susanoo with you whenever you move.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Mangekyo Redux Class Mod",
+          "rules": "n5eb",
+          "book": "Homebrew"
+        },
+        "activation": {
+          "type": "none",
+          "cost": null,
+          "condition": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "type": {
+          "value": "classmod",
+          "subtype": "",
+          "nestedsubtype": ""
+        },
+        "requirements": "Mangekyo Redux",
+        "prerequisites": {
+          "level": null
+        },
+        "identifier": "susanoo-accompaniment"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "n5eb-classmod-library": {
+          "managed": true,
+          "category": "feature",
+          "classMod": "mangekyo-redux",
+          "contentVersion": "0.20.0",
+          "awakeningCost": 6,
+          "prerequisites": [
+            "partial-manifestation"
+          ],
+          "artFamily": "susanoo",
+          "minimumClassModLevel": 2
+        }
+      }
+    },
+    {
+      "_id": "12d3c6f3c994e1e0",
+      "name": "Reflexive Susanoo",
+      "type": "feat",
+      "img": "modules/n5eb-classmod-library/assets/mangekyo-redux.svg",
+      "folder": "f14f4187665b754a",
+      "system": {
+        "description": {
+          "value": "<p><strong>Cost:</strong> 6 Malefic Awakening</p><p><strong>Prerequisites:</strong> Skeletal Manifestation</p><p>While you are not benefitting from any form of Susanoo Manifestation, you may as a reaction activate your Ribcage Manifestation.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Mangekyo Redux Class Mod",
+          "rules": "n5eb",
+          "book": "Homebrew"
+        },
+        "activation": {
+          "type": "none",
+          "cost": null,
+          "condition": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "type": {
+          "value": "classmod",
+          "subtype": "",
+          "nestedsubtype": ""
+        },
+        "requirements": "Mangekyo Redux",
+        "prerequisites": {
+          "level": null
+        },
+        "identifier": "reflexive-susanoo"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "n5eb-classmod-library": {
+          "managed": true,
+          "category": "feature",
+          "classMod": "mangekyo-redux",
+          "contentVersion": "0.20.0",
+          "awakeningCost": 6,
+          "prerequisites": [
+            "skeletal-manifestation"
+          ],
+          "artFamily": "susanoo",
+          "minimumClassModLevel": 2
+        }
+      }
+    },
+    {
+      "_id": "80ff2fce540031d4",
+      "name": "Susanoo Arrow",
+      "type": "feat",
+      "img": "modules/n5eb-classmod-library/assets/mangekyo-redux.svg",
+      "folder": "f14f4187665b754a",
+      "system": {
+        "description": {
+          "value": "<p><strong>Cost:</strong> 6 Malefic Awakening</p><p><strong>Prerequisites:</strong> Armored Manifestation</p><p>While benefiting from your Armored Manifestation, Any Ninjutsu you cast that requires an attack roll, may be cast through either a crossbow or long bow manifested through your susanoo, turning the jutsu into an arrow, When you do so, instead of a ninjutsu attack roll, you may make a ranged Malefic attack roll, with a range of (90ft/120ft). Ninjutsu cast in this way deal an additional number of damage die, equal to your level in this class mod.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Mangekyo Redux Class Mod",
+          "rules": "n5eb",
+          "book": "Homebrew"
+        },
+        "activation": {
+          "type": "none",
+          "cost": null,
+          "condition": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "type": {
+          "value": "classmod",
+          "subtype": "",
+          "nestedsubtype": ""
+        },
+        "requirements": "Mangekyo Redux",
+        "prerequisites": {
+          "level": null
+        },
+        "identifier": "susanoo-arrow"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "n5eb-classmod-library": {
+          "managed": true,
+          "category": "feature",
+          "classMod": "mangekyo-redux",
+          "contentVersion": "0.20.0",
+          "awakeningCost": 6,
+          "prerequisites": [
+            "armored-manifestation"
+          ],
+          "artFamily": "susanoo",
+          "minimumClassModLevel": 2
+        }
+      }
+    },
+    {
+      "_id": "4883b9387720abbf",
+      "name": "Eye of Insight II",
+      "type": "feat",
+      "img": "modules/n5eb-classmod-library/assets/mangekyo-redux.svg",
+      "folder": "14566924aabac283",
+      "system": {
+        "description": {
+          "value": "<p><strong>Cost:</strong> 2 Malefic Awakening</p><p><strong>Prerequisites:</strong> Eye of Insight</p><p>Eye of Insight no longer expends a use of your sharingan abilties to use.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Mangekyo Redux Class Mod",
+          "rules": "n5eb",
+          "book": "Homebrew"
+        },
+        "activation": {
+          "type": "none",
+          "cost": null,
+          "condition": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "type": {
+          "value": "classmod",
+          "subtype": "",
+          "nestedsubtype": ""
+        },
+        "requirements": "Mangekyo Redux",
+        "prerequisites": {
+          "level": null
+        },
+        "identifier": "eye-of-insight-ii"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "n5eb-classmod-library": {
+          "managed": true,
+          "category": "feature",
+          "classMod": "mangekyo-redux",
+          "contentVersion": "0.20.0",
+          "awakeningCost": 2,
+          "prerequisites": [
+            "eye-of-insight"
+          ],
+          "artFamily": "sharingan"
+        }
+      }
+    },
+    {
+      "_id": "f2b8352283962c00",
+      "name": "Sharingan Adaptation II",
+      "type": "feat",
+      "img": "modules/n5eb-classmod-library/assets/mangekyo-redux.svg",
+      "folder": "14566924aabac283",
+      "system": {
+        "description": {
+          "value": "<p><strong>Cost:</strong> 4 Malefic Awakening</p><p><strong>Prerequisites:</strong> Sharingan Adaptation</p><p>You may use your <strong>Malefic Attack</strong> Bonus and <strong>Malefic</strong> Save DC for casting of your chosen jutsu type from Sharingan Adaptation.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Mangekyo Redux Class Mod",
+          "rules": "n5eb",
+          "book": "Homebrew"
+        },
+        "activation": {
+          "type": "none",
+          "cost": null,
+          "condition": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "type": {
+          "value": "classmod",
+          "subtype": "",
+          "nestedsubtype": ""
+        },
+        "requirements": "Mangekyo Redux",
+        "prerequisites": {
+          "level": null
+        },
+        "identifier": "sharingan-adaptation-ii"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "n5eb-classmod-library": {
+          "managed": true,
+          "category": "feature",
+          "classMod": "mangekyo-redux",
+          "contentVersion": "0.20.0",
+          "awakeningCost": 4,
+          "prerequisites": [
+            "sharingan-adaptation"
+          ],
+          "artFamily": "sharingan"
+        }
+      }
+    },
+    {
+      "_id": "ba3a81605f3dcd9d",
+      "name": "Aggressive Foresight II",
+      "type": "feat",
+      "img": "modules/n5eb-classmod-library/assets/mangekyo-redux.svg",
+      "folder": "14566924aabac283",
+      "system": {
+        "description": {
+          "value": "<p><strong>Cost:</strong> 4 Malefic Awakening</p><p><strong>Prerequisites:</strong> Aggressive Foresight</p><p>You may add your class mod level to the skill check made for aggressive foresight, if you sucdeed the check by five or more and you are not the target, you may call out to the targetted creature and grant them an additional reaction.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Mangekyo Redux Class Mod",
+          "rules": "n5eb",
+          "book": "Homebrew"
+        },
+        "activation": {
+          "type": "none",
+          "cost": null,
+          "condition": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "type": {
+          "value": "classmod",
+          "subtype": "",
+          "nestedsubtype": ""
+        },
+        "requirements": "Mangekyo Redux",
+        "prerequisites": {
+          "level": null
+        },
+        "identifier": "aggressive-foresight-ii"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "n5eb-classmod-library": {
+          "managed": true,
+          "category": "feature",
+          "classMod": "mangekyo-redux",
+          "contentVersion": "0.20.0",
+          "awakeningCost": 4,
+          "prerequisites": [
+            "aggressive-foresight"
+          ],
+          "artFamily": "sharingan"
+        }
+      }
+    },
+    {
+      "_id": "972f51833055368f",
+      "name": "Genjutsu Counter III",
+      "type": "feat",
+      "img": "modules/n5eb-classmod-library/assets/mangekyo-redux.svg",
+      "folder": "14566924aabac283",
+      "system": {
+        "description": {
+          "value": "<p><strong>Cost:</strong> 4 Malefic Awakening</p><p><strong>Prerequisites:</strong> Genjutsu Counter II</p><p>Whenever you would make a saving throw as a result of Genjutsu Counter, you may cast Genjutsu: Deflect! as if you were falling under the effects of the genjutsu for the first time.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Mangekyo Redux Class Mod",
+          "rules": "n5eb",
+          "book": "Homebrew"
+        },
+        "activation": {
+          "type": "none",
+          "cost": null,
+          "condition": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "type": {
+          "value": "classmod",
+          "subtype": "",
+          "nestedsubtype": ""
+        },
+        "requirements": "Mangekyo Redux",
+        "prerequisites": {
+          "level": null
+        },
+        "identifier": "genjutsu-counter-iii"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "n5eb-classmod-library": {
+          "managed": true,
+          "category": "feature",
+          "classMod": "mangekyo-redux",
+          "contentVersion": "0.20.0",
+          "awakeningCost": 4,
+          "prerequisites": [
+            "genjutsu-counter-2"
+          ],
+          "artFamily": "sharingan"
+        }
+      }
+    },
+    {
+      "_id": "3ca2461810f18ab6",
+      "name": "Sharingan Dodge IV",
+      "type": "feat",
+      "img": "modules/n5eb-classmod-library/assets/mangekyo-redux.svg",
+      "folder": "14566924aabac283",
+      "system": {
+        "description": {
+          "value": "<p><strong>Cost:</strong> 6 Malefic Awakening</p><p><strong>Prerequisites:</strong> Sharingan Dodge III</p><p>Whenever you would use your reaction for Sharingan Dodge, you may cast Uchiha Awaiting Stance as part of the reaction.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Mangekyo Redux Class Mod",
+          "rules": "n5eb",
+          "book": "Homebrew"
+        },
+        "activation": {
+          "type": "none",
+          "cost": null,
+          "condition": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "type": {
+          "value": "classmod",
+          "subtype": "",
+          "nestedsubtype": ""
+        },
+        "requirements": "Mangekyo Redux",
+        "prerequisites": {
+          "level": null
+        },
+        "identifier": "sharingan-dodge-iv"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "n5eb-classmod-library": {
+          "managed": true,
+          "category": "feature",
+          "classMod": "mangekyo-redux",
+          "contentVersion": "0.20.0",
+          "awakeningCost": 6,
+          "prerequisites": [
+            "sharingan-dodge-3"
+          ],
+          "artFamily": "sharingan"
+        }
+      }
+    },
+    {
+      "_id": "17f153585732d347",
+      "name": "Copy Wheel III",
+      "type": "feat",
+      "img": "modules/n5eb-classmod-library/assets/mangekyo-redux.svg",
+      "folder": "14566924aabac283",
+      "system": {
+        "description": {
+          "value": "<p><strong>Cost:</strong> 7 Malefic Awakening</p><p><strong>Prerequisites:</strong> Copy Wheel II</p><p>As part of learning a jutsu via Copy Wheel, you may immediately cast the learned jutsu as part of the same reaction.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Mangekyo Redux Class Mod",
+          "rules": "n5eb",
+          "book": "Homebrew"
+        },
+        "activation": {
+          "type": "none",
+          "cost": null,
+          "condition": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "type": {
+          "value": "classmod",
+          "subtype": "",
+          "nestedsubtype": ""
+        },
+        "requirements": "Mangekyo Redux",
+        "prerequisites": {
+          "level": null
+        },
+        "identifier": "copy-wheel-iii"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "n5eb-classmod-library": {
+          "managed": true,
+          "category": "feature",
+          "classMod": "mangekyo-redux",
+          "contentVersion": "0.20.0",
+          "awakeningCost": 7,
+          "prerequisites": [
+            "copy-wheel-2"
+          ],
+          "artFamily": "sharingan"
+        }
+      }
+    },
+    {
+      "_id": "bbe39ba0b6040086",
+      "name": "Aggressive Augmentation III",
+      "type": "feat",
+      "img": "modules/n5eb-classmod-library/assets/mangekyo-redux.svg",
+      "folder": "14566924aabac283",
+      "system": {
+        "description": {
+          "value": "<p><strong>Cost:</strong> 8 Malefic Awakening</p><p><strong>Prerequisites:</strong> Aggressive Jutsu Augmentation II</p><p>You may use Aggressive Jutsu Augmentation as a free action, once per turn.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Mangekyo Redux Class Mod",
+          "rules": "n5eb",
+          "book": "Homebrew"
+        },
+        "activation": {
+          "type": "none",
+          "cost": null,
+          "condition": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "type": {
+          "value": "classmod",
+          "subtype": "",
+          "nestedsubtype": ""
+        },
+        "requirements": "Mangekyo Redux",
+        "prerequisites": {
+          "level": null
+        },
+        "identifier": "aggressive-augmentation-iii"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "n5eb-classmod-library": {
+          "managed": true,
+          "category": "feature",
+          "classMod": "mangekyo-redux",
+          "contentVersion": "0.20.0",
+          "awakeningCost": 8,
+          "prerequisites": [
+            "aggressive-jutsu-augmentation-2"
+          ],
+          "artFamily": "sharingan"
+        }
+      }
+    },
+    {
+      "_id": "748154b54d2d8463",
+      "name": "Hypnotic Eye III",
+      "type": "feat",
+      "img": "modules/n5eb-classmod-library/assets/mangekyo-redux.svg",
+      "folder": "14566924aabac283",
+      "system": {
+        "description": {
+          "value": "<p><strong>Cost:</strong> 8 Malefic Awakening</p><p><strong>Prerequisites:</strong> Hypnotic Eye II</p><p>When you use Hypnotic Eye, Sharingan: Genjutsu! and genjutsu cast with it gain the unaware keyword.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "Mangekyo Redux Class Mod",
+          "rules": "n5eb",
+          "book": "Homebrew"
+        },
+        "activation": {
+          "type": "none",
+          "cost": null,
+          "condition": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "type": {
+          "value": "classmod",
+          "subtype": "",
+          "nestedsubtype": ""
+        },
+        "requirements": "Mangekyo Redux",
+        "prerequisites": {
+          "level": null
+        },
+        "identifier": "hypnotic-eye-iii"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "n5eb-classmod-library": {
+          "managed": true,
+          "category": "feature",
+          "classMod": "mangekyo-redux",
+          "contentVersion": "0.20.0",
+          "awakeningCost": 8,
+          "prerequisites": [
+            "hypnotic-eye-2"
+          ],
+          "artFamily": "sharingan"
+        }
+      }
+    }
+  ]
+}

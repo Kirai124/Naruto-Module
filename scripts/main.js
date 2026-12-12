@@ -2,7 +2,7 @@ import {createTrackerWindow, trackerTabs} from './tracker-window.js';
 const MODULE_ID = "n5eb-classmod-library";
 const PACK_NAME = "n5eb-custom-class-mods";
 const PACK_COLLECTION = `world.${PACK_NAME}`;
-const CONTENT_VERSION = "0.19.6";
+const CONTENT_VERSION = "0.20.0";
 const KAMA_REWRITE_STEP = 5;
 const KAMA_TEMP_HP_FLAG = "kamaTemporaryHitPoints";
 const KAMA_TRACKER_FLAG = "kamaTracker";
@@ -20,7 +20,8 @@ const TENSEIGAN_STRAIN_MAX = 30;
 const TENSEIGAN_CHAKRA_BY_LEVEL = Object.freeze({1:75, 2:150, 3:250, 4:350, 5:500});
 const TENSEIGAN_FALLBACK_ICON = `modules/${MODULE_ID}/assets/tenseigan-eye.png`;
 const SEALED_BEAST_TRACKER_FLAG = "sealedBeastTracker";
-const SEALED_BEAST_TRACKER_VERSION = 1;
+const SEALED_BEAST_TRACKER_VERSION = 2;
+const DORMANT_BEAST_ROUNDS = 10;
 const SEALED_BEAST_ATTACK_FORMULA = "2*@prof+@classmods.sealed-beast-redux.levels";
 const SEALED_BEAST_SAVE_FORMULA = "12+@classmods.sealed-beast-redux.levels+@prof";
 const EDO_TENSEI_ATTACK_FORMULA = "@classmods.edo-tensei.levels+2*@prof";
@@ -46,7 +47,7 @@ const TENSEIGAN_LEGACY_ICONS = new Set([
   "icons/magic/perception/eye-ringed-glow-angry-large-blue.webp",
   "icons/magic/light/explosion-star-blue.webp"
 ]);
-const CLASS_MOD_IDENTIFIERS = new Set(["flying-thunder-god", "kama-seal", "tenseigan", "sealed-beast-redux", "superior-shinobi", "edo-tensei", "heavenly-gates", "crimson-priest", "hashirama-cells", "madara-cells", "cursed-seal", "rasengan"]);
+const CLASS_MOD_IDENTIFIERS = new Set(["flying-thunder-god", "kama-seal", "tenseigan", "sealed-beast-redux", "superior-shinobi", "edo-tensei", "heavenly-gates", "crimson-priest", "hashirama-cells", "madara-cells", "cursed-seal", "rasengan", "mangekyo-redux"]);
 
 const SEAL_TYPE_KEYS = Object.freeze([
   "all-rounder", "absorber", "assault-type", "tank-type", "speed-type", "sensor-type", "white-kama-seal"
@@ -2262,7 +2263,8 @@ function getTwistedAwakeningMaximum(actor) {
 }
 
 function getTwistedAwakeningSpent(actor) {
-  return asArray(actor?.items).reduce((total, item) => total + Math.max(0, Number(item.getFlag?.(MODULE_ID, "awakeningCost") ?? 0)), 0);
+  // Only Sealed Beast talents count; other class mods (e.g. Mangekyo Redux) use their own awakening budgets.
+  return asArray(actor?.items).filter(isSealedBeastAwakeningItem).reduce((total, item) => total + Math.max(0, Number(item.getFlag?.(MODULE_ID, "awakeningCost") ?? 0)), 0);
 }
 
 function getTwistedAwakeningBudget(actor) {
@@ -2279,7 +2281,9 @@ function defaultSealedBeastTracker() {
     twistedHitPointsMax: 0,
     disposition: 50,
     dormantBeast: false,
+    dormantRounds: 0,
     frenzy: false,
+    frenzyDue: false,
     transformation: "",
     transformationName: "None",
     transformationTier: 0,
@@ -2299,7 +2303,9 @@ function normalizeSealedBeastTracker(value) {
     twistedHitPointsMax: Math.max(0, Math.floor(Number(base.twistedHitPointsMax) || 0)),
     disposition: clampSealed(Math.floor(Number(base.disposition) || 0), 0, 100),
     dormantBeast: Boolean(base.dormantBeast),
+    dormantRounds: Math.max(0, Math.floor(Number(base.dormantRounds) || 0)),
     frenzy: Boolean(base.frenzy),
+    frenzyDue: Boolean(base.frenzyDue),
     transformation: String(base.transformation ?? ""),
     transformationName: String(base.transformationName ?? "None"),
     transformationTier: Math.max(0, Math.floor(Number(base.transformationTier) || 0)),
@@ -2446,12 +2452,27 @@ function transformationPreventsFrenzy(actor, state=readSealedBeastTracker(actor)
   return Boolean(item?.getFlag?.(MODULE_ID,"sealedTransformation")?.preventsFrenzy);
 }
 
+function isSealedBeastFrenzyDue(actor, state=readSealedBeastTracker(actor)) {
+  if (state.frenzy || transformationPreventsFrenzy(actor,state)) return false;
+  if (getSealedBeastPathKey(actor) === "path-of-dominion") return false;
+  if (getSealedBeastPathKey(actor) === "path-of-the-beast" && state.pactOfTrust) return false;
+  return state.twistedChakra > 0 && state.twistedChakra > getNormalChakra(actor);
+}
+
+// Frenzy is never started automatically any more. When the rule condition is met
+// (Twisted Chakra > normal Chakra) the tracker only flags it and posts one reminder;
+// the player or GM triggers Frenzy with the tracker button.
 async function checkSealedBeastAutomaticFrenzy(actor, suppliedState) {
+  if (!actor?.isOwner) return;
   const state = suppliedState ?? readSealedBeastTracker(actor);
-  if (state.frenzy || transformationPreventsFrenzy(actor,state)) return;
-  if (getSealedBeastPathKey(actor) === "path-of-dominion") return;
-  if (getSealedBeastPathKey(actor) === "path-of-the-beast" && state.pactOfTrust) return;
-  if (state.twistedChakra > getNormalChakra(actor)) await setSealedBeastFrenzy(actor,true,{reason:"Twisted Chakra exceeded normal Chakra"});
+  const due = isSealedBeastFrenzyDue(actor,state);
+  if (due === state.frenzyDue) return;
+  await updateSealedBeastTracker(actor,{frenzyDue:due},{autoFrenzy:false,sync:false});
+  if (!due) return;
+  const text = `<strong>${foundry.utils.escapeHTML?.(actor.name) ?? actor.name}:</strong> Twisted Chakra (${state.twistedChakra}) ist höher als Chakra (${getNormalChakra(actor)}) – laut Regel ist <strong>Frenzy fällig</strong>. Auslösen im Sealed Beast Tracker.`;
+  ui.notifications.warn(`${actor.name}: Frenzy fällig (Twisted Chakra > Chakra).`);
+  const whisper = game.users.filter(user => user.isGM || actor.testUserPermission?.(user,"OWNER")).map(user => user.id);
+  await ChatMessage.create({content:text,whisper,speaker:ChatMessage.getSpeaker({actor})});
 }
 
 async function toggleDormantBeast(actor) {
@@ -2459,7 +2480,7 @@ async function toggleDormantBeast(actor) {
   if (!actor || !getSealedBeastClassMod(actor)) return ui.notifications.warn("No Sealed Beast Redux character is selected.");
   const state = await ensureSealedBeastTracker(actor);
   const active = !state.dormantBeast;
-  await updateSealedBeastTracker(actor,{dormantBeast:active},{autoFrenzy:false});
+  await updateSealedBeastTracker(actor,{dormantBeast:active,dormantRounds:active ? DORMANT_BEAST_ROUNDS : 0},{autoFrenzy:false});
   if (active) await processDormantBeastTurn(actor,{activation:true});
   ui.notifications.info(`Dormant Beast ${active ? "activated" : "deactivated"}.`);
 }
@@ -2478,7 +2499,7 @@ async function setSealedBeastFrenzy(actor, active, {reason=""}={}) {
       "system.attributes.hp.value":Math.min(maximum,healed),
       "system.attributes.hp.temp":Math.max(temporary,overflow)
     }, {[KAMA_INTERNAL_OPTION]:{sealedFrenzy:true}});
-    await updateSealedBeastTracker(actor,{frenzy:true,dormantBeast:true},{autoFrenzy:false});
+    await updateSealedBeastTracker(actor,{frenzy:true,frenzyDue:false,dormantBeast:true,dormantRounds:state.dormantBeast ? Math.max(1,state.dormantRounds) : DORMANT_BEAST_ROUNDS},{autoFrenzy:false});
     if (reason) ui.notifications.warn(`Frenzy: ${reason}`);
   } else await updateSealedBeastTracker(actor,{frenzy:false},{autoFrenzy:false});
   return readSealedBeastTracker(actor);
@@ -2608,6 +2629,17 @@ async function processSealedBeastTurn(actor,combat) {
   if (state.lastProcessedTurn === turnKey) return;
   const patch = {lastProcessedTurn:turnKey};
   if (state.transformation && state.twistedHitPointsMax > 0) patch.twistedHitPoints=state.twistedHitPointsMax;
+  if (state.dormantBeast && !state.frenzy) {
+    const remaining = state.dormantRounds - 1;
+    if (remaining <= 0) {
+      patch.dormantBeast = false;
+      patch.dormantRounds = 0;
+      await updateSealedBeastTracker(actor,patch,{autoFrenzy:false,render:true});
+      ui.notifications.info(`${actor.name}: Dormant Beast endet (1 Minute vorbei).`);
+      return;
+    }
+    patch.dormantRounds = remaining;
+  }
   await updateSealedBeastTracker(actor,patch,{autoFrenzy:false,render:false});
   if (state.dormantBeast) await processDormantBeastTurn(actor);
   if (state.frenzy && getSealedBeastLevel(actor) >= 2) ui.notifications.warn(`${actor.name} is Frenzied: a Wisdom check against Desperate Rage DC ${calculateDesperateRageDC(actor)} is required for Frenzied Drawbacks.`);
@@ -2649,9 +2681,15 @@ async function processSealedBeastActivityUse(activity) {
   else actor.sheet?.render?.(false);
 }
 
+function isSealedBeastAwakeningItem(item) {
+  const owner = item?.getFlag?.(MODULE_ID, "classMod") ?? item?.flags?.[MODULE_ID]?.classMod;
+  return !owner || owner === "sealed-beast-redux";
+}
+
 function validateSealedBeastTalentCreation(item) {
   const actor = item?.parent;
   if (actor?.documentName !== "Actor") return;
+  if (!isSealedBeastAwakeningItem(item)) return;
   const cost = Math.max(0,Number(item.getFlag?.(MODULE_ID,"awakeningCost") ?? 0));
   if (!cost) return;
   if (!getSealedBeastClassMod(actor)) {
@@ -2708,7 +2746,7 @@ function buildSealedBeastTrackerHtml(actor) {
     </div>
     <section class="tracker-card"><header><strong>Twisted Awakening</strong><span>${budget.remaining} remaining / ${budget.maximum}</span></header><div class="tracker-progress"><span style="width:${budget.maximum ? clampSealed(budget.spent/budget.maximum*100,0,100) : 0}%"></span></div><small>${budget.spent} points spent by owned talents.</small></section>
     <section class="tracker-card status"><header><strong>Status</strong><span>Desperate Rage DC ${dc}</span></header>
-      <div class="status-pills"><span class="${state.dormantBeast?'active':''}">Dormant Beast</span><span class="${state.frenzy?'active danger':''}">Frenzy</span><span class="${state.transformation?'active':''}">${foundry.utils.escapeHTML?.(state.transformationName) ?? state.transformationName}</span></div>
+      <div class="status-pills"><span class="${state.dormantBeast?'active':''}">Dormant Beast${state.dormantBeast && !state.frenzy ? ` (${state.dormantRounds} Rd.)` : ''}</span><span class="${state.frenzy?'active danger':''}">Frenzy</span>${state.frenzyDue?'<span class="active danger">Frenzy fällig</span>':''}<span class="${state.transformation?'active':''}">${foundry.utils.escapeHTML?.(state.transformationName) ?? state.transformationName}</span></div>
       <label><input type="checkbox" name="n5eb-sealed-conquered" data-input="conquered" ${state.beastConquered?'checked':''}> Beast Conquered</label>
       <label><input type="checkbox" name="n5eb-sealed-pact" data-input="pact" ${state.pactOfTrust?'checked':''}> Pact of Trust</label>
     </section>
@@ -2792,7 +2830,7 @@ function renderSealedBeastTrackerStrip(app,html) {
   if (!target) return;
   const state=readSealedBeastTracker(actor); const budget=getTwistedAwakeningBudget(actor);
   const section=document.createElement("section"); section.className="n5eb-sealed-beast-tracker-strip"; section.dataset.sealedBeastTrackerStrip="true";
-  section.innerHTML=`<button type="button" class="tracker-title" data-action="open-sealed-beast-tracker"><i class="fas fa-paw"></i> Sealed Beast</button><div class="tracker-mini"><span>Twisted Chakra</span><strong>${state.twistedChakra}</strong></div><div class="tracker-mini"><span>Twisted HP</span><strong>${state.twistedHitPoints}/${state.twistedHitPointsMax}</strong></div><div class="tracker-mini"><span>Awakening</span><strong>${budget.remaining}/${budget.maximum}</strong></div><div class="tracker-mini status"><span>${state.frenzy?'Frenzy':state.dormantBeast?'Dormant Beast':state.transformationName}</span></div>`;
+  section.innerHTML=`<button type="button" class="tracker-title" data-action="open-sealed-beast-tracker"><i class="fas fa-paw"></i> Sealed Beast</button><div class="tracker-mini"><span>Twisted Chakra</span><strong>${state.twistedChakra}</strong></div><div class="tracker-mini"><span>Twisted HP</span><strong>${state.twistedHitPoints}/${state.twistedHitPointsMax}</strong></div><div class="tracker-mini"><span>Awakening</span><strong>${budget.remaining}/${budget.maximum}</strong></div><div class="tracker-mini status"><span>${state.frenzy?'Frenzy':state.frenzyDue?'Frenzy fällig':state.dormantBeast?`Dormant Beast (${state.dormantRounds})`:state.transformationName}</span></div>`;
   target.prepend(section);
   section.querySelector('[data-action="open-sealed-beast-tracker"]')?.addEventListener("click",()=>openSealedBeastTracker(actor));
 }
@@ -2979,7 +3017,7 @@ Hooks.on("updateActor", async (actor, changes, options, userId) => {
       if (chakra <= 0 && isTenseiganActive(actor)) await toggleTenseigan(actor);
     }
     if (getSealedBeastClassMod(actor)) {
-      await checkSealedBeastAutomaticFrenzy(actor);
+      if (foundry.utils.hasProperty(changes,"system.attributes.chakra")) await checkSealedBeastAutomaticFrenzy(actor);
       refreshOpenSealedBeastTracker(actor);
     }
   });
@@ -3040,9 +3078,11 @@ Hooks.on("dnd5e.restCompleted", async (actor, result) => {
     }
     if (getTenseiganClassMod(actor)) await applyTenseiganRest(actor,result?.type);
     if (getSealedBeastClassMod(actor)) {
-      const state = readSealedBeastTracker(actor);
-      await updateSealedBeastTracker(actor,{rageTriggerUsed:false,lastProcessedTurn:""},{autoFrenzy:false});
-      if (result?.type === "full" && state.frenzy) await setSealedBeastFrenzy(actor,false);
+      const longRest = ["long","full"].includes(result?.type);
+      const patch = {rageTriggerUsed:false,lastProcessedTurn:""};
+      // Long and full rests clear leftover Twisted Chakra and end Dormant Beast / Frenzy.
+      if (longRest) Object.assign(patch,{twistedChakra:0,dormantBeast:false,dormantRounds:0,frenzy:false,frenzyDue:false});
+      await updateSealedBeastTracker(actor,patch,{autoFrenzy:false});
     }
   });
 });
