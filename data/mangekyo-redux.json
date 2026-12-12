@@ -1,6 +1,6 @@
 {
   "id": "mangekyo-redux",
-  "version": "0.20.0",
+  "version": "0.20.1",
   "label": "Mangekyo Redux",
   "folders": [
     {
@@ -335,7 +335,7 @@
         "n5eb-classmod-library": {
           "managed": true,
           "category": "classmod",
-          "contentVersion": "0.20.0",
+          "contentVersion": "0.20.1",
           "minimumCharacterLevels": {
             "1": 8,
             "2": 10,
@@ -395,7 +395,7 @@
           "managed": true,
           "category": "feature",
           "classMod": "mangekyo-redux",
-          "contentVersion": "0.20.0",
+          "contentVersion": "0.20.1",
           "mangekyoController": true
         }
       }
@@ -449,7 +449,7 @@
           "managed": true,
           "category": "feature",
           "classMod": "mangekyo-redux",
-          "contentVersion": "0.20.0"
+          "contentVersion": "0.20.1"
         }
       }
     },
@@ -502,7 +502,7 @@
           "managed": true,
           "category": "feature",
           "classMod": "mangekyo-redux",
-          "contentVersion": "0.20.0"
+          "contentVersion": "0.20.1"
         }
       }
     },
@@ -555,7 +555,7 @@
           "managed": true,
           "category": "feature",
           "classMod": "mangekyo-redux",
-          "contentVersion": "0.20.0"
+          "contentVersion": "0.20.1"
         }
       }
     },
@@ -608,7 +608,7 @@
           "managed": true,
           "category": "feature",
           "classMod": "mangekyo-redux",
-          "contentVersion": "0.20.0"
+          "contentVersion": "0.20.1"
         }
       }
     },
@@ -661,7 +661,7 @@
           "managed": true,
           "category": "feature",
           "classMod": "mangekyo-redux",
-          "contentVersion": "0.20.0"
+          "contentVersion": "0.20.1"
         }
       }
     },
@@ -714,7 +714,7 @@
           "managed": true,
           "category": "feature",
           "classMod": "mangekyo-redux",
-          "contentVersion": "0.20.0"
+          "contentVersion": "0.20.1"
         }
       }
     },
@@ -827,7 +827,7 @@
           "managed": true,
           "category": "art",
           "classMod": "mangekyo-redux",
-          "contentVersion": "0.20.0",
+          "contentVersion": "0.20.1",
           "maleficArt": true,
           "burnCost": 3,
           "artFamily": "amaterasu",
@@ -951,7 +951,7 @@
           "managed": true,
           "category": "art",
           "classMod": "mangekyo-redux",
-          "contentVersion": "0.20.0",
+          "contentVersion": "0.20.1",
           "maleficArt": true,
           "burnCost": 0,
           "artFamily": "amaterasu",
@@ -1075,7 +1075,7 @@
           "managed": true,
           "category": "art",
           "classMod": "mangekyo-redux",
-          "contentVersion": "0.20.0",
+          "contentVersion": "0.20.1",
           "maleficArt": true,
           "burnCost": 0,
           "artFamily": "amaterasu",
@@ -1199,7 +1199,7 @@
           "managed": true,
           "category": "art",
           "classMod": "mangekyo-redux",
-          "contentVersion": "0.20.0",
+          "contentVersion": "0.20.1",
           "maleficArt": true,
           "burnCost": 0,
           "artFamily": "amaterasu",
@@ -1318,7 +1318,7 @@
           "managed": true,
           "category": "art",
           "classMod": "mangekyo-redux",
-          "contentVersion": "0.20.0",
+          "contentVersion": "0.20.1",
           "maleficArt": true,
           "burnCost": 0,
           "artFamily": "amaterasu",
@@ -1442,7 +1442,7 @@
           "managed": true,
           "category": "art",
           "classMod": "mangekyo-redux",
-          "contentVersion": "0.20.0",
+          "contentVersion": "0.20.1",
           "maleficArt": true,
           "burnCost": 0,
           "artFamily": "amaterasu",
@@ -1536,7 +1536,7 @@
           "managed": true,
           "category": "feature",
           "classMod": "mangekyo-redux",
-          "contentVersion": "0.20.0",
+          "contentVersion": "0.20.1",
           "awakeningCost": 6,
           "prerequisites": [
             "amaterasu"
@@ -1594,7 +1594,7 @@
           "managed": true,
           "category": "feature",
           "classMod": "mangekyo-redux",
-          "contentVersion": "0.20.0",
+          "contentVersion": "0.20.1",
           "awakeningCost": 6,
           "prerequisites": [
             "amaterasu",
@@ -1653,7 +1653,7 @@
           "managed": true,
           "category": "feature",
           "classMod": "mangekyo-redux",
-          "contentVersion": "0.20.0",
+          "contentVersion": "0.20.1",
           "awakeningCost": 6,
           "prerequisites": [
             "amaterasu",
@@ -1712,7 +1712,7 @@
           "managed": true,
           "category": "feature",
           "classMod": "mangekyo-redux",
-          "contentVersion": "0.20.0",
+          "contentVersion": "0.20.1",
           "awakeningCost": 6,
           "prerequisites": [
             "amaterasu"
@@ -1770,7 +1770,7 @@
           "managed": true,
           "category": "feature",
           "classMod": "mangekyo-redux",
-          "contentVersion": "0.20.0",
+          "contentVersion": "0.20.1",
           "awakeningCost": 6,
           "prerequisites": [
             "amaterasu",
@@ -1829,7 +1829,7 @@
           "managed": true,
           "category": "feature",
           "classMod": "mangekyo-redux",
-          "contentVersion": "0.20.0",
+          "contentVersion": "0.20.1",
           "awakeningCost": 6,
           "prerequisites": [
             "amaterasu"
@@ -1887,7 +1887,7 @@
           "managed": true,
           "category": "feature",
           "classMod": "mangekyo-redux",
-          "contentVersion": "0.20.0",
+          "contentVersion": "0.20.1",
           "awakeningCost": 6,
           "prerequisites": [
             "amaterasu",
@@ -2004,7 +2004,7 @@
           "managed": true,
           "category": "art",
           "classMod": "mangekyo-redux",
-          "contentVersion": "0.20.0",
+          "contentVersion": "0.20.1",
           "maleficArt": true,
           "burnCost": 2,
           "artFamily": "kamui",
@@ -2062,7 +2062,7 @@
           "managed": true,
           "category": "feature",
           "classMod": "mangekyo-redux",
-          "contentVersion": "0.20.0",
+          "contentVersion": "0.20.1",
           "awakeningCost": 6,
           "prerequisites": [
             "kamui"
@@ -2178,7 +2178,7 @@
           "managed": true,
           "category": "art",
           "classMod": "mangekyo-redux",
-          "contentVersion": "0.20.0",
+          "contentVersion": "0.20.1",
           "maleficArt": true,
           "burnCost": 2,
           "artFamily": "kamui",
@@ -2298,7 +2298,7 @@
           "managed": true,
           "category": "art",
           "classMod": "mangekyo-redux",
-          "contentVersion": "0.20.0",
+          "contentVersion": "0.20.1",
           "maleficArt": true,
           "burnCost": 2,
           "artFamily": "kamui",
@@ -2423,7 +2423,7 @@
           "managed": true,
           "category": "art",
           "classMod": "mangekyo-redux",
-          "contentVersion": "0.20.0",
+          "contentVersion": "0.20.1",
           "maleficArt": true,
           "burnCost": 2,
           "artFamily": "kamui",
@@ -2484,7 +2484,7 @@
           "managed": true,
           "category": "feature",
           "classMod": "mangekyo-redux",
-          "contentVersion": "0.20.0",
+          "contentVersion": "0.20.1",
           "awakeningCost": 6,
           "prerequisites": [
             "kamui",
@@ -2601,7 +2601,7 @@
           "managed": true,
           "category": "art",
           "classMod": "mangekyo-redux",
-          "contentVersion": "0.20.0",
+          "contentVersion": "0.20.1",
           "maleficArt": true,
           "burnCost": 2,
           "artFamily": "kamui",
@@ -2721,7 +2721,7 @@
           "managed": true,
           "category": "art",
           "classMod": "mangekyo-redux",
-          "contentVersion": "0.20.0",
+          "contentVersion": "0.20.1",
           "maleficArt": true,
           "burnCost": 2,
           "artFamily": "kamui",
@@ -2842,7 +2842,7 @@
           "managed": true,
           "category": "art",
           "classMod": "mangekyo-redux",
-          "contentVersion": "0.20.0",
+          "contentVersion": "0.20.1",
           "maleficArt": true,
           "burnCost": 3,
           "artFamily": "tsukuyomi",
@@ -2901,7 +2901,7 @@
           "managed": true,
           "category": "feature",
           "classMod": "mangekyo-redux",
-          "contentVersion": "0.20.0",
+          "contentVersion": "0.20.1",
           "awakeningCost": 7,
           "prerequisites": [
             "tsukuyomi"
@@ -2959,7 +2959,7 @@
           "managed": true,
           "category": "feature",
           "classMod": "mangekyo-redux",
-          "contentVersion": "0.20.0",
+          "contentVersion": "0.20.1",
           "awakeningCost": 7,
           "prerequisites": [
             "tsukuyomi"
@@ -3017,7 +3017,7 @@
           "managed": true,
           "category": "feature",
           "classMod": "mangekyo-redux",
-          "contentVersion": "0.20.0",
+          "contentVersion": "0.20.1",
           "awakeningCost": 7,
           "prerequisites": [
             "tsukuyomi"
@@ -3139,7 +3139,7 @@
           "managed": true,
           "category": "art",
           "classMod": "mangekyo-redux",
-          "contentVersion": "0.20.0",
+          "contentVersion": "0.20.1",
           "maleficArt": true,
           "burnCost": 3,
           "artFamily": "tsukuyomi",
@@ -3259,7 +3259,7 @@
           "managed": true,
           "category": "art",
           "classMod": "mangekyo-redux",
-          "contentVersion": "0.20.0",
+          "contentVersion": "0.20.1",
           "maleficArt": true,
           "burnCost": 3,
           "artFamily": "tsukuyomi",
@@ -3380,7 +3380,7 @@
           "managed": true,
           "category": "art",
           "classMod": "mangekyo-redux",
-          "contentVersion": "0.20.0",
+          "contentVersion": "0.20.1",
           "maleficArt": true,
           "burnCost": 10,
           "artFamily": "tsukuyomi",
@@ -3500,7 +3500,7 @@
           "managed": true,
           "category": "art",
           "classMod": "mangekyo-redux",
-          "contentVersion": "0.20.0",
+          "contentVersion": "0.20.1",
           "maleficArt": true,
           "burnCost": 3,
           "artFamily": "telekinesis",
@@ -3616,7 +3616,7 @@
           "managed": true,
           "category": "art",
           "classMod": "mangekyo-redux",
-          "contentVersion": "0.20.0",
+          "contentVersion": "0.20.1",
           "maleficArt": true,
           "burnCost": 3,
           "artFamily": "telekinesis",
@@ -3735,7 +3735,7 @@
           "managed": true,
           "category": "art",
           "classMod": "mangekyo-redux",
-          "contentVersion": "0.20.0",
+          "contentVersion": "0.20.1",
           "maleficArt": true,
           "burnCost": 3,
           "artFamily": "telekinesis",
@@ -3854,7 +3854,7 @@
           "managed": true,
           "category": "art",
           "classMod": "mangekyo-redux",
-          "contentVersion": "0.20.0",
+          "contentVersion": "0.20.1",
           "maleficArt": true,
           "burnCost": 3,
           "artFamily": "telekinesis",
@@ -3915,7 +3915,7 @@
           "managed": true,
           "category": "feature",
           "classMod": "mangekyo-redux",
-          "contentVersion": "0.20.0",
+          "contentVersion": "0.20.1",
           "awakeningCost": 8,
           "prerequisites": [
             "telekinesis"
@@ -3973,7 +3973,7 @@
           "managed": true,
           "category": "feature",
           "classMod": "mangekyo-redux",
-          "contentVersion": "0.20.0",
+          "contentVersion": "0.20.1",
           "awakeningCost": 8,
           "prerequisites": [
             "telekinesis",
@@ -4090,7 +4090,7 @@
           "managed": true,
           "category": "art",
           "classMod": "mangekyo-redux",
-          "contentVersion": "0.20.0",
+          "contentVersion": "0.20.1",
           "maleficArt": true,
           "burnCost": 2,
           "artFamily": "susanoo",
@@ -4215,7 +4215,7 @@
           "managed": true,
           "category": "art",
           "classMod": "mangekyo-redux",
-          "contentVersion": "0.20.0",
+          "contentVersion": "0.20.1",
           "maleficArt": true,
           "burnCost": 3,
           "artFamily": "susanoo",
@@ -4343,7 +4343,7 @@
           "managed": true,
           "category": "art",
           "classMod": "mangekyo-redux",
-          "contentVersion": "0.20.0",
+          "contentVersion": "0.20.1",
           "maleficArt": true,
           "burnCost": 4,
           "artFamily": "susanoo",
@@ -4471,7 +4471,7 @@
           "managed": true,
           "category": "art",
           "classMod": "mangekyo-redux",
-          "contentVersion": "0.20.0",
+          "contentVersion": "0.20.1",
           "maleficArt": true,
           "burnCost": 5,
           "artFamily": "susanoo",
@@ -4599,7 +4599,7 @@
           "managed": true,
           "category": "art",
           "classMod": "mangekyo-redux",
-          "contentVersion": "0.20.0",
+          "contentVersion": "0.20.1",
           "maleficArt": true,
           "burnCost": 6,
           "artFamily": "susanoo",
@@ -4670,7 +4670,7 @@
           "managed": true,
           "category": "feature",
           "classMod": "mangekyo-redux",
-          "contentVersion": "0.20.0",
+          "contentVersion": "0.20.1",
           "awakeningCost": 6,
           "prerequisites": [
             "ribcage-manifestation"
@@ -4729,7 +4729,7 @@
           "managed": true,
           "category": "feature",
           "classMod": "mangekyo-redux",
-          "contentVersion": "0.20.0",
+          "contentVersion": "0.20.1",
           "awakeningCost": 6,
           "prerequisites": [
             "ribcage-manifestation",
@@ -4789,7 +4789,7 @@
           "managed": true,
           "category": "feature",
           "classMod": "mangekyo-redux",
-          "contentVersion": "0.20.0",
+          "contentVersion": "0.20.1",
           "awakeningCost": 6,
           "prerequisites": [
             "partial-manifestation"
@@ -4848,7 +4848,7 @@
           "managed": true,
           "category": "feature",
           "classMod": "mangekyo-redux",
-          "contentVersion": "0.20.0",
+          "contentVersion": "0.20.1",
           "awakeningCost": 6,
           "prerequisites": [
             "armored-manifestation",
@@ -4908,7 +4908,7 @@
           "managed": true,
           "category": "feature",
           "classMod": "mangekyo-redux",
-          "contentVersion": "0.20.0",
+          "contentVersion": "0.20.1",
           "awakeningCost": 6,
           "prerequisites": [
             "full-body-manifestation"
@@ -4967,7 +4967,7 @@
           "managed": true,
           "category": "feature",
           "classMod": "mangekyo-redux",
-          "contentVersion": "0.20.0",
+          "contentVersion": "0.20.1",
           "awakeningCost": 6,
           "prerequisites": [
             "ribcage-manifestation"
@@ -5026,7 +5026,7 @@
           "managed": true,
           "category": "feature",
           "classMod": "mangekyo-redux",
-          "contentVersion": "0.20.0",
+          "contentVersion": "0.20.1",
           "awakeningCost": 6,
           "prerequisites": [
             "skeletal-manifestation"
@@ -5085,7 +5085,7 @@
           "managed": true,
           "category": "feature",
           "classMod": "mangekyo-redux",
-          "contentVersion": "0.20.0",
+          "contentVersion": "0.20.1",
           "awakeningCost": 6,
           "prerequisites": [
             "full-body-manifestation"
@@ -5144,7 +5144,7 @@
           "managed": true,
           "category": "feature",
           "classMod": "mangekyo-redux",
-          "contentVersion": "0.20.0",
+          "contentVersion": "0.20.1",
           "awakeningCost": 6,
           "prerequisites": [
             "partial-manifestation"
@@ -5203,7 +5203,7 @@
           "managed": true,
           "category": "feature",
           "classMod": "mangekyo-redux",
-          "contentVersion": "0.20.0",
+          "contentVersion": "0.20.1",
           "awakeningCost": 6,
           "prerequisites": [
             "skeletal-manifestation"
@@ -5262,7 +5262,7 @@
           "managed": true,
           "category": "feature",
           "classMod": "mangekyo-redux",
-          "contentVersion": "0.20.0",
+          "contentVersion": "0.20.1",
           "awakeningCost": 6,
           "prerequisites": [
             "armored-manifestation"
@@ -5321,7 +5321,7 @@
           "managed": true,
           "category": "feature",
           "classMod": "mangekyo-redux",
-          "contentVersion": "0.20.0",
+          "contentVersion": "0.20.1",
           "awakeningCost": 2,
           "prerequisites": [
             "eye-of-insight"
@@ -5379,7 +5379,7 @@
           "managed": true,
           "category": "feature",
           "classMod": "mangekyo-redux",
-          "contentVersion": "0.20.0",
+          "contentVersion": "0.20.1",
           "awakeningCost": 4,
           "prerequisites": [
             "sharingan-adaptation"
@@ -5437,7 +5437,7 @@
           "managed": true,
           "category": "feature",
           "classMod": "mangekyo-redux",
-          "contentVersion": "0.20.0",
+          "contentVersion": "0.20.1",
           "awakeningCost": 4,
           "prerequisites": [
             "aggressive-foresight"
@@ -5495,7 +5495,7 @@
           "managed": true,
           "category": "feature",
           "classMod": "mangekyo-redux",
-          "contentVersion": "0.20.0",
+          "contentVersion": "0.20.1",
           "awakeningCost": 4,
           "prerequisites": [
             "genjutsu-counter-2"
@@ -5553,7 +5553,7 @@
           "managed": true,
           "category": "feature",
           "classMod": "mangekyo-redux",
-          "contentVersion": "0.20.0",
+          "contentVersion": "0.20.1",
           "awakeningCost": 6,
           "prerequisites": [
             "sharingan-dodge-3"
@@ -5611,7 +5611,7 @@
           "managed": true,
           "category": "feature",
           "classMod": "mangekyo-redux",
-          "contentVersion": "0.20.0",
+          "contentVersion": "0.20.1",
           "awakeningCost": 7,
           "prerequisites": [
             "copy-wheel-2"
@@ -5669,7 +5669,7 @@
           "managed": true,
           "category": "feature",
           "classMod": "mangekyo-redux",
-          "contentVersion": "0.20.0",
+          "contentVersion": "0.20.1",
           "awakeningCost": 8,
           "prerequisites": [
             "aggressive-jutsu-augmentation-2"
@@ -5727,7 +5727,7 @@
           "managed": true,
           "category": "feature",
           "classMod": "mangekyo-redux",
-          "contentVersion": "0.20.0",
+          "contentVersion": "0.20.1",
           "awakeningCost": 8,
           "prerequisites": [
             "hypnotic-eye-2"

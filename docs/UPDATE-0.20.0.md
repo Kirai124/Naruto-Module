@@ -25,3 +25,9 @@
 - **The Avenger / The Savior:** Charges und Yang Chakra zu Zugbeginn je nach Verbündeten in 30 ft. **Alone** blockiert Yin-Arts auf Stufe 5, wenn Verbündete nah sind (Soulmate ausgenommen).
 - **Varianten** (Imperfect/Adept/Expert/Superior): 1× pro voller Rast, 10 Minuten, Bonus-Charges/Orbs.
 - **Yin-Yang-Arts:** 1× pro voller Rast, Hinweis an den Partner.
+
+# Update 0.20.1
+- **Yin Seal, Yang Seal und Yin-Yang Release liegen jetzt als eigene Kopie** im Kompendium „N5eB Custom Class Mods“ (Ordner „Yin & Yang Seals“). Sie bleiben erhalten, auch wenn das System sie entfernt. Die Automatisierung funktioniert mit unserer Kopie und mit den System-Items.
+- **Fix: Art-DC und Art-Angriff zeigten 0.** Yin/Yang Save DC = 10 + ½ Charakterlevel + Prof, Angriff = ½ Charakterlevel + Seal-Stufe + Prof. Bei bereits vergebenen Seals wird der Wert beim nächsten Laden automatisch repariert.
+- Yin-Yang-Arts haben eine eigene DC-/Angriffsformel (Partner wird mit gleicher Stufe angenommen).
+- Mangekyo- und Seal-Tracker aktualisieren sich jetzt sofort, wenn Talente hinzukommen oder sich am Charakter etwas ändert.

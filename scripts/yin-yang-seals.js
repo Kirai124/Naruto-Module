@@ -132,8 +132,22 @@ function effectFrom(item, label, fallbackName, seconds, changes) {
   delete data._id;
   return {...data, disabled:false, transfer:false, origin:item?.uuid, duration:{seconds, startTime:now()}};
 }
+const ART_FORMULAS = {
+  yin:{save:"10+floor(@details.level/2)+@prof", attack:"floor(@details.level/2)+@classmods.yin-seal.levels+@prof"},
+  yang:{save:"10+floor(@details.level/2)+@prof", attack:"floor(@details.level/2)+@classmods.yang-seal.levels+@prof"}
+};
+// The system reads save/attack `value` from the class mod item; items that only carry `formula` show 0.
+async function ensureArtValues(actor, kind) {
+  const classMod = find(actor, KINDS[kind].classMod); if (!classMod || classMod.type !== "classmod") return;
+  const {save, attack} = ART_FORMULAS[kind], updates = {};
+  const expected = {"system.save.formula":save, "system.save.value":save, "system.attackBonus.formula":attack, "system.attackBonus.value":attack};
+  for (const [path, value] of Object.entries(expected)) if (String(foundry.utils.getProperty(classMod._source ?? classMod, path) ?? "") !== value) updates[path] = value;
+  if (Object.keys(updates).length) await classMod.update(updates, {[INTERNAL]:{seals:true}});
+}
+
 async function syncActor(actor, kind) {
   if (!actor?.isOwner) return;
+  await ensureArtValues(actor, kind);
   const state = readState(actor, kind), def = KINDS[kind], level = getLevel(actor, kind);
   const release = find(actor, def.release);
   if (state.active && level) {
@@ -427,6 +441,16 @@ Hooks.on("updateItem", (item, changes, options, userId) => {
   const kind = Object.entries(KINDS).find(([, def]) => def.classMod === ident(item))?.[0];
   if (kind) queue(item.parent, () => syncActor(item.parent, kind));
 });
+for (const hook of ["createItem", "deleteItem", "updateItem"]) Hooks.on(hook, (item, ...args) => {
+  const actor = item?.parent; if (actor?.documentName !== "Actor" || !getSealKinds(actor).length) return;
+  const userId = args.at(-1);
+  if (hook === "createItem" && userId === game.user.id && item.type === "classmod") {
+    const kind = Object.entries(KINDS).find(([, def]) => def.classMod === ident(item))?.[0];
+    if (kind) queue(actor, () => syncActor(actor, kind));
+  }
+  const app = windows.get(actor.uuid); if (app?.rendered) app.render();
+});
+Hooks.on("updateActor", actor => { const app = windows.get(actor?.uuid); if (app?.rendered) app.render(); });
 Hooks.on("getActorSheetHeaderButtons", (sheet, buttons) => {
   const actor = sheet.actor ?? sheet.document; if (!getSealKinds(actor).length) return;
   buttons.unshift({label:"Seals", class:"n5eb-seal-tracker-button", icon:"fas fa-yin-yang", onclick:() => openTracker(actor)});

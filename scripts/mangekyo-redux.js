@@ -452,6 +452,11 @@ Hooks.on("preUpdateActor", (actor, changes, options, userId) => {
   foundry.utils.setProperty(changes, `flags.${MODULE_ID}.${TRACKER_FLAG}`, normalize({...state, susanoo:{...s, hp:s.hp - absorbed}}));
   ui.notifications.info(`${actor.name}'s Susanoo absorbed ${absorbed} damage${s.hp - absorbed <= 0 ? " and collapses" : ""}.`);
 });
+// Keep an open tracker window in sync when arts/talents are added or removed or the actor changes.
+for (const hook of ["createItem", "deleteItem", "updateItem"]) Hooks.on(hook, item => {
+  const app = windows.get(item?.parent?.uuid); if (app?.rendered) app.render();
+});
+Hooks.on("updateActor", actor => { const app = windows.get(actor?.uuid); if (app?.rendered) app.render(); });
 Hooks.on("getActorSheetHeaderButtons", (sheet, buttons) => {
   const actor = sheet.actor ?? sheet.document; if (!getClassMod(actor)) return;
   const s = readTracker(actor);

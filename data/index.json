@@ -1,5 +1,5 @@
 {
-  "version": "0.20.0",
+  "version": "0.20.1",
   "files": [
     "flying-thunder-god.json",
     "kama.json",
@@ -13,6 +13,7 @@
     "madara-cells.json",
     "cursed-seal.json",
     "rasengan.json",
-    "mangekyo-redux.json"
+    "mangekyo-redux.json",
+    "yin-yang-seals.json"
   ]
 }
