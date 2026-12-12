@@ -9,7 +9,7 @@ const root=resolve(dirname(fileURLToPath(import.meta.url)),'..');
 function changed(fn){const copy=mkdtempSync(join(tmpdir(),'naruto-payload-'));try{cpSync(root,copy,{recursive:true});fn(copy);}finally{rmSync(copy,{recursive:true,force:true});}}
 function json(path,fn){const value=JSON.parse(readFileSync(path,'utf8'));fn(value);writeFileSync(path,JSON.stringify(value));}
 test('the complete payload passes validation with all items, folders and new runtimes',()=>{
- assert.deepEqual(validateBuild(root),{version:'0.20.0',items:953,folders:130,runtimes:11});
+ assert.deepEqual(validateBuild(root),{version:'0.20.0',items:953,folders:130,runtimes:12});
 });
 test('changing only the manifest version cannot create a misleading release',()=>changed(copy=>{
  json(join(copy,'module.json'),m=>m.version='0.20.1');assert.throws(()=>validateBuild(copy),/Runtime content version 0\.20\.0 != manifest version 0\.20\.1/);

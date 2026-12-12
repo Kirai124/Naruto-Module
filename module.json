@@ -37,7 +37,8 @@
     "scripts/madara-cells.js",
     "scripts/cursed-seal.js",
     "scripts/rasengan.js",
-    "scripts/mangekyo-redux.js"
+    "scripts/mangekyo-redux.js",
+    "scripts/yin-yang-seals.js"
   ],
   "styles": [
     "styles/main.css"
