@@ -1,0 +1,169 @@
+{
+ "id": "enten",
+ "version": "0.21.0",
+ "label": "Enten",
+ "folders": [
+  {
+   "_id": "0af67daf9ecf950a",
+   "name": "Mystic Blades (Kagurabachi)",
+   "type": "Item",
+   "folder": null,
+   "sorting": "a",
+   "sort": 0,
+   "color": "#2e9bd6",
+   "description": "",
+   "flags": {
+    "n5eb-classmod-library": {
+     "managed": true,
+     "classMod": "enten",
+     "folderKey": "root"
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "name": "Enten",
+   "type": "weapon",
+   "system": {
+    "description": {
+     "value": "<p><em>Automatisiert: Öffne den Enten-Tracker über das Fisch-Symbol im Charakterbogen (Release, Droplets, Kuro, Aka, Nishiki, Nishiki: Support).</em></p><p><em>Weapon Type: Katana</em></p><p>One of multiple swords made to end a warring period, infused with mystic power. Enten has access to multiple techniques, all represented in some form by goldfish that form from overflowing chakra.</p><p>Enten deals <strong>2d6 slashing</strong> damage and possesses the <strong>Critical 1</strong>, <strong>Deadly 1</strong> and <strong>Finesse</strong> properties.</p><p>Once someone attunes to Enten, no one else may wield it as long as the owner is still living.</p><h3>Understanding</h3><p>The mystic blades aren't bound by the techniques ingrained in them, but by the ones who wield them. Using the blades and innovating with them is the path one needs to follow to strengthen themselves and the blade.</p><p>Users of Enten gain access to <strong>Release, Kuro, Aka and Nishiki</strong> upon attuning to the blade.</p><p>Upon level up, if the user has been actively using Enten, they can deepen their understanding of the blade. They choose <strong>one</strong> of these options per level up:</p><ul><li>Reduce the Droplets associated with a technique by 2.</li><li>Learn a new technique they don't have access to yet.</li><li>Use one technique of their choosing without unsheathing Enten. They must still have Enten on their person.</li><li>Create a new technique based on the techniques already known.</li></ul><h3>Release</h3><p>To use Enten, one has to call out its name while unsheathing the blade, which causes the sword to bring out the user's latent power.</p><p><strong>Bonus Action:</strong> Speak its name or command word. For the next minute, the user gains Hit Points and Chakra Points equal to their level.</p><p>If this would raise your Chakra Points above your maximum, each point over the maximum turns into a <strong>black water Droplet</strong> that floats around you. On your turn, you can create additional Droplets for <strong>5 chakra each</strong>.</p><p>You can end this effect early by sheathing Enten, but you cannot use any techniques while Enten is sheathed.</p><h3>Kuro</h3><p><strong>Once per turn</strong>, whenever you make a melee attack, you can coat your arm and Enten in black ink as a Black Goldfish starts swimming around you and you say \"Kuro\". The goldfish remains until you sheathe the blade or use another ability of the katana.</p><p>Before you make your attack roll, you can spend Droplets to increase the range of your attack by <strong>5 ft per Droplet</strong> in a direction of your choosing, up to <strong>10 Droplets</strong> per turn.</p><p>For every Droplet spent on range, you can spend one additional Droplet to increase Enten's damage die or critical range by +1, to a maximum of <strong>+3 damage dice</strong> or a <strong>17–20 critical range</strong>.</p><p>If Kuro was the last technique used, Enten gains an additional rank of <strong>Critical</strong>.</p><h3>Aka</h3><p><strong>Reaction</strong> to taking damage: summon a Red Goldfish and say \"Aka\", followed by the attack's name. For something generic like a cut, saying the direction and then \"cut\" suffices.</p><p>The Red Goldfish absorbs damage equal to <strong>10 × the Droplets spent</strong>. If it absorbs all of the damage, any conditions or additional effects from that source are absorbed as well. If it can still absorb more, it keeps absorbing damage for the rest of the turn.</p><p>If Aka was the last technique used, Enten gains an additional rank of <strong>Blocking</strong>.</p><h3>Nishiki</h3><p><strong>Action:</strong> Say \"Nishiki\" and summon a Tri-Colored Goldfish (colors of your choice). It coats your body as a cloak, and colored streaks follow all your actions.</p><p>To keep Nishiki active, spend <strong>5 Droplets</strong> at the start of each of your turns.</p><p>While active: <strong>+2 Strength and Dexterity</strong>, <strong>double movement speed</strong>, and an <strong>additional Action or Bonus Action</strong> each turn (chosen at the start of your turn).</p><p>If your Strength would exceed its maximum this way, add your Strength modifier to all damage rolls instead. If your Dexterity would exceed its maximum, you can, a number of times equal to twice your Dexterity modifier, roll an additional d20 on an attack roll or saving throw and keep the highest result.</p><h3>Nishiki: Support</h3><p>Instead of the normal effects, you can pay <strong>3 Droplets</strong> at the start of each of your turns for the supportive effects. You cannot have both active at once, and can only switch after sheathing Enten.</p><p>For the duration, you ignore all physical and mental conditions you were under beforehand and gain resistance to those conditions. Negatively altered Ability Scores return to normal, and you ignore passive penalties to your attack rolls, damage rolls, movement and saving throws that you did not inflict yourself.</p>",
+     "chat": ""
+    },
+    "source": {
+     "custom": "Homebrew – Enchanted Blades",
+     "rules": "",
+     "book": ""
+    },
+    "quantity": 1,
+    "weight": {
+     "value": 3,
+     "units": "lb"
+    },
+    "price": {
+     "value": 0,
+     "denomination": "gp"
+    },
+    "attunement": "required",
+    "equipped": false,
+    "rarity": "legendary",
+    "identified": true,
+    "activation": {
+     "type": "action",
+     "cost": 1,
+     "condition": ""
+    },
+    "duration": {
+     "value": "",
+     "units": ""
+    },
+    "cover": null,
+    "crewed": false,
+    "target": {
+     "value": "1",
+     "width": null,
+     "units": "",
+     "type": "creature",
+     "prompt": true
+    },
+    "range": {
+     "value": 5,
+     "long": null,
+     "units": "ft"
+    },
+    "uses": {
+     "value": null,
+     "max": "",
+     "per": null,
+     "recovery": "",
+     "prompt": true
+    },
+    "consume": {
+     "type": "",
+     "target": null,
+     "amount": null,
+     "scale": false
+    },
+    "ability": "",
+    "actionType": "mwak",
+    "chatFlavor": "",
+    "critical": {
+     "threshold": null,
+     "damage": ""
+    },
+    "damage": {
+     "parts": [
+      [
+       "2d6 + @mod",
+       "slashing"
+      ]
+     ],
+     "versatile": ""
+    },
+    "formula": "",
+    "save": {
+     "ability": "",
+     "dc": null,
+     "scaling": "spell"
+    },
+    "armor": {
+     "value": null
+    },
+    "hp": {
+     "value": null,
+     "max": null,
+     "dt": null,
+     "conditions": ""
+    },
+    "properties": [
+     "fin",
+     "mgc"
+    ],
+    "proficient": null,
+    "unidentified": {
+     "description": ""
+    },
+    "type": {
+     "value": "martialM",
+     "baseItem": ""
+    },
+    "attack": {
+     "bonus": "",
+     "flat": false
+    },
+    "container": null,
+    "attuned": false,
+    "enchantment": null,
+    "summons": null,
+    "recharge": {
+     "value": null,
+     "formula": "1d8",
+     "charged": false
+    },
+    "magicalBonus": null,
+    "identifier": "enten"
+   },
+   "effects": [],
+   "_id": "d8357c0364bf40c8",
+   "folder": "0af67daf9ecf950a",
+   "img": "modules/n5eb-classmod-library/assets/enten.svg",
+   "sort": 0,
+   "flags": {
+    "n5eb-classmod-library": {
+     "managed": true,
+     "enten": true,
+     "classMod": "enten",
+     "contentVersion": "0.21.0"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "n5eb",
+    "systemVersion": "3.1.1"
+   },
+   "ownership": {
+    "default": 0
+   }
+  }
+ ]
+}

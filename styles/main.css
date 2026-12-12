@@ -2350,3 +2350,34 @@
 .n5eb-seal-tracker .ys-counters {display:flex;gap:8px;align-items:center;flex-wrap:wrap;}
 .n5eb-seal-tracker .ys-counters input {width:64px;}
 .n5eb-seal-tracker .ys-alert {margin:0;color:#ff6b6b;font-weight:700;}
+
+/* Enten (Kagurabachi katana) */
+.n5eb-enten-strip {--en-accent:#2e9bd6;display:grid;grid-template-columns:minmax(110px,1.1fr) repeat(4,minmax(80px,1fr));gap:7px;margin:0 0 8px;padding:7px;border:1px solid color-mix(in srgb,var(--en-accent) 70%,#000);border-radius:6px;background:color-mix(in srgb,var(--en-accent) 12%,rgba(0,0,0,.35));}
+.n5eb-enten-strip .en-title,.n5eb-enten-strip .en-mini {min-height:42px;border:1px solid rgba(255,255,255,.14);border-radius:5px;background:rgba(0,0,0,.22);}
+.n5eb-enten-strip .en-title {color:var(--en-accent);font-weight:700;}
+.n5eb-enten-strip .en-mini {display:flex;flex-direction:column;justify-content:center;align-items:center;gap:2px;padding:4px 6px;text-align:center;}
+.n5eb-enten-strip .en-mini span {font-size:11px;opacity:.8;}
+.n5eb-enten-strip .en-mini.on {border-color:var(--en-accent);box-shadow:inset 0 0 0 1px var(--en-accent);}
+.n5eb-enten-window .window-content {padding:0;}
+.n5eb-enten-tracker {--en-accent:#2e9bd6;--en-ink:#141a24;display:flex;flex-direction:column;gap:10px;padding:12px;}
+.n5eb-enten-tracker .en-head {display:flex;align-items:center;gap:12px;padding:10px;border-radius:8px;background:linear-gradient(135deg,var(--en-ink),color-mix(in srgb,var(--en-accent) 35%,var(--en-ink)));color:#f4f7fb;}
+.n5eb-enten-tracker .en-head img {width:48px;height:48px;border:0;border-radius:6px;object-fit:cover;}
+.n5eb-enten-tracker .en-head h2 {margin:0;border:0;font-size:18px;color:inherit;}
+.n5eb-enten-tracker .en-head p {margin:2px 0 0;font-size:12px;opacity:.85;}
+.n5eb-enten-tracker .en-drops {margin-left:auto;display:flex;flex-direction:column;align-items:center;min-width:72px;padding:6px 10px;border-radius:6px;background:rgba(0,0,0,.35);}
+.n5eb-enten-tracker .en-drops span {font-size:11px;opacity:.8;}
+.n5eb-enten-tracker .en-drops strong {font-size:24px;line-height:1;}
+.n5eb-enten-tracker .en-card {padding:9px 10px;border:1px solid color-mix(in srgb,var(--en-accent) 35%,transparent);border-left:4px solid var(--en-accent);border-radius:6px;background:rgba(0,0,0,.04);}
+.n5eb-enten-tracker .en-card.kuro {border-left-color:#30343c;}
+.n5eb-enten-tracker .en-card.aka {border-left-color:#c8323c;}
+.n5eb-enten-tracker .en-card.nishiki {border-left-color:#d98b1f;}
+.n5eb-enten-tracker .en-card header {display:flex;justify-content:space-between;gap:8px;margin-bottom:4px;}
+.n5eb-enten-tracker .en-card header span {font-size:12px;opacity:.8;}
+.n5eb-enten-tracker .en-card p {margin:0 0 6px;font-size:12px;}
+.n5eb-enten-tracker .en-actions {display:flex;flex-wrap:wrap;gap:6px;}
+.n5eb-enten-tracker .en-actions button {flex:1 1 140px;}
+.n5eb-enten-tracker label {display:flex;align-items:center;gap:6px;font-size:12px;margin:3px 0;}
+.n5eb-enten-tracker label input[type=number] {width:64px;}
+.n5eb-enten-tracker .en-checks {display:flex;flex-wrap:wrap;gap:4px 12px;font-size:12px;margin-top:4px;}
+.n5eb-enten-tracker .en-alert {margin:0;padding:6px 8px;border-radius:5px;background:#7a1f1f;color:#fff;}
+.n5eb-enten-tracker .en-gm {display:flex;gap:8px;align-items:center;margin-top:6px;}
